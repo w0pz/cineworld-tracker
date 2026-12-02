@@ -30,7 +30,7 @@
    "release": "1989-02-17",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -123,6 +123,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 31,
      "avg": 30
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 31,
+     "avg": 30
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 31,
+     "avg": 30
     }
    ]
   },
@@ -156,7 +166,7 @@
    "release": "2018-12-05",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-05",
@@ -201,6 +211,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 8,
      "avg": 7
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 8,
+     "avg": 7
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 8,
+     "avg": 7
     }
    ]
   },
@@ -233,7 +253,7 @@
    "release": "2022-12-02",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-07"
@@ -264,6 +284,16 @@
     },
     {
      "t": "2026-12-02T17:51:57.212Z",
+     "max": 7,
+     "avg": 7
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 7,
+     "avg": 7
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
      "max": 7,
      "avg": 7
     }
@@ -299,7 +329,7 @@
    "release": "2025-11-28",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-09"
@@ -330,6 +360,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 3,
      "avg": 3
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 3,
+     "avg": 3
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 3,
+     "avg": 3
     }
    ]
   },
@@ -344,7 +384,7 @@
    "release": "2018-11-21",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-02"
@@ -421,6 +461,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 14,
      "avg": 14
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 14,
+     "avg": 14
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 14,
+     "avg": 14
     }
    ]
   },
@@ -435,7 +485,7 @@
    "release": "2021-11-26",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-02",
@@ -522,6 +572,16 @@
     },
     {
      "t": "2026-12-02T17:51:57.212Z",
+     "max": 9,
+     "avg": 6
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 9,
+     "avg": 6
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
      "max": 9,
      "avg": 6
     }
@@ -626,7 +686,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -965,6 +1025,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 7,
      "avg": 4
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 7,
+     "avg": 4
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 7,
+     "avg": 4
     }
    ]
   },
@@ -1047,7 +1117,7 @@
    "release": "2026-12-16",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-16",
@@ -2649,6 +2719,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 99,
      "avg": 32
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 99,
+     "avg": 32
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 99,
+     "avg": 32
     }
    ]
   },
@@ -2750,7 +2830,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -2976,6 +3056,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 46,
      "avg": 45
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 46,
+     "avg": 45
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 46,
+     "avg": 45
     }
    ]
   },
@@ -3009,7 +3099,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -3246,6 +3336,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 8,
      "avg": 4
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 8,
+     "avg": 4
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 8,
+     "avg": 4
     }
    ]
   },
@@ -3396,7 +3496,7 @@
    "release": "2026-12-18",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-15",
@@ -4387,6 +4487,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 58,
      "avg": 7
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 58,
+     "avg": 7
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 58,
+     "avg": 7
     }
    ]
   },
@@ -4401,7 +4511,7 @@
    "release": "2026-11-11",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-02",
@@ -4668,6 +4778,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 46,
      "avg": 11
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 46,
+     "avg": 11
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 46,
+     "avg": 11
     }
    ]
   },
@@ -4682,7 +4802,7 @@
    "release": "2026-11-20",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-02",
@@ -5286,6 +5406,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 36,
      "avg": 15
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 36,
+     "avg": 15
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 36,
+     "avg": 15
     }
    ]
   },
@@ -5440,7 +5570,7 @@
    "release": "2026-11-25",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-02",
@@ -6079,6 +6209,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 12,
      "avg": 3
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 12,
+     "avg": 3
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 12,
+     "avg": 3
     }
    ]
   },
@@ -6295,7 +6435,7 @@
    "release": "2026-11-25",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-02",
@@ -6474,6 +6614,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 10,
      "avg": 4
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 10,
+     "avg": 4
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 10,
+     "avg": 4
     }
    ]
   },
@@ -6502,7 +6652,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -6561,6 +6711,16 @@
     },
     {
      "t": "2026-12-02T17:51:57.212Z",
+     "max": 14,
+     "avg": 11
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 14,
+     "avg": 11
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
      "max": 14,
      "avg": 11
     }
@@ -6643,7 +6803,7 @@
    "release": "2026-11-27",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-02",
@@ -6769,6 +6929,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 34,
      "avg": 31
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 34,
+     "avg": 31
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 34,
+     "avg": 31
     }
    ]
   },
@@ -6783,7 +6953,7 @@
    "release": "2026-11-27",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-02",
@@ -6884,6 +7054,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 8,
      "avg": 5
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 8,
+     "avg": 5
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 8,
+     "avg": 5
     }
    ]
   },
@@ -6898,7 +7078,7 @@
    "release": "2026-11-13",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-02",
@@ -7208,6 +7388,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 8,
      "avg": 6
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 8,
+     "avg": 6
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 8,
+     "avg": 6
     }
    ]
   },
@@ -7235,7 +7425,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-03",
@@ -7345,6 +7535,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 92,
      "avg": 36
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 92,
+     "avg": 36
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 92,
+     "avg": 36
     }
    ]
   },
@@ -7373,7 +7573,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -7434,6 +7634,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 31,
      "avg": 18
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 31,
+     "avg": 18
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 31,
+     "avg": 18
     }
    ]
   },
@@ -7462,7 +7672,7 @@
    "release": "2026-12-24",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-24",
@@ -7546,6 +7756,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 5,
      "avg": 3
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 5,
+     "avg": 3
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 5,
+     "avg": 3
     }
    ]
   },
@@ -7571,7 +7791,7 @@
    "release": "2026-12-05",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-05",
@@ -7614,6 +7834,16 @@
     },
     {
      "t": "2026-12-02T17:51:57.212Z",
+     "max": 3,
+     "avg": 3
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 3,
+     "avg": 3
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
      "max": 3,
      "avg": 3
     }
@@ -7828,7 +8058,7 @@
    "release": "2026-12-18",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-15",
@@ -8312,6 +8542,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 98,
      "avg": 24
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 98,
+     "avg": 24
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 98,
+     "avg": 24
     }
    ]
   },
@@ -8326,7 +8566,7 @@
    "release": "2026-11-20",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-02",
@@ -8710,6 +8950,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 37,
      "avg": 19
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 37,
+     "avg": 19
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 37,
+     "avg": 19
     }
    ]
   },
@@ -8724,7 +8974,7 @@
    "release": "2026-11-26",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-02",
@@ -8823,6 +9073,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 22,
      "avg": 15
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 22,
+     "avg": 15
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 22,
+     "avg": 15
     }
    ]
   },
@@ -8851,7 +9111,7 @@
    "release": "2026-12-03",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-03",
@@ -8923,6 +9183,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 48,
      "avg": 20
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 48,
+     "avg": 20
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 48,
+     "avg": 20
     }
    ]
   },
@@ -8937,7 +9207,7 @@
    "release": "2026-11-20",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-10"
@@ -9013,6 +9283,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 8,
      "avg": 8
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 8,
+     "avg": 8
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 8,
+     "avg": 8
     }
    ]
   },
@@ -9027,7 +9307,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-04"
@@ -9098,6 +9378,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 15,
      "avg": 15
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 15,
+     "avg": 15
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 15,
+     "avg": 15
     }
    ]
   },
@@ -9126,7 +9416,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -9359,6 +9649,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 7,
      "avg": 7
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 7,
+     "avg": 7
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 7,
+     "avg": 7
     }
    ]
   },
@@ -9387,7 +9687,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -9450,6 +9750,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 71,
      "avg": 32
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 71,
+     "avg": 32
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 71,
+     "avg": 32
     }
    ]
   },
@@ -9464,7 +9774,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -9555,6 +9865,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 31,
      "avg": 28
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 31,
+     "avg": 28
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 31,
+     "avg": 28
     }
    ]
   },
@@ -9569,7 +9889,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -9660,6 +9980,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 38,
      "avg": 28
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 38,
+     "avg": 28
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 38,
+     "avg": 28
     }
    ]
   },
@@ -9674,7 +10004,7 @@
    "release": "2026-11-27",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-02"
@@ -9746,6 +10076,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 13,
      "avg": 13
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 13,
+     "avg": 13
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 13,
+     "avg": 13
     }
    ]
   },
@@ -9760,7 +10100,7 @@
    "release": "2026-12-03",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-03"
@@ -9829,6 +10169,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 12,
      "avg": 12
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 12,
+     "avg": 12
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 12,
+     "avg": 12
     }
    ]
   },
@@ -9843,7 +10193,7 @@
    "release": "2026-12-07",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-07",
@@ -9926,6 +10276,16 @@
      "t": "2026-12-02T17:51:57.212Z",
      "max": 6,
      "avg": 6
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 6,
+     "avg": 6
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
+     "max": 6,
+     "avg": 6
     }
    ]
   },
@@ -9959,7 +10319,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:51:57.212Z",
+   "lastSeen": "2026-12-02T17:54:39.007Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -10028,6 +10388,16 @@
     },
     {
      "t": "2026-12-02T17:51:57.212Z",
+     "max": 19,
+     "avg": 9
+    },
+    {
+     "t": "2026-12-02T17:54:03.199Z",
+     "max": 19,
+     "avg": 9
+    },
+    {
+     "t": "2026-12-02T17:54:39.007Z",
      "max": 19,
      "avg": 9
     }
@@ -10493,12 +10863,754 @@
    }
   }
  ],
- "lastCheck": "2026-12-02T17:51:57.212Z",
+ "lastCheck": "2026-12-02T17:54:39.007Z",
  "lastError": null,
- "checks": 10,
- "lastSchedule": "2026-12-02T17:51:57.212Z",
+ "checks": 12,
+ "lastSchedule": "2026-12-02T17:54:39.007Z",
  "lastPublish": {
   "at": "2026-12-02T17:42:02.641Z",
   "ok": true
+ },
+ "allMovieHash": "3836549025",
+ "soon": {
+  "60426": {
+   "id": "60426",
+   "title": "The Holiday",
+   "url": "https://www.cineworld.ie/movies/60426-the-holiday/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/6e/e1/6ee144d9615c390dc9c95805f3f8b5c7.jpg",
+   "backdrops": [
+    "https://all.web.img.acsta.net/pictures/14/04/29/10/57/237770.jpg",
+    "https://all.web.img.acsta.net/medias/nmedia/18/86/98/19/19879767.jpg",
+    "https://all.web.img.acsta.net/medias/nmedia/18/86/98/19/19879766.jpg",
+    "https://all.web.img.acsta.net/medias/nmedia/18/86/98/19/19879765.jpg"
+   ],
+   "genres": "Comedy, Romance",
+   "runtime": 131,
+   "certificate": "15A",
+   "apiRelease": "2018-12-08",
+   "advisory": null,
+   "synopsis": "Iris is in love with a man who is about to marry another woman. Across the globe, Amanda realizes the man she lives with has been unfaithful. Two women who have never met and live 6000 miles apart, find themselves in the exact same place. They meet online at a home exchange website and impulsively switch homes for the holiday. Iris moves into Amanda's L.A. house in sunny California as Amanda arrives in the snow covered English countryside. Shortly after arriving at their destinations, both women find the last thing either wants or expects: a new romance. Amanda is charmed by Iris' handsome brother Graham and Iris, with inspiration provided by legendary screenwriter Arthur, mends her heart when she meets film composer Miles.",
+   "cast": [
+    "Cameron Diaz",
+    "Kate Winslet",
+    "Jude Law",
+    "Jack Black"
+   ],
+   "director": [
+    "Nancy Meyers"
+   ],
+   "studio": "United International Pictures",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2018-12-08"
+  },
+  "276608": {
+   "id": "276608",
+   "title": "Spider-Man: Brand New Day",
+   "url": "https://www.cineworld.ie/movies/276608-spider-man-brand-new-day/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/7c/02/7c023a47a68cb4d75e48dcb245601cca.jpeg",
+   "backdrops": [
+    "https://all.web.img.acsta.net/img/d1/a5/d1a5b42cbd13d3423a97003cf5454564.jpg",
+    "https://all.web.img.acsta.net/img/c6/4f/c64fed0aa63d9d22b15b7468c452442d.jpg",
+    "https://all.web.img.acsta.net/img/08/b8/08b809df33bab0a397aaab2306f7c974.jpg",
+    "https://all.web.img.acsta.net/img/f7/f4/f7f48be830a2c31f9748e5c3189e5196.jpg"
+   ],
+   "genres": "Action, Adventure, Fantasy, Science fiction",
+   "runtime": 145,
+   "certificate": "12A",
+   "apiRelease": "2026-07-29",
+   "advisory": "Moderate action violence, threat and injury detail. Some moderate language",
+   "synopsis": "After the record-breaking global success of Spider-Man: No Way Home, Spider-Man: Brand New Day marks an entirely new chapter for Peter Parker and Spider-Man. Four years have passed since the events of No Way Home, and Peter is now an adult living entirely alone, having voluntarily erased himself from the lives and memories of those he loves. Crime-fighting in a New York that no longer knows his name, he's devoted himself entirely to protecting his city - a full-time Spider-Man - but as the demands on him intensify, the pressure sparks a surprising physical evolution that threatens his existence, even as a strange new pattern of crimes gives rise to one of the most powerful threats he has ever faced.",
+   "cast": [
+    "Tom Holland",
+    "Zendaya",
+    "Sadie Sink",
+    "Jacob Batalon"
+   ],
+   "director": [
+    "Destin Daniel Cretton"
+   ],
+   "studio": "Sony Pictures Ireland",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-07-29"
+  },
+  "295384": {
+   "id": "295384",
+   "title": "Gondola",
+   "url": "https://www.cineworld.ie/movies/295384-gondola/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/87/4d/874daed1ea813a53950939e860812332.png",
+   "backdrops": [
+    "https://all.web.img.acsta.net/pictures/24/01/05/21/00/0599672.jpg",
+    "https://all.web.img.acsta.net/pictures/24/01/05/21/00/0623072.jpg",
+    "https://all.web.img.acsta.net/pictures/24/01/05/21/00/0652713.jpg",
+    "https://all.web.img.acsta.net/pictures/24/01/05/21/00/0688593.jpg"
+   ],
+   "genres": "Romance",
+   "runtime": 82,
+   "certificate": null,
+   "apiRelease": "2026-12-04",
+   "advisory": null,
+   "synopsis": "An old cable car connects a village in the mountains of Georgia with a small town in the valley. When the old conductor dies, his daughter Iva (Mathilde Irrmann) returns to take over from him. She meets Nino (Nino Soselia), who has been working there for some time and teaches her the tricks of the trade.Day in, day out, when Iva's gondola goes up, Nino's gondola goes down and then vice versa.The two meet halfway every half hour. Collegial greetings gradually turn into teasing. And teasing turns into flirting. Iva and Nino turn their gondolas into crazy flying objects to impress each other. To the annoyance of their bitter and jealous boss. On the night that Iva and Nino have a romantic date in the gondola, he wants to he wants to put an end to their activities at any cost. But he has reckoned without the the two lovers - and everything turns out differently than expected.",
+   "cast": [
+    "Mathilde Irrmann",
+    "Nino Soselia",
+    "Niara Chichinadze",
+    "Zviad Papuashvili"
+   ],
+   "director": [
+    "Veit Helmer"
+   ],
+   "studio": "Verve Pictures",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-04"
+  },
+  "324523": {
+   "id": "324523",
+   "title": "2 Aile Arasinda",
+   "url": "https://www.cineworld.ie/movies/324523-2-aile-arasinda/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/97/d7/97d79a50d1efd61ba27d54399d960a60.jpg",
+   "backdrops": [],
+   "genres": "Comedy, Family",
+   "runtime": 143,
+   "certificate": null,
+   "apiRelease": "2026-12-04",
+   "advisory": null,
+   "synopsis": "Fikret (Fiko) and Solmaz have become a real family after the events of the first film. However, years later, the Kurt family from Adana reappears, bringing old issues, resentments, and new secrets to the surface. When misunderstandings between the two families combine with Fikret’s panicked reactions, everything once again turns into a hilarious chaos.",
+   "cast": [
+    "Engin Günaydın",
+    "Demet Evgar",
+    "Erdal Özyağcılar",
+    "Devrim Yakut"
+   ],
+   "director": [
+    "Ozan Açıktan"
+   ],
+   "studio": "Cinedex",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-04"
+  },
+  "1000019737": {
+   "id": "1000019737",
+   "title": "Maverick: The Epic Adventures of David Lean",
+   "url": "https://www.cineworld.ie/movies/1000019737-maverick-the-epic-adventures-of-david-lean/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/aa/61/aa61bb4c65ced8822d8002d87ecca1d1.jpg",
+   "backdrops": [
+    "https://all.web.img.acsta.net/img/53/98/539846fb809a8f415a45dd4d25246304.jpg",
+    "https://all.web.img.acsta.net/img/1d/19/1d19cf79f5559728d07a9468e81ac67b.jpg",
+    "https://all.web.img.acsta.net/img/0b/32/0b3276c30145d15f3f2bc83ee44df3c8.jpg",
+    "https://all.web.img.acsta.net/img/cf/cb/cfcbbd8895fd183387882ed6c1448efd.jpg"
+   ],
+   "genres": "Documentary",
+   "runtime": 111,
+   "certificate": null,
+   "apiRelease": "2026-12-04",
+   "advisory": null,
+   "synopsis": "This documentary reflects on the life and career of editor and filmmaker, David Lean.",
+   "cast": [],
+   "director": [
+    "Barnaby Thompson"
+   ],
+   "studio": "MetFilm",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-04"
+  },
+  "1000021740": {
+   "id": "1000021740",
+   "title": "Behemoth!",
+   "url": "https://www.cineworld.ie/movies/1000021740-behemoth/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/68/b3/68b312dfdbffcc0f6eb4ff106db60618.jpg",
+   "backdrops": [
+    "https://all.web.img.acsta.net/img/37/12/37128faecc4c8e1299daed441d402381.jpg",
+    "https://all.web.img.acsta.net/img/cc/d3/ccd3c643010dc7a1d5b258a60e544d6c.jpg",
+    "https://all.web.img.acsta.net/img/35/d1/35d1bf7e6290b33461ed07769de24300.jpg",
+    "https://all.web.img.acsta.net/img/83/60/8360bd8143f404526d0de546475f5e9a.jpg"
+   ],
+   "genres": "Drama",
+   "runtime": 127,
+   "certificate": "15A",
+   "apiRelease": "2026-12-04",
+   "advisory": "Strong language and sex references",
+   "synopsis": "A gifted cellist, Alex Serian (Pedro Pascal), returns home to Los Angeles after 20 years on the road.  Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+   "cast": [
+    "Pedro Pascal",
+    "Will Arnett",
+    "Eva Victor",
+    "Olivia Wilde"
+   ],
+   "director": [
+    "Tony Gilroy"
+   ],
+   "studio": "Walt Disney",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-04"
+  },
+  "1000022460": {
+   "id": "1000022460",
+   "title": "I See Buildings Fall Like Lightning",
+   "url": "https://www.cineworld.ie/movies/1000022460-i-see-buildings-fall-like-lightning/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/2d/c2/2dc26e5f05062fa50d125f15df19faf0.jpg",
+   "backdrops": [
+    "https://all.web.img.acsta.net/img/18/bc/18bcc9f8ef53d550089d8de0b1cf2917.jpg",
+    "https://all.web.img.acsta.net/img/b4/bc/b4bc9bcb579382445598e8f3b68726dd.jpg",
+    "https://all.web.img.acsta.net/img/db/c5/dbc582eb31db458734164775c337b063.jpg",
+    "https://all.web.img.acsta.net/img/da/3a/da3a0a2057cda931ac0dd534e1cdde4d.jpg"
+   ],
+   "genres": "Comedy drama",
+   "runtime": 109,
+   "certificate": "15A",
+   "apiRelease": "2026-12-04",
+   "advisory": "Mature themes including addiction, family breakdown and self-harm. Strong language and drug use throughout",
+   "synopsis": "Told through the alternating perspectives of five childhood friends from the same housing estate in Birmingham, it is a story about friendship, place, loss, addiction and the ways in which lives, minds, and bodies can be limited by material conditions; it also speaks powerfully to the ways in which humor, loyalty, and family can bestow meaning and life even in the toughest circumstances.",
+   "cast": [
+    "Anthony Boyle",
+    "Joe Cole",
+    "Jay Lycurgo",
+    "Daryl McCormack"
+   ],
+   "director": [
+    "Clio Barnard"
+   ],
+   "studio": "Curzon",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-04"
+  },
+  "1000022573": {
+   "id": "1000022573",
+   "title": "Magellan",
+   "url": "https://www.cineworld.ie/movies/1000022573-magellan/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/5b/f7/5bf7a2b90476c612d79f5e6a146d11de.jpg",
+   "backdrops": [
+    "https://all.web.img.acsta.net/img/5b/32/5b32e2a8350bf0b26183c92cabf8e1fe.jpg",
+    "https://all.web.img.acsta.net/img/d5/87/d5875920c33dde783fe2a03306cc2f63.jpg",
+    "https://all.web.img.acsta.net/img/4a/fb/4afb57728d24927bd57e1ee7c72e334b.jpg",
+    "https://all.web.img.acsta.net/img/37/2c/372ca888bed81aa9658b3788b035e47b.jpg"
+   ],
+   "genres": "Biopic, Drama, Romance",
+   "runtime": 163,
+   "certificate": null,
+   "apiRelease": "2026-12-04",
+   "advisory": null,
+   "synopsis": "16th century. Magellan, a young and ambitious Portuguese navigator, rebels against the power of the King, who doesn’t support his dream of discovering the world. He persuades the Spanish Crown to fund his bold expedition to the fabled lands of the East. The voyage is exhausting beyond expectations, with hunger and mutiny pushing the crew to their limits. Upon reaching the islands of the Malayan Archipelago, Magellan’s mind changes. He becomes obsessed with conquest and conversion, which sparks violent uprisings beyond his control. This is not the myth of Magellan, but the truth of his journey.",
+   "cast": [
+    "Gael García Bernal",
+    "Roger Alan Koza",
+    "Dario Yazbek Bernal",
+    "Ângela Azevedo Ramos"
+   ],
+   "director": [
+    "Lav Diaz"
+   ],
+   "studio": "Bulldog Film Distribution",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-04"
+  },
+  "1000027107": {
+   "id": "1000027107",
+   "title": "An Eye for an Eye",
+   "url": "https://www.cineworld.ie/movies/1000027107-an-eye-for-an-eye/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": null,
+   "backdrops": [],
+   "genres": "Documentary",
+   "runtime": 84,
+   "certificate": null,
+   "apiRelease": "2026-12-11",
+   "advisory": null,
+   "synopsis": "After serving a 14-year prison sentence for killing her abusive husband in an act of self-defense, Tahereh now faces execution unless she can pay the Diya—blood money demanded by her abuser’s family. With the clock ticking and public sympathy running low, her son Mohsen is thrust into a desperate race against time to save his mother’s life, turning to outside donors in a society where victims of domestic abuse are often met with silence—or scorn. With unprecedented access to private negotiations, legal proceedings, and intimate family moments, the filmmakers bring us deep inside a harrowing moral and legal labyrinth, exposing the chilling mechanics of a justice system shaped by patriarchal values and religious law. Gripping and deeply human.",
+   "cast": [],
+   "director": [
+    "Tanaz Eshaghian",
+    "Farzad Jafari"
+   ],
+   "studio": "Independent",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-11"
+  },
+  "1000028068": {
+   "id": "1000028068",
+   "title": "We Will Find Happiness",
+   "url": "https://www.cineworld.ie/movies/1000028068-we-will-find-happiness/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": null,
+   "backdrops": [],
+   "genres": "Drama",
+   "runtime": 101,
+   "certificate": null,
+   "apiRelease": "2026-12-07",
+   "advisory": null,
+   "synopsis": "",
+   "cast": [
+    "Mehdi Meskar",
+    "Aron Archer",
+    "Alexandre Landry",
+    "Céline Bonnier"
+   ],
+   "director": [
+    "Léa Pool"
+   ],
+   "studio": "Cinemien Film",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-07"
+  },
+  "1000032391": {
+   "id": "1000032391",
+   "title": "Cantona: Flower of Evil",
+   "url": "https://www.cineworld.ie/movies/1000032391-cantona-flower-of-evil/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/04/60/0460889d0d61f284c0cf834ab7cd79b1.jpg",
+   "backdrops": [],
+   "genres": "Documentary",
+   "runtime": 115,
+   "certificate": "12A",
+   "apiRelease": "2026-12-07",
+   "advisory": "Infrequent strong language and violent scenes",
+   "synopsis": "Follows footballer Eric Cantona, branded unmanageable and retired in disgrace at 25, who finds redemption at Manchester United under manager Alex Ferguson who channels his brilliance.",
+   "cast": [],
+   "director": [
+    "David Tryhorn",
+    "Ben Nicholas"
+   ],
+   "studio": "Piece of Magic Entertainment",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-07"
+  },
+  "1000037141": {
+   "id": "1000037141",
+   "title": "Nuisance Bear",
+   "url": "https://www.cineworld.ie/movies/1000037141-nuisance-bear/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/6e/ef/6eef00f3aeda37b027372bbe1cc459c3.jpg",
+   "backdrops": [
+    "https://all.web.img.acsta.net/img/df/a1/dfa1903f1df162740524fc24463409e5.jpg"
+   ],
+   "genres": "Documentary",
+   "runtime": 90,
+   "certificate": "PG",
+   "apiRelease": "2026-12-04",
+   "advisory": "Mild threat with scenes that younger viewers might find upsetting. References to historic discrimination, loss and grief",
+   "synopsis": "A polar bear is forced to navigate a human world of tourists, wildlife officers, and hunters as its ancient migration collides with modern life. When a sacred predator is branded a nuisance, it becomes unclear who truly belongs in this shared landscape.",
+   "cast": [
+    "Mike Tunalaaq Gibbons"
+   ],
+   "director": [
+    "Gabriela Osio Vanden",
+    "Jack Weisman"
+   ],
+   "studio": "MUBI",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-04"
+  },
+  "1000043021": {
+   "id": "1000043021",
+   "title": "Met Opera 2026-27: Samson et Dalila",
+   "url": "https://www.cineworld.ie/movies/1000043021-met-opera-2026-27-samson-et-dalila/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/fd/2b/fd2b3af79196cc65a574a81876065fb3.jpg",
+   "backdrops": [],
+   "genres": "Opera",
+   "runtime": 234,
+   "certificate": null,
+   "apiRelease": "2026-12-05",
+   "advisory": null,
+   "synopsis": "Saint-Saëns's spectacular take on the biblical hero of legendary strength and the seductive Philistine whose beauty overpowers him returns in the Met's larger-than-life production. Featuring a massive orchestra and chorus and some of opera's most spellbinding tunes, this masterpiece is a feast for the eyes and ears. Giacomo Sagripanti conducts an electrifying cast led by the formidable star pairing of mezzo- soprano Aigul Akhmetshina and tenor Clay Hilley, transmitted live to cinemas worldwide.",
+   "cast": [
+    "Aigul Akhmetshina",
+    "Clay Hilley",
+    "Quinn Kelsey",
+    "Alfred Walker"
+   ],
+   "director": [
+    "Darko Tresnjak"
+   ],
+   "studio": "Trafalgar Releasing",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-05"
+  },
+  "1000047975": {
+   "id": "1000047975",
+   "title": "Eetha",
+   "url": "https://www.cineworld.ie/movies/1000047975-eetha/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/21/bd/21bd784e2233561f8d999646b3ec25e0.jpg",
+   "backdrops": [],
+   "genres": "Drama, Music, Biopic",
+   "runtime": 169,
+   "certificate": "15A",
+   "apiRelease": "2026-12-04",
+   "advisory": "Occasional scenes of bloody violence with graphic injury detail. Mature themes including threats of sexual violence, abortion and discrimination.",
+   "synopsis": "Eetha, inspired by incredible true events, is the extraordinary story of a woman who rises against all odds to become the queen of Lavani. Spanning four decades of love, betrayal, heartbreak, and resilience, it is a powerful journey of ambition and an unbreakable spirit as she reclaims her destiny through the power of her dance.",
+   "cast": [
+    "Shraddha Kapoor",
+    "Randeep Hooda",
+    "Anant Joshi",
+    "Nana Patekar"
+   ],
+   "director": [
+    "Laxman Utekar"
+   ],
+   "studio": "Bakrania Media",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-04"
+  },
+  "1000048791": {
+   "id": "1000048791",
+   "title": "Przepis Na Swieta (The Perfect Holiday Recipe)",
+   "url": "https://www.cineworld.ie/movies/1000048791-przepis-na-swieta-the-perfect-holiday-recipe/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/65/0c/650c7f1c2c4d954a8192764747147905.jpg",
+   "backdrops": [],
+   "genres": "Family, Comedy, Romance",
+   "runtime": 110,
+   "certificate": "PG",
+   "apiRelease": "2026-12-04",
+   "advisory": "Mild violence and harm",
+   "synopsis": "Christmas is approaching, and with it comes cakes, cookies, brownies, and other delicacies, which are Ida's great passion. The young woman loves baking and dreams of her own bakery. When she meets Piotr, a handsome director, at the bank, she doesn't yet know that this conversation will change her life. He is fascinated by her sense of humor and uncompromising nature. Ida isn't the only new acquaintance in Piotr's life – the other is his 10-year-old son, Nikodem, whose existence he's only just learning about. The arrival of a child poses a major challenge for the career-focused Piotr and his moody partner, Klara. They definitely need support with household chores. As luck would have it, Ida answers the ad. In this challenging puzzle, amidst the aroma of holiday baking, feelings will emerge, and true love will prove to be the greatest gift.",
+   "cast": [
+    "Zofia Jastrzębska",
+    "Piotr Stramowski",
+    "Sonia Mietielica",
+    "Danuta Stenka"
+   ],
+   "director": [
+    "Magdalena Niec"
+   ],
+   "studio": "Magnetes Pictures",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-04"
+  },
+  "1000049599": {
+   "id": "1000049599",
+   "title": "We Are Born Good",
+   "url": "https://www.cineworld.ie/movies/1000049599-we-are-born-good/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/2e/41/2e4153d7d6b95b31dbda247f2cf3138d.jpg",
+   "backdrops": [
+    "https://all.web.img.acsta.net/img/1e/d6/1ed636679605a868956529c889dba00c.jpg",
+    "https://all.web.img.acsta.net/img/3c/d3/3cd35385ac619d1ed4b45e06be02b901.jpg",
+    "https://all.web.img.acsta.net/img/d5/86/d5867fc424f1aaa8882e174d2104b7d2.jpg",
+    "https://all.web.img.acsta.net/img/55/16/5516f64bbea6bb592eb17ec92affe5db.jpg"
+   ],
+   "genres": "Drama",
+   "runtime": 96,
+   "certificate": null,
+   "apiRelease": "2026-12-04",
+   "advisory": null,
+   "synopsis": "We are born good. But then we had a bad day... and just one step away from the breaking point. \n\nUp-and-coming actress Zoey is weighed down by debt. When a restaurant gets her order wrong and refuses to prepare a replacement after closing time, she decides to take revenge. Wing-kat, the restaurant owner who has recently been released from prison, is also under pressure. A minor argument escalates into a full-blown feud as their troubled lives collide.",
+   "cast": [
+    "Suet-Ying Chung",
+    "Wai-lun Yeung",
+    "Kearen Pang",
+    "Lo Chun Yip"
+   ],
+   "director": [
+    "Yeung Leung Chuen"
+   ],
+   "studio": "Trinity Films",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-04"
+  },
+  "1000052688": {
+   "id": "1000052688",
+   "title": "Kaledu Nelaukiant",
+   "url": "https://www.cineworld.ie/movies/1000052688-kaledu-nelaukiant/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/9e/0c/9e0c52958a54278861a17bcc810fa796.jpg",
+   "backdrops": [],
+   "genres": "Comedy",
+   "runtime": 81,
+   "certificate": null,
+   "apiRelease": "2026-12-04",
+   "advisory": null,
+   "synopsis": "A radio host's holiday plans fall apart after his estranged parents surprise him with news of their Christmas return in this comedy drama.",
+   "cast": [
+    "Markas Butkus",
+    "Kristupas Čipkus",
+    "Ieva Delininkaityte",
+    "Kirilas Glusajevas"
+   ],
+   "director": [
+    "Tadas Vidmantas"
+   ],
+   "studio": "Wacky Events UK Limited",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-04"
+  },
+  "1000053150": {
+   "id": "1000053150",
+   "title": "Impure",
+   "url": "https://www.cineworld.ie/movies/1000053150-impure/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/66/7e/667e7eff04baa15fed20580ebbe390ca.jpg",
+   "backdrops": [],
+   "genres": "Comedy, Drama",
+   "runtime": 102,
+   "certificate": null,
+   "apiRelease": "2026-12-04",
+   "advisory": null,
+   "synopsis": "Impure, a funny and socially engaging dramedy, tells the gripping tale of Sandhya, whose life is shattered when her ex-boyfriend exposes her non-virgin status at her Sangeet. Sandhya, along with her cousin and neighbor, embarks on a tumultuous journey where their secrets are revealed. Instead of succumbing to shame, they find strength in each other.",
+   "cast": [
+    "Varahi Mallipamula",
+    "Yashna Muthuluri",
+    "Sai Krishna"
+   ],
+   "director": [
+    "Nishanti Evani"
+   ],
+   "studio": "Dreamz Entertainment",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-04"
+  },
+  "1000053637": {
+   "id": "1000053637",
+   "title": "Slava: Shooting with Music",
+   "url": "https://www.cineworld.ie/movies/1000053637-slava-shooting-with-music/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/54/41/54414fcb4a10620dced64c998c76f152.jpg",
+   "backdrops": [],
+   "genres": "Documentary",
+   "runtime": 105,
+   "certificate": "12A",
+   "apiRelease": "2026-12-04",
+   "advisory": "Infrequent moderate violence and injury detail, including actual war footage.",
+   "synopsis": "After completing more than 200 concerts for the troops, Slava Vakarchuk - frontman of Ukraine’s most successful rock band, Okean Elzy - was encouraged to take his band on a worldwide tour to bolster the morale of Ukrainian refugees living abroad, and to leave a lasting legacy of Ukrainian culture on the rest of the world. An international coalition of artists, including Coldplay, stepped up to support them.",
+   "cast": [
+    "Svyatoslav Vakarchuk"
+   ],
+   "director": [
+    "Jacqui Morris"
+   ],
+   "studio": "Independent",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-04"
+  },
+  "1000054031": {
+   "id": "1000054031",
+   "title": "The Four",
+   "url": "https://www.cineworld.ie/movies/1000054031-the-four/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/c4/05/c405d233c3a04d1cfdb85bc90df80580.webp",
+   "backdrops": [],
+   "genres": "Drama",
+   "runtime": 135,
+   "certificate": "12A",
+   "apiRelease": "2026-12-04",
+   "advisory": "Moderate violence with some bloody injury. Discriminatory language and scenes of domestic abuse",
+   "synopsis": "Four women bound by an unbreakable friendship face their greatest test when the son of one of them is wrongfully imprisoned, forcing them to confront a powerful and corrupt system in a daring fight to prove his innocence.",
+   "cast": [
+    "Funke Akindele",
+    "Bisola Aiyeola",
+    "Waje",
+    "Chioma Chukwuka Akpotha"
+   ],
+   "director": [
+    "Funke Akindele"
+   ],
+   "studio": "Independent",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-04"
+  },
+  "1000054118": {
+   "id": "1000054118",
+   "title": "Walking Holiday",
+   "url": "https://www.cineworld.ie/movies/1000054118-walking-holiday/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/af/32/af323f32689364729672eeb301f36086.webp",
+   "backdrops": [],
+   "genres": "Drama",
+   "runtime": 70,
+   "certificate": "12A",
+   "apiRelease": "2026-12-04",
+   "advisory": "Some mature themes including addiction and loss",
+   "synopsis": "Seán quits his office job to walk the Camino de Santiago in memory of his mother, but takes a detour when he meets Ana, a Galician grandmother walking for her own journey of grief. Although they don't speak the same language, they share their lives and grief with each other, discovering the simple pleasure of finding a new friend, despite your differences.",
+   "cast": [
+    "Amhlaoibh Mac Suibhne",
+    "Elena Seijo"
+   ],
+   "director": [
+    "Cian Desmond",
+    "Jack Desmond"
+   ],
+   "studio": "Independent",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-04"
+  },
+  "1000054916": {
+   "id": "1000054916",
+   "title": "Baby Shark Christmas Special: The Santa Contest",
+   "url": "https://www.cineworld.ie/movies/1000054916-baby-shark-christmas-special-the-santa-contest/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/2b/d5/2bd55d0ab8f045aa15054b6bd27b1016.jpg",
+   "backdrops": [],
+   "genres": "Animation, Musical",
+   "runtime": 50,
+   "certificate": "G",
+   "apiRelease": "2026-12-04",
+   "advisory": "Suitable for all ages",
+   "synopsis": "The day every child loves most—Christmas! But suddenly, Santa announces his retirement.\nWith only three days left until Christmas, what should everyone do? Well, there’s only one solution—choose the next Santa!\nAnd so, the Santa Selection Competition begins. Who will become the next Santa?\"",
+   "cast": [
+    "Eun-ae Kang",
+    "Jae-heon Jeong",
+    "Jeon Tae-Yeol"
+   ],
+   "director": [
+    "Byeon Hee-sun"
+   ],
+   "studio": "Independent",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-04"
+  },
+  "1000055088": {
+   "id": "1000055088",
+   "title": "Jet Lag: The Game — Hide + Seek Italy",
+   "url": "https://www.cineworld.ie/movies/1000055088-jet-lag-the-game-hide-seek-italy/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/78/46/7846d1c7dd4c640f5c801380052b26b0.jpg",
+   "backdrops": [],
+   "genres": "Drama, Adventure",
+   "runtime": 90,
+   "certificate": null,
+   "apiRelease": "2026-12-05",
+   "advisory": null,
+   "synopsis": "The boys face off in a 6-day game of Hide and Seek across Italy, exploring its scenic seaside towns, medieval mountain villages, and rolling Roman hills. But this season is no vacation — the classic Hide + Seek format has been elevated to \"Expert Mode,\" removing the game's most powerful questions and introducing new mechanics to punish the seekers for making mistakes. In the season premiere, Ben and Adam grapple with new Expert Mode questions as Sam relaxes on the beach. There will also be an optional 15 minutes of pre-show trivia!",
+   "cast": [
+    "Sam Denby",
+    "Ben Doyle",
+    "Adam Chase"
+   ],
+   "director": [],
+   "studio": "Independent",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-05"
+  },
+  "1000055668": {
+   "id": "1000055668",
+   "title": "Power & Glory",
+   "url": "https://www.cineworld.ie/movies/1000055668-power-glory/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/f0/fb/f0fb35d51c4b4ac00d306bc4a63e2c52.jpg",
+   "backdrops": [],
+   "genres": "Drama",
+   "runtime": null,
+   "certificate": null,
+   "apiRelease": "2026-12-04",
+   "advisory": null,
+   "synopsis": "Born into poverty and given little formal schooling, Michael Faraday finds a world of possibility in the books he encounters as a young bookbinder’s apprentice. His curiosity leads him to the lectures of Sir Humphry Davy — and to an opportunity that will change his life.\n\nAs Faraday grows from assistant to pioneering scientist, his relationship with his mentor becomes increasingly complex. At the heart of the story are two couples: Michael and Sarah Faraday, and Sir Humphry and Lady Jane Davy.\n\nBlending scientific discovery, faith, and human determination, Power & Glory explores the relationships behind an extraordinary life and the breakthroughs that helped shape the modern world.",
+   "cast": [
+    "Conor Sánchez",
+    "Andrew Harrison",
+    "Rebecca Calder",
+    "Maximillian Cherry"
+   ],
+   "director": [
+    "Norman Stone"
+   ],
+   "studio": "Independent",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-04"
+  },
+  "1000056005": {
+   "id": "1000056005",
+   "title": "Classic Secret Screening - 7th December",
+   "url": "https://www.cineworld.ie/movies/1000056005-classic-secret-screening-7th-december/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": null,
+   "backdrops": [],
+   "genres": "Other",
+   "runtime": null,
+   "certificate": null,
+   "apiRelease": "2026-12-07",
+   "advisory": null,
+   "synopsis": "",
+   "cast": [],
+   "director": [],
+   "studio": null,
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-07"
+  },
+  "1000056303": {
+   "id": "1000056303",
+   "title": "Family Boy",
+   "url": "https://www.cineworld.ie/movies/1000056303-family-boy/",
+   "announced": "2026-12-02T17:54:03.199Z",
+   "baseline": true,
+   "poster": null,
+   "backdrops": [],
+   "genres": "Drama, Thriller",
+   "runtime": 121,
+   "certificate": null,
+   "apiRelease": "2026-12-11",
+   "advisory": null,
+   "synopsis": "",
+   "cast": [
+    "Aruldoss",
+    "Mithun Manickam",
+    "Anugraha S. Nambiar",
+    "Thenappan P.L."
+   ],
+   "director": [
+    "Mithun Manickam"
+   ],
+   "studio": "Lights On Entertainment",
+   "dv": 2,
+   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "release": "2026-12-11"
+  }
  }
 }
