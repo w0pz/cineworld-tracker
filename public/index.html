@@ -38,6 +38,7 @@
 
 /* type scale: 13 / 15 / 19 / 24 / 38 / 60 — one family, width does the talking */
 * { box-sizing: border-box; }
+[hidden] { display: none !important; } /* class display rules (e.g. .btn) must not override hidden */
 body {
   margin: 0; background: var(--velvet); color: var(--screen);
   font: 400 15px/1.5 Archivo, system-ui, sans-serif; font-stretch: 100%;
