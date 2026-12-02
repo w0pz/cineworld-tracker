@@ -107,6 +107,7 @@ async function fetchMovieDetails(ids) {
         genres: m.genres || '',
         runtime: m.runtime ? Math.round(m.runtime / 60) : null,
         certificate: m.certificate || null,
+        apiRelease: m.release ? String(m.release).slice(0, 10) : null,
         advisory: fixText(m.advisory || null),
         synopsis: fixText((m.locale && m.locale.synopsis) || m.synopsis || ''),
         cast: (m.casting || []).map(fixText),
@@ -144,6 +145,19 @@ async function fetchSchedule() {
     out[movieId] = { tags: (t.moviesTags || {})[movieId] || [], shows };
   }
   return out;
+}
+
+// Every film with a page on cineworld.ie, including ones with no tickets yet. The site keeps this
+// list in a Gatsby static-query file whose name changes when the site is rebuilt, so we find it
+// through the homepage's list of static queries and remember the last one that worked.
+async function fetchListedMovies() {
+  const tryHash = async h => (await getJson(`${SITE}/page-data/sq/d/${h}.json`))?.data?.allMovie?.nodes || null;
+  if (state.allMovieHash) { try { const n = await tryHash(state.allMovieHash); if (n) return n; } catch {} }
+  const page = await getJson(`${SITE}/page-data/index/page-data.json`);
+  for (const h of page.staticQueryHashes || []) {
+    try { const n = await tryHash(h); if (n) { state.allMovieHash = h; return n; } } catch {}
+  }
+  return null;
 }
 
 let checking = null;
@@ -217,13 +231,43 @@ async function doCheck() {
       }
     }
 
+    // Coming soon: films listed on the site that have no showtimes yet.
+    let soonCount = null;
+    try {
+      const nodes = await fetchListedMovies();
+      if (nodes) {
+        const bookable = new Set(ids);
+        const listed = nodes.filter(n => !n.shouldBeHidden && !bookable.has(n.id));
+        const soonIds = new Set(listed.map(n => n.id));
+        const firstSoon = !state.soon;
+        state.soon = state.soon || {};
+        const need = [...soonIds].filter(id => !state.soon[id] || state.soon[id].dv !== DETAILS_VERSION);
+        const sd = need.length ? await fetchMovieDetails(need) : {};
+        for (const n of listed) {
+          const prev = state.soon[n.id], d = sd[n.id];
+          const base = prev || { id: n.id, title: fixText(n.title), url: `${SITE}${n.path.replace(/\/?$/, '/')}`, announced: now, baseline: firstSoon };
+          const s = state.soon[n.id] = { ...base, ...(d || {}), lastSeen: now };
+          if (d) s.release = d.apiRelease || null;
+          if (!prev && !firstSoon) ev('announced', s, { release: s.release });
+        }
+        for (const id of Object.keys(state.soon)) {
+          if (soonIds.has(id)) continue;
+          // Went on sale: note how long it was announced for on its "new" event.
+          const e = newEvents.find(x => x.movieId === id && (x.type === 'new' || x.type === 'back'));
+          if (e) e.detail = { ...(e.detail || {}), announced: state.soon[id].announced };
+          delete state.soon[id];
+        }
+        soonCount = soonIds.size;
+      }
+    } catch (err) { console.error(`[${now}] coming-soon list failed:`, err.message || err); }
+
     state.events = [...newEvents.reverse(), ...state.events].slice(0, 2000);
     state.lastCheck = now;
     state.lastError = null;
     state.checks = (state.checks || 0) + 1;
     saveState();
     const n = newEvents.filter(e => e.type === 'new').length;
-    console.log(`[${now}] checked: ${ids.length} bookable films, ${n} newly released, ${newEvents.length} events${schedule ? ', schedule refreshed' : ''}`);
+    console.log(`[${now}] checked: ${ids.length} bookable films, ${n} newly released, ${newEvents.length} events${schedule ? ', schedule refreshed' : ''}${soonCount !== null ? `, ${soonCount} coming soon` : ''}`);
   } catch (err) {
     state.lastError = { at: now, message: String(err.message || err) };
     state.lastCheck = now;

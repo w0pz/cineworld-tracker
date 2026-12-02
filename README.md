@@ -19,6 +19,9 @@ The tracker only records drops while it is running. Leave it running, or add a s
 - A film appearing there for the first time is logged as **New** (tickets released). The log
   also records **Dates** (new show days added), **Left** (no more showtimes) and **Back**
   (on sale again).
+- **Coming soon** lists films that have a page on cineworld.ie but no showtimes yet. The site keeps that list
+  in a Gatsby static-query file (`/page-data/sq/d/<hash>.json`, found via the homepage's `staticQueryHashes`).
+  New listings are logged as "announced"; when tickets open, the film shows up as a normal new drop.
 - The first run records the films already on sale as a baseline ("tracked since").
 - History is saved to `data/state.json`. Delete it to start over.
 - **Fresh ticket drops** (top of the page) lists new films and new dates. **Likely to sell out** rates films by
