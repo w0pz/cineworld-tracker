@@ -30,7 +30,7 @@
    "release": "1989-02-17",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -138,8 +138,24 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 32,
      "avg": 30
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 32,
+     "avg": 30
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 32,
+     "avg": 30
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 32,
+     "avg": 30
     }
-   ]
+   ],
+   "cats": []
   },
   "6272": {
    "id": "6272",
@@ -171,7 +187,7 @@
    "release": "2018-12-05",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-05",
@@ -231,7 +247,25 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 8,
      "avg": 8
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 8,
+     "avg": 8
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 8,
+     "avg": 8
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 8,
+     "avg": 8
     }
+   ],
+   "cats": [
+    "Family Friendly"
    ]
   },
   "8997": {
@@ -263,7 +297,7 @@
    "release": "2022-12-02",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-07"
@@ -311,8 +345,24 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 10,
      "avg": 10
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 10,
+     "avg": 10
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 10,
+     "avg": 10
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 10,
+     "avg": 10
     }
-   ]
+   ],
+   "cats": []
   },
   "26818": {
    "id": "26818",
@@ -344,7 +394,7 @@
    "release": "2025-11-28",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-09"
@@ -390,8 +440,24 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 4,
      "avg": 4
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 4,
+     "avg": 4
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 4,
+     "avg": 4
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 4,
+     "avg": 4
     }
-   ]
+   ],
+   "cats": []
   },
   "44445": {
    "id": "44445",
@@ -493,7 +559,7 @@
    "release": "2021-11-26",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-08"
@@ -585,7 +651,26 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 5,
      "avg": 5
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 5,
+     "avg": 5
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 5,
+     "avg": 5
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 5,
+     "avg": 5
     }
+   ],
+   "cats": [
+    "NEW",
+    "Family Friendly"
    ]
   },
   "197686": {
@@ -687,7 +772,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -1041,7 +1126,25 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 11,
      "avg": 5
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 11,
+     "avg": 5
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 11,
+     "avg": 5
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 11,
+     "avg": 5
     }
+   ],
+   "cats": [
+    "Family Friendly"
    ]
   },
   "226509": {
@@ -1123,7 +1226,7 @@
    "release": "2026-12-16",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-16",
@@ -2742,7 +2845,25 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 99,
      "avg": 33
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 99,
+     "avg": 33
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 99,
+     "avg": 33
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 99,
+     "avg": 33
     }
+   ],
+   "cats": [
+    "PRE-BOOK"
    ]
   },
   "296439": {
@@ -2843,7 +2964,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -3084,8 +3205,24 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 47,
      "avg": 46
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 47,
+     "avg": 46
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 47,
+     "avg": 46
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 47,
+     "avg": 46
     }
-   ]
+   ],
+   "cats": []
   },
   "312651": {
    "id": "312651",
@@ -3117,7 +3254,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -3369,8 +3506,24 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 8,
      "avg": 4
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 8,
+     "avg": 4
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 8,
+     "avg": 4
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 8,
+     "avg": 4
     }
-   ]
+   ],
+   "cats": []
   },
   "313309": {
    "id": "313309",
@@ -3519,7 +3672,7 @@
    "release": "2026-12-18",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-15",
@@ -4525,7 +4678,26 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 58,
      "avg": 7
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 58,
+     "avg": 7
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 58,
+     "avg": 7
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 58,
+     "avg": 7
     }
+   ],
+   "cats": [
+    "PREMIERE",
+    "PRE-BOOK"
    ]
   },
   "1000002678": {
@@ -4539,7 +4711,7 @@
    "release": "2026-11-11",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-03",
@@ -4800,8 +4972,24 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 50,
      "avg": 8
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 50,
+     "avg": 8
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 50,
+     "avg": 8
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 50,
+     "avg": 8
     }
-   ]
+   ],
+   "cats": []
   },
   "1000004528": {
    "id": "1000004528",
@@ -4814,7 +5002,7 @@
    "release": "2026-11-20",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-03",
@@ -5335,8 +5523,24 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 40,
      "avg": 16
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 40,
+     "avg": 16
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 40,
+     "avg": 16
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 40,
+     "avg": 16
     }
-   ]
+   ],
+   "cats": []
   },
   "1000014492": {
    "id": "1000014492",
@@ -5489,7 +5693,7 @@
    "release": "2026-11-25",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-03",
@@ -5526,16 +5730,6 @@
     "Showtime.Accessibility.Subtitled"
    ],
    "shows": [
-    {
-     "at": "2026-12-03T18:20:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 35,
-     "screen": "15",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-372684/seats"
-    },
     {
      "at": "2026-12-03T20:00:00",
      "tags": [
@@ -6052,8 +6246,24 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 35,
      "avg": 3
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 16,
+     "avg": 3
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 16,
+     "avg": 3
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 16,
+     "avg": 3
     }
-   ]
+   ],
+   "cats": []
   },
   "1000017175": {
    "id": "1000017175",
@@ -6268,7 +6478,7 @@
    "release": "2026-11-25",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-03",
@@ -6434,8 +6644,24 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 7,
      "avg": 3
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 7,
+     "avg": 3
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 7,
+     "avg": 3
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 7,
+     "avg": 3
     }
-   ]
+   ],
+   "cats": []
   },
   "1000027191": {
    "id": "1000027191",
@@ -6462,7 +6688,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -6538,7 +6764,25 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 20,
      "avg": 14
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 20,
+     "avg": 14
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 20,
+     "avg": 14
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 20,
+     "avg": 14
     }
+   ],
+   "cats": [
+    "South Asian"
    ]
   },
   "1000027246": {
@@ -6618,7 +6862,7 @@
    "release": "2026-11-27",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-03"
@@ -6708,7 +6952,25 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 27,
      "avg": 27
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 27,
+     "avg": 27
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 27,
+     "avg": 27
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 27,
+     "avg": 27
     }
+   ],
+   "cats": [
+    "NEW"
    ]
   },
   "1000033278": {
@@ -6722,7 +6984,7 @@
    "release": "2026-11-27",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-03"
@@ -6810,7 +7072,25 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 7,
      "avg": 7
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 7,
+     "avg": 7
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 7,
+     "avg": 7
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 7,
+     "avg": 7
     }
+   ],
+   "cats": [
+    "NEW"
    ]
   },
   "1000034007": {
@@ -6824,7 +7104,7 @@
    "release": "2026-11-13",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -7110,8 +7390,24 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 9,
      "avg": 6
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 9,
+     "avg": 6
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 9,
+     "avg": 6
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 9,
+     "avg": 6
     }
-   ]
+   ],
+   "cats": []
   },
   "1000036073": {
    "id": "1000036073",
@@ -7137,7 +7433,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-03",
@@ -7263,7 +7559,27 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 91,
      "avg": 46
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 91,
+     "avg": 46
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 91,
+     "avg": 46
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 91,
+     "avg": 46
     }
+   ],
+   "cats": [
+    "NEW",
+    "PREMIERE",
+    "South Asian"
    ]
   },
   "1000037745": {
@@ -7291,7 +7607,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -7367,7 +7683,25 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 43,
      "avg": 23
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 43,
+     "avg": 23
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 43,
+     "avg": 23
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 43,
+     "avg": 23
     }
+   ],
+   "cats": [
+    "South Asian"
    ]
   },
   "1000039097": {
@@ -7395,7 +7729,7 @@
    "release": "2026-12-24",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-24",
@@ -7494,8 +7828,24 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 5,
      "avg": 3
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 5,
+     "avg": 3
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 5,
+     "avg": 3
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 5,
+     "avg": 3
     }
-   ]
+   ],
+   "cats": []
   },
   "1000042502": {
    "id": "1000042502",
@@ -7519,7 +7869,7 @@
    "release": "2026-12-05",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-05",
@@ -7579,8 +7929,24 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 3,
      "avg": 3
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 3,
+     "avg": 3
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 3,
+     "avg": 3
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 3,
+     "avg": 3
     }
-   ]
+   ],
+   "cats": []
   },
   "1000044518": {
    "id": "1000044518",
@@ -7791,7 +8157,7 @@
    "release": "2026-12-18",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-15",
@@ -8290,7 +8656,26 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 98,
      "avg": 25
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 98,
+     "avg": 25
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 98,
+     "avg": 25
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 98,
+     "avg": 25
     }
+   ],
+   "cats": [
+    "PREMIERE",
+    "PRE-BOOK"
    ]
   },
   "1000051707": {
@@ -8304,7 +8689,7 @@
    "release": "2026-11-20",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-03",
@@ -8652,8 +9037,24 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 41,
      "avg": 21
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 41,
+     "avg": 21
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 41,
+     "avg": 21
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 41,
+     "avg": 21
     }
-   ]
+   ],
+   "cats": []
   },
   "1000053389": {
    "id": "1000053389",
@@ -8666,7 +9067,7 @@
    "release": "2026-11-26",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-03"
@@ -8755,7 +9156,26 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 34,
      "avg": 34
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 34,
+     "avg": 34
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 34,
+     "avg": 34
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 34,
+     "avg": 34
     }
+   ],
+   "cats": [
+    "NEW",
+    "South Asian"
    ]
   },
   "1000053408": {
@@ -8783,7 +9203,7 @@
    "release": "2026-12-03",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-05",
@@ -8858,7 +9278,26 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 52,
      "avg": 36
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 52,
+     "avg": 36
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 52,
+     "avg": 36
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 52,
+     "avg": 36
     }
+   ],
+   "cats": [
+    "NEW",
+    "South Asian"
    ]
   },
   "1000054065": {
@@ -8872,7 +9311,7 @@
    "release": "2026-11-20",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-10"
@@ -8963,7 +9402,25 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 8,
      "avg": 8
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 8,
+     "avg": 8
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 8,
+     "avg": 8
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 8,
+     "avg": 8
     }
+   ],
+   "cats": [
+    "Family Friendly"
    ]
   },
   "1000054067": {
@@ -8977,7 +9434,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-04"
@@ -9063,8 +9520,24 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 18,
      "avg": 18
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 18,
+     "avg": 18
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 18,
+     "avg": 18
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 18,
+     "avg": 18
     }
-   ]
+   ],
+   "cats": []
   },
   "1000054083": {
    "id": "1000054083",
@@ -9091,7 +9564,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -9339,7 +9812,25 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 11,
      "avg": 8
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 11,
+     "avg": 8
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 11,
+     "avg": 8
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 11,
+     "avg": 8
     }
+   ],
+   "cats": [
+    "South Asian"
    ]
   },
   "1000054445": {
@@ -9367,7 +9858,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -9445,7 +9936,25 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 70,
      "avg": 39
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 70,
+     "avg": 39
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 70,
+     "avg": 39
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 70,
+     "avg": 39
     }
+   ],
+   "cats": [
+    "South Asian"
    ]
   },
   "1000054673": {
@@ -9459,7 +9968,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -9565,8 +10074,24 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 36,
      "avg": 34
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 36,
+     "avg": 34
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 36,
+     "avg": 34
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 36,
+     "avg": 34
     }
-   ]
+   ],
+   "cats": []
   },
   "1000054674": {
    "id": "1000054674",
@@ -9579,7 +10104,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -9685,8 +10210,24 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 43,
      "avg": 34
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 43,
+     "avg": 34
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 43,
+     "avg": 34
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 43,
+     "avg": 34
     }
-   ]
+   ],
+   "cats": []
   },
   "1000054746": {
    "id": "1000054746",
@@ -9783,7 +10324,7 @@
    "release": "2026-12-03",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-03"
@@ -9867,7 +10408,25 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 15,
      "avg": 15
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 15,
+     "avg": 15
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 15,
+     "avg": 15
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 15,
+     "avg": 15
     }
+   ],
+   "cats": [
+    "NEW"
    ]
   },
   "1000055185": {
@@ -9881,7 +10440,7 @@
    "release": "2026-12-07",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-07",
@@ -9979,8 +10538,24 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 9,
      "avg": 7
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 9,
+     "avg": 7
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 9,
+     "avg": 7
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 9,
+     "avg": 7
     }
-   ]
+   ],
+   "cats": []
   },
   "1000055612": {
    "id": "1000055612",
@@ -10012,7 +10587,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "lastSeen": "2026-12-03T18:42:02.629Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -10098,8 +10673,24 @@
      "t": "2026-12-03T18:34:21.205Z",
      "max": 28,
      "avg": 13
+    },
+    {
+     "t": "2026-12-03T18:41:37.520Z",
+     "max": 28,
+     "avg": 13
+    },
+    {
+     "t": "2026-12-03T18:41:56.079Z",
+     "max": 28,
+     "avg": 13
+    },
+    {
+     "t": "2026-12-03T18:42:02.629Z",
+     "max": 28,
+     "avg": 13
     }
-   ]
+   ],
+   "cats": []
   }
  },
  "events": [
@@ -10587,16 +11178,53 @@
    }
   }
  ],
- "lastCheck": "2026-12-03T18:34:21.205Z",
+ "lastCheck": "2026-12-03T18:42:02.629Z",
  "lastError": null,
- "checks": 13,
- "lastSchedule": "2026-12-03T18:34:21.205Z",
+ "checks": 16,
+ "lastSchedule": "2026-12-03T18:42:02.629Z",
  "lastPublish": {
   "at": "2026-12-02T17:42:02.641Z",
   "ok": true
  },
  "allMovieHash": "3836549025",
  "soon": {
+  "29144": {
+   "id": "29144",
+   "title": "The Polar Express",
+   "url": "https://www.cineworld.ie/whats-on/x07a4-cineworld-cinema-dublin/",
+   "announced": "2026-12-03T18:41:37.520Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/33/c4/33c46443ea27d788ed4fae342571e325.jpg",
+   "backdrops": [
+    "https://all.web.img.acsta.net/medias/nmedia/18/35/31/37/18889982.jpg",
+    "https://all.web.img.acsta.net/medias/nmedia/18/35/31/37/18829288.jpg",
+    "https://all.web.img.acsta.net/medias/nmedia/18/35/31/37/18874494.jpg",
+    "https://all.web.img.acsta.net/medias/nmedia/18/35/31/37/18383457.jpg"
+   ],
+   "genres": "Animation, Adventure, Family",
+   "runtime": 99,
+   "certificate": "G",
+   "apiRelease": "2004-10-12",
+   "advisory": null,
+   "synopsis": "A young boy lies awake in his room one snowy Christmas Eve, excited and alert. Breathing silently. Hardly moving. Waiting. He's listening for a sound he's afraid that he might never hear--the ringing bells of Santa's sleigh. The time is five minutes to midnight. Suddenly, a thunderous roar startles the boy. Clearing the mist from his window he sees the most amazing sight--a gleaming black train rumbles to a stop right in front of his house, the steam from its powerful engine hissing through the night sky and the softly falling snowflakes. The boy rushes outside, clad only in his pajamas and slippers, and is met by the train's conductor who seems to be waiting just for him. \"Well, are you coming?\" the conductor inquires. \"Where?\" the boy asks. \"Why, to the North Pole--of course. This is the Polar Express!\" What unfolds is an adventure that follows a doubting young boy, who takes an extraordinary train ride to the North Pole; during this ride, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
+   "cast": [
+    "Tom Hanks",
+    "Leslie Harter Zemeckis",
+    "Eddie Deezen",
+    "Nona Gaye"
+   ],
+   "director": [
+    "Robert Zemeckis"
+   ],
+   "studio": "Warner Bros",
+   "dv": 2,
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2004-10-12",
+   "noPage": true,
+   "cats": [
+    "Family Friendly"
+   ]
+  },
   "60426": {
    "id": "60426",
    "title": "The Holiday",
@@ -10627,8 +11255,47 @@
    ],
    "studio": "United International Pictures",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2018-12-08"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2018-12-08",
+   "cats": []
+  },
+  "218476": {
+   "id": "218476",
+   "title": "The Grinch",
+   "url": "https://www.cineworld.ie/whats-on/x07a4-cineworld-cinema-dublin/",
+   "announced": "2026-12-03T18:41:37.520Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/c5/60/c560c1c8b6251fa3369461bca3e7b52f.jpg",
+   "backdrops": [
+    "https://all.web.img.acsta.net/pictures/18/03/09/10/04/5692107.jpg",
+    "https://all.web.img.acsta.net/pictures/18/03/09/10/04/5663982.jpg",
+    "https://all.web.img.acsta.net/pictures/18/03/09/10/04/5632731.jpg",
+    "https://all.web.img.acsta.net/pictures/18/07/12/17/09/1394984.jpg"
+   ],
+   "genres": "Animation, Family",
+   "runtime": 86,
+   "certificate": "G",
+   "apiRelease": "2021-11-26",
+   "advisory": "Very mild threat",
+   "synopsis": "The Grinch tells the story of a cynical grump who goes on a mission to steal Christmas, only to have his heart changed by a young girl's generous holiday spirit. Funny, heartwarming and visually stunning, it's a universal story about the spirit of Christmas and the indomitable power of optimism.",
+   "cast": [
+    "Benedict Cumberbatch",
+    "Cameron Seely",
+    "Pharrell Williams",
+    "Rashida Jones"
+   ],
+   "director": [
+    "Scott Mosier",
+    "Yarrow Cheney"
+   ],
+   "studio": "Universal Pictures Ireland",
+   "dv": 2,
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2021-11-26",
+   "noPage": true,
+   "cats": [
+    "Family Friendly"
+   ]
   },
   "276608": {
    "id": "276608",
@@ -10660,8 +11327,9 @@
    ],
    "studio": "Sony Pictures Ireland",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-07-29"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-07-29",
+   "cats": []
   },
   "295384": {
    "id": "295384",
@@ -10693,8 +11361,47 @@
    ],
    "studio": "Verve Pictures",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-04"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-04",
+   "cats": []
+  },
+  "312529": {
+   "id": "312529",
+   "title": "Hexed",
+   "url": "https://www.cineworld.ie/whats-on/x07a4-cineworld-cinema-dublin/",
+   "announced": "2026-12-03T18:41:37.520Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/a3/f0/a3f026a02bef6b19103f3bc53c995f47.jpg",
+   "backdrops": [
+    "https://all.web.img.acsta.net/img/c4/a3/c4a39fdcb644579b9a7f1728159f0cf6.jpg",
+    "https://all.web.img.acsta.net/img/30/e3/30e37f81d15a4e8298cb31840dcf6d2b.jpg",
+    "https://all.web.img.acsta.net/img/1a/47/1a47ec0ca1be8e310444579a0251501c.jpg",
+    "https://all.web.img.acsta.net/img/60/0d/600ddf60b5298e21a1d580eb5258a886.jpg"
+   ],
+   "genres": "Animation, Family, Fantasy, Adventure, Comedy",
+   "runtime": 106,
+   "certificate": "G",
+   "apiRelease": "2026-11-27",
+   "advisory": "Mild fantasy violence, threat and rude humour.",
+   "synopsis": "In Walt Disney Animation Studios' all-new magical coming-of-age saga, “Hexed,” an impulsive and unconventional teenage girl named Billie (voice of Hailee Steinfeld) discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice (voice of Rashida Jones), they uncover family mysteries that could change the world of witches forever.",
+   "cast": [
+    "Hailee Steinfeld",
+    "Rashida Jones",
+    "Jodie Foster",
+    "Walton Goggins"
+   ],
+   "director": [
+    "Fawn Veerasunthorn",
+    "Jason Hand"
+   ],
+   "studio": "Walt Disney",
+   "dv": 2,
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-11-27",
+   "noPage": true,
+   "cats": [
+    "Family Friendly"
+   ]
   },
   "324523": {
    "id": "324523",
@@ -10721,8 +11428,9 @@
    ],
    "studio": "Cinedex",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-04"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-04",
+   "cats": []
   },
   "1000019737": {
    "id": "1000019737",
@@ -10749,8 +11457,9 @@
    ],
    "studio": "MetFilm",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-04"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-04",
+   "cats": []
   },
   "1000021740": {
    "id": "1000021740",
@@ -10782,8 +11491,9 @@
    ],
    "studio": "Walt Disney",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-04"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-04",
+   "cats": []
   },
   "1000022460": {
    "id": "1000022460",
@@ -10815,8 +11525,9 @@
    ],
    "studio": "Curzon",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-04"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-04",
+   "cats": []
   },
   "1000022573": {
    "id": "1000022573",
@@ -10848,8 +11559,46 @@
    ],
    "studio": "Bulldog Film Distribution",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-04"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-04",
+   "cats": []
+  },
+  "1000026918": {
+   "id": "1000026918",
+   "title": "Ramayana: Rise of A Legend",
+   "url": "https://www.cineworld.ie/whats-on/x07a4-cineworld-cinema-dublin/",
+   "announced": "2026-12-03T18:41:37.520Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/36/e4/36e4fc3b64a86dfc792bfed6c5455d88.jpg",
+   "backdrops": [
+    "https://all.web.img.acsta.net/img/d7/88/d78803150361b482b3981c4097929cd4.jpg",
+    "https://all.web.img.acsta.net/img/32/01/320112c12128fed5e4402e7da770f48d.jpg",
+    "https://all.web.img.acsta.net/img/c0/1f/c01fc73b30ef0b591037757ee1b41ea9.jpg",
+    "https://all.web.img.acsta.net/img/08/c2/08c2e6afa36fa041ab7f3faebbac3dc5.jpg"
+   ],
+   "genres": "Action, Adventure, Fantasy",
+   "runtime": 195,
+   "certificate": "12A",
+   "apiRelease": "2026-11-05",
+   "advisory": null,
+   "synopsis": "For millions around the world, the Ramayana is a living legacy passed from one generation to the next, with themes of duty, courage, compassion, sacrifice, and righteousness that have shaped literature, art, and culture across civilizations.",
+   "cast": [
+    "Ranbir Kapoor",
+    "Sai Pallavi",
+    "Yash",
+    "Ravi Dubey"
+   ],
+   "director": [
+    "Nitesh Tiwari"
+   ],
+   "studio": "Sony Pictures Ireland",
+   "dv": 2,
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-11-05",
+   "noPage": true,
+   "cats": [
+    "South Asian"
+   ]
   },
   "1000027107": {
    "id": "1000027107",
@@ -10872,8 +11621,9 @@
    ],
    "studio": "Independent",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-11"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-11",
+   "cats": []
   },
   "1000028068": {
    "id": "1000028068",
@@ -10900,8 +11650,9 @@
    ],
    "studio": "Cinemien Film",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-07"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-07",
+   "cats": []
   },
   "1000032391": {
    "id": "1000032391",
@@ -10924,8 +11675,9 @@
    ],
    "studio": "Piece of Magic Entertainment",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-07"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-07",
+   "cats": []
   },
   "1000037141": {
    "id": "1000037141",
@@ -10952,8 +11704,41 @@
    ],
    "studio": "MUBI",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-04"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-04",
+   "cats": []
+  },
+  "1000038797": {
+   "id": "1000038797",
+   "title": "Aakasamlo Oka Tara",
+   "url": "https://www.cineworld.ie/whats-on/x07a4-cineworld-cinema-dublin/",
+   "announced": "2026-12-03T18:41:37.520Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/90/80/908077c14cb25e82072d8fda1546f041.jpg",
+   "backdrops": [],
+   "genres": "Drama, Action, Adventure",
+   "runtime": 160,
+   "certificate": "12A",
+   "apiRelease": "2026-11-20",
+   "advisory": "Moderate violence and threat. Scene of domestic abuse",
+   "synopsis": "A village girl dreams of becoming an astronaut despite early marriage and social barriers. With her husband's support, she chases her dream until he becomes her biggest obstacle.",
+   "cast": [
+    "Satvika Veeravalli",
+    "Dulquer Salmaan",
+    "Keshav Deepak",
+    "Shruti Haasan"
+   ],
+   "director": [
+    "Pavan Sadineni"
+   ],
+   "studio": "Magic Rays Entertainments",
+   "dv": 2,
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-11-20",
+   "noPage": true,
+   "cats": [
+    "South Asian"
+   ]
   },
   "1000043021": {
    "id": "1000043021",
@@ -10980,8 +11765,9 @@
    ],
    "studio": "Trafalgar Releasing",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-05"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-05",
+   "cats": []
   },
   "1000047975": {
    "id": "1000047975",
@@ -11008,8 +11794,11 @@
    ],
    "studio": "Bakrania Media",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-04"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-04",
+   "cats": [
+    "South Asian"
+   ]
   },
   "1000048791": {
    "id": "1000048791",
@@ -11036,8 +11825,9 @@
    ],
    "studio": "Magnetes Pictures",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-04"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-04",
+   "cats": []
   },
   "1000049599": {
    "id": "1000049599",
@@ -11069,8 +11859,67 @@
    ],
    "studio": "Trinity Films",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-04"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-04",
+   "cats": []
+  },
+  "1000051859": {
+   "id": "1000051859",
+   "title": "Festive Fun with Peppa Cinema Experience",
+   "url": "https://www.cineworld.ie/whats-on/x07a4-cineworld-cinema-dublin/",
+   "announced": "2026-12-03T18:41:37.520Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/06/f5/06f5300bcc15aa52fc9f98c9ec77cc99.jpg",
+   "backdrops": [
+    "https://all.web.img.acsta.net/img/00/3d/003d305b53fcc0ecdaa85e342c3a7fd8.jpg",
+    "https://all.web.img.acsta.net/img/a2/a0/a2a0e59c0acba9a360236f1eb5994554.jpg",
+    "https://all.web.img.acsta.net/img/57/3b/573b05e88feaffea077edca970a08987.jpg",
+    "https://all.web.img.acsta.net/img/bc/8c/bc8c744692befb2532014362a88e51e7.jpg"
+   ],
+   "genres": "Animation",
+   "runtime": 60,
+   "certificate": "G",
+   "apiRelease": "2026-11-14",
+   "advisory": null,
+   "synopsis": "Join Peppa Pig and her family at the cinema for a festive big-screen experience as they celebrate Evie’s first Christmas! Share in the excitement of the holidays as the family of five reflect on treasured festive memories. From snowy adventures and holiday plays to decorating the tree, this hour-long cinema experience brings together 7 classic festive-themed Peppa Pig episodes and 4 brand-new songs that little ones can dance and sing along to. Filled with laughter, music and heartwarming moments, this special cinema experience is the perfect family day out during the holiday season. So grab your hats, scarves and gloves and enjoy the holiday magic along with your favorite piggies at the Festive Fun with Peppa Cinema Experience!",
+   "cast": [],
+   "director": [
+    "Mark Baker",
+    "Neville Astley"
+   ],
+   "studio": "Trafalgar Releasing",
+   "dv": 2,
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-11-14",
+   "noPage": true,
+   "cats": [
+    "Family Friendly"
+   ]
+  },
+  "1000052493": {
+   "id": "1000052493",
+   "title": "CBeebies Panto 2026: Treasure Island",
+   "url": "https://www.cineworld.ie/whats-on/x07a4-cineworld-cinema-dublin/",
+   "announced": "2026-12-03T18:41:37.520Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/46/1c/461c57932f0f66b4d944c690a241304f.png",
+   "backdrops": [],
+   "genres": "Other",
+   "runtime": 70,
+   "certificate": "G",
+   "apiRelease": "2026-11-20",
+   "advisory": "Suitable for all ages",
+   "synopsis": "The CBeebies Christmas Panto 2026 sets sail for Liverpool with a swashbuckling adventure full of CBeebies stars!",
+   "cast": [],
+   "director": [],
+   "studio": "Vue Entertainment",
+   "dv": 2,
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-11-20",
+   "noPage": true,
+   "cats": [
+    "Family Friendly"
+   ]
   },
   "1000052688": {
    "id": "1000052688",
@@ -11097,8 +11946,9 @@
    ],
    "studio": "Wacky Events UK Limited",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-04"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-04",
+   "cats": []
   },
   "1000053150": {
    "id": "1000053150",
@@ -11124,8 +11974,9 @@
    ],
    "studio": "Dreamz Entertainment",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-04"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-04",
+   "cats": []
   },
   "1000053637": {
    "id": "1000053637",
@@ -11149,8 +12000,9 @@
    ],
    "studio": "Independent",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-04"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-04",
+   "cats": []
   },
   "1000054031": {
    "id": "1000054031",
@@ -11177,8 +12029,9 @@
    ],
    "studio": "Independent",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-04"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-04",
+   "cats": []
   },
   "1000054118": {
    "id": "1000054118",
@@ -11204,8 +12057,9 @@
    ],
    "studio": "Independent",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-04"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-04",
+   "cats": []
   },
   "1000054446": {
    "id": "1000054446",
@@ -11232,8 +12086,41 @@
    ],
    "studio": "TGS Cinemas Limited",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-04"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-04",
+   "cats": []
+  },
+  "1000054459": {
+   "id": "1000054459",
+   "title": "Sanjog",
+   "url": "https://www.cineworld.ie/whats-on/x07a4-cineworld-cinema-dublin/",
+   "announced": "2026-12-03T18:41:37.520Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/16/ae/16ae3b235cc2c6a3cf7edca7aa1e8e6e.jpg",
+   "backdrops": [],
+   "genres": "Comedy, Family, Romance",
+   "runtime": 124,
+   "certificate": null,
+   "apiRelease": "2026-11-27",
+   "advisory": null,
+   "synopsis": "To avoid marriage, carefree Harman fakes a secret wedding. Chaos ensues when his family demands to meet the bride, triggering a hilarious chain of fake events and unexpected romance.",
+   "cast": [
+    "Karamjit Anmol",
+    "Balwinder Begowal",
+    "Sukhi Chahal",
+    "Jassie Gill"
+   ],
+   "director": [
+    "Harish Gargi"
+   ],
+   "studio": "Seven Colors Entertainment",
+   "dv": 2,
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-11-27",
+   "noPage": true,
+   "cats": [
+    "South Asian"
+   ]
   },
   "1000054916": {
    "id": "1000054916",
@@ -11259,8 +12146,9 @@
    ],
    "studio": "Independent",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-04"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-04",
+   "cats": []
   },
   "1000055088": {
    "id": "1000055088",
@@ -11284,8 +12172,41 @@
    "director": [],
    "studio": "Independent",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-05"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-05",
+   "cats": []
+  },
+  "1000055559": {
+   "id": "1000055559",
+   "title": "Idupu Kayitham",
+   "url": "https://www.cineworld.ie/whats-on/x07a4-cineworld-cinema-dublin/",
+   "announced": "2026-12-03T18:41:37.520Z",
+   "baseline": true,
+   "poster": "https://all.web.img.acsta.net/img/da/76/da76131b170ee9707c1b5091ccc24357.jpg",
+   "backdrops": [],
+   "genres": "Romance, Drama, Comedy",
+   "runtime": 140,
+   "certificate": null,
+   "apiRelease": "2026-12-11",
+   "advisory": null,
+   "synopsis": "Srinivas searches for his ideal partner and finds Srilatha. Their love story blossoms into marriage with heartwarming romantic moments, but happiness turns to heartbreak when a divorce paper threatens their relationship.",
+   "cast": [
+    "Priyadarshi",
+    "Naga Durga",
+    "Abhinav Gomatam",
+    "Mime Madhu"
+   ],
+   "director": [
+    "Vamsi Reddy Dondapati"
+   ],
+   "studio": "Prathyangira Cinemas",
+   "dv": 2,
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-11",
+   "noPage": true,
+   "cats": [
+    "South Asian"
+   ]
   },
   "1000055668": {
    "id": "1000055668",
@@ -11312,8 +12233,9 @@
    ],
    "studio": "Independent",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-04"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-04",
+   "cats": []
   },
   "1000056005": {
    "id": "1000056005",
@@ -11333,8 +12255,10 @@
    "director": [],
    "studio": null,
    "dv": 2,
-   "lastSeen": "2026-12-03T18:34:21.205Z",
-   "release": "2026-12-07"
+   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "release": "2026-12-07",
+   "cats": []
   }
- }
+ },
+ "catsInit": true
 }
