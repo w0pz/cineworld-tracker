@@ -117,6 +117,16 @@ h2 { font-size: 38px; line-height: 1; margin: 0 0 6px; }
 .when { font-size: 13px; text-align: right; font-stretch: 85%; font-variant-numeric: tabular-nums; }
 .when b { display: block; font-size: 15px; font-weight: 600; }
 
+/* ---------- watchlist ---------- */
+.wform { display: flex; gap: 8px; margin-bottom: 16px; max-width: 520px; }
+.wform input { flex: 1; font-size: 15px; padding: 8px 10px; }
+.wrow { grid-template-columns: 40px minmax(0, 1fr) auto 32px; cursor: default; }
+.wrow.found { cursor: pointer; }
+.wrow .q { font-size: 13px; color: var(--dim); }
+.rm { all: unset; cursor: pointer; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 4px; color: var(--dim); font-size: 18px; }
+.rm:hover { color: var(--screen); background: var(--aisle); }
+.rm:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
 /* ---------- everything on sale ---------- */
 .tools { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin-bottom: 24px; }
 .filters { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-right: auto; }
@@ -202,6 +212,9 @@ dialog::backdrop { background: rgba(10, 5, 7, .72); }
   .grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 24px 14px; }
   .row { grid-template-columns: 40px minmax(0, 1fr); }
   .row .meter, .row .when { grid-column: 2; text-align: left; }
+  .wrow { grid-template-columns: 40px minmax(0, 1fr) 32px; }
+  .wrow .when { grid-column: 2; grid-row: 2; }
+  .wrow .rm { grid-column: 3; grid-row: 1; }
   .tools { align-items: stretch; }
   input.field { flex: 1; width: auto; }
   .ph-head { padding: 72px 16px 16px; }
@@ -235,6 +248,16 @@ dialog::backdrop { background: rgba(10, 5, 7, .72); }
   </div>
   <div class="rail" id="drops"></div>
   <p class="also" id="also"></p>
+
+  <section id="watchSec" aria-labelledby="watchH">
+    <h2 class="cond" id="watchH">Watchlist</h2>
+    <p class="sub" id="watchSub">Add films you've seen in the Cineworld app. Each check looks for them on cineworld.ie and tells you when they get a page or tickets.</p>
+    <form class="wform" id="watchForm">
+      <input class="field" id="watchInput" type="text" placeholder="Film name, for example Avatar" aria-label="Film name to watch for" autocomplete="off" maxlength="80">
+      <button class="btn" type="submit">Add to watchlist</button>
+    </form>
+    <ul class="rows" id="watchRows"></ul>
+  </section>
 
   <section id="soldSec" aria-labelledby="soldH">
     <h2 class="cond" id="soldH">Selling out</h2>
@@ -295,7 +318,7 @@ dialog::backdrop { background: rgba(10, 5, 7, .72); }
 
 <script>
 const $ = s => document.querySelector(s);
-let S = null, filter = 'all', logFilter = 'all';
+let S = null, filter = 'all', logFilter = 'all', renderedOnce = false;
 const store = {
   get(k) { try { return localStorage.getItem(k); } catch { return null; } },
   set(k, v) { try { localStorage.setItem(k, v); } catch {} },
@@ -503,6 +526,72 @@ function renderRows() {
   }).join('');
 }
 
+// ---------- watchlist ----------
+// Titles typed by you (e.g. Unlimited screenings seen in the app), kept in this browser only.
+// Each item: { q: typed text, added: ISO time, status: 'none' | 'listed' | 'onsale' }.
+let WATCH = [];
+try { WATCH = JSON.parse(store.get('cw-watch') || '[]'); } catch {}
+const saveWatch = () => store.set('cw-watch', JSON.stringify(WATCH));
+const norm = s => String(s).normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase()
+  .replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, ' ').trim();
+// Every typed word must appear in the title as a whole word ("avatar" matches "Avatar: Fire and Ash").
+function watchMatches(q) {
+  const words = norm(q).split(' ').filter(Boolean);
+  const hit = m => { const t = ` ${norm(m.title)} `; return words.length && words.every(w => t.includes(` ${w} `)); };
+  return { onSale: active().filter(hit), soon: Object.values(S.soon || {}).filter(hit) };
+}
+const RANK = { none: 0, listed: 1, onsale: 2 };
+const watchStatus = r => r.onSale.length ? 'onsale' : r.soon.length ? 'listed' : 'none';
+
+function renderWatch() {
+  $('#watchSub').hidden = WATCH.length > 0;
+  $('#watchRows').hidden = !WATCH.length;
+  $('#watchRows').innerHTML = WATCH.map((w, i) => {
+    const r = watchMatches(w.q);
+    const films = [...r.onSale, ...r.soon].slice(0, 3);
+    const rm = `<button class="rm" data-unwatch="${i}" aria-label="Remove ${esc(w.q)} from watchlist">×</button>`;
+    if (!films.length) return `<li class="row wrow">
+      <div class="ph"></div>
+      <div><span class="rt">${esc(w.q)}</span><div class="rw">Not on cineworld.ie yet. Added ${ago(w.added)}.</div></div>
+      <div class="when dim">Waiting</div>${rm}</li>`;
+    return films.map((m, k) => {
+      const onSale = !!S.movies[m.id]?.active, b = onSale && bestShow(m);
+      return `<li class="row wrow found" data-open="${esc(m.id)}">
+        ${m.poster ? `<img src="${esc(img(m.poster, 'c_120_180'))}" alt="" loading="lazy">` : '<div class="ph"></div>'}
+        <div><button class="rt" data-open="${esc(m.id)}">${esc(m.title)}</button>
+          <div class="rw">${onSale ? 'On sale' : `Listed on cineworld.ie, no tickets yet${m.release ? `. Out ${fmtDay(m.release)}` : ''}`}${norm(m.title) !== norm(w.q) ? `. You typed “${esc(w.q)}”` : ''}.</div></div>
+        <div class="when">${onSale ? (b ? `<span class="go"><b>${fmtShow(b)}</b></span><span class="dim">earliest you can go</span>` : '<span class="dim">No time fits your hours</span>') : '<span class="dim">Waiting for tickets</span>'}</div>
+        ${k === 0 ? rm : '<span></span>'}</li>`;
+    }).join('');
+  }).join('');
+}
+// Alert when a watched title moves up: not listed → listed → on sale.
+function checkWatch(alert) {
+  let changed = false;
+  for (const w of WATCH) {
+    const r = watchMatches(w.q), st = watchStatus(r);
+    if (w.status && RANK[st] > RANK[w.status] && alert && 'Notification' in window && Notification.permission === 'granted') {
+      const m = r.onSale[0] || r.soon[0];
+      const n = new Notification(st === 'onsale' ? `Watchlist: ${m.title} is on sale` : `Watchlist: ${m.title} is on cineworld.ie`,
+        { body: st === 'onsale' ? 'Tickets are available at Cineworld Dublin.' : 'It has a page now. No tickets yet.', icon: posterUrl(m) || undefined });
+      n.onclick = () => { window.focus(); openFilm(m.id); };
+    }
+    if (w.status !== st) { w.status = st; changed = true; }
+  }
+  if (changed) saveWatch();
+}
+$('#watchForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const q = $('#watchInput').value.trim();
+  if (!q || !norm(q)) return;
+  if (!WATCH.some(w => norm(w.q) === norm(q))) {
+    WATCH.unshift({ q, added: new Date().toISOString(), status: S ? watchStatus(watchMatches(q)) : null });
+    saveWatch();
+  }
+  $('#watchInput').value = '';
+  if (S) renderWatch();
+});
+
 // ---------- coming soon ----------
 // Listed on cineworld.ie with no showtimes. Old pages (released over two weeks ago) are left out.
 const soonFilms = () => {
@@ -511,6 +600,7 @@ const soonFilms = () => {
     .sort((a, b) => (a.release || '9').localeCompare(b.release || '9') || a.title.localeCompare(b.title));
 };
 const outLine = m => {
+  if (m.cats?.includes('Special Screenings')) return `<span class="dim">Special screening${m.release ? `, ${fmtDay(m.release)}` : ''}</span>`;
   if (!m.release) return '<span class="dim">No release date yet</span>';
   const d = m.release.slice(0, 10), t = todayStr();
   return `<span class="dim">${d <= t ? `Out now, no tickets here yet` : `Out ${fmtDay(d)}, ${until(d)}`}</span>`;
@@ -599,14 +689,16 @@ function openFilm(id) {
       <p class="credits">${[m.cast?.length && `With <b>${esc(list(m.cast))}</b>.`, m.director?.length && `Directed by <b>${esc(list(m.director))}</b>.`,
         m.release && `${m.release.slice(0, 10) > todayStr() ? 'Out' : 'Released'} ${fmtLong(m.release)}.`,
         soon ? `${m.baseline ? 'Listed since' : 'Announced'} ${fmtTime(m.announced)}.` : `${m.baseline ? 'Tracked since' : 'On sale since'} ${fmtTime(m.firstSeen)}.`,
-        m.advisory && `${esc(m.advisory)}.`].filter(Boolean).join(' ')}</p>
+        m.advisory && `${esc(m.advisory)}.`,
+        m.cats?.length && `Cineworld lists it under ${esc(list(m.cats.map(c => c.toLowerCase() === c ? cap(c) : c)))}.`,
+        m.noPage && 'It has no film page on cineworld.ie yet.'].filter(Boolean).join(' ')}</p>
       <div class="pick">
         ${soon ? `<div><div class="big">No tickets yet</div>
             <div>${m.release ? `Out ${fmtLong(m.release)}. ` : ''}It moves to the top of this page as soon as Cineworld Dublin opens bookings.</div></div>`
         : best ?`<div><div class="big go">${fmtLong(best.at)}, ${best.at.slice(11, 16)}</div>
             <div>The earliest you can go, ${until(best.at)}. ${100 - (best.occ ?? 0)}% of seats free${best.screen ? ` in screen ${esc(best.screen)}` : ''}, ends around ${endTime(best, m)}.</div></div>`
           : `<div class="dim">${days.length ? `None of the ${upcoming(m).length} showtimes fit your hours. <a href="#" data-hours>Change my hours</a>.` : 'No upcoming showtimes.'}</div>`}
-        <div class="btns">${best ? `<a class="btn primary" href="${esc(best.link || m.url)}" target="_blank" rel="noopener">Book this screening</a>` : ''}<a class="btn" href="${esc(m.url)}" target="_blank" rel="noopener">Open on cineworld.ie</a></div>
+        <div class="btns">${best ? `<a class="btn primary" href="${esc(best.link || m.url)}" target="_blank" rel="noopener">Book this screening</a>` : ''}<a class="btn" href="${esc(m.url)}" target="_blank" rel="noopener">${m.noPage ? 'Open What’s On at cineworld.ie' : 'Open on cineworld.ie'}</a></div>
       </div>
       ${days.length ? `<p class="note">Choose a time to pick seats on cineworld.ie. Faded times clash with your hours.</p>${days.map(([day, shows]) => `
         <div class="day"><h4>${fmtDay(day)} <span>${until(day)}</span></h4><div class="times">${shows.map(s => {
@@ -634,11 +726,14 @@ function render() {
   eb.style.display = S.lastError ? 'block' : 'none';
   if (S.lastError) eb.textContent = `The check at ${fmtTime(S.lastError.at)} couldn't reach cineworld.ie (${S.lastError.message}). Showing the last good data.`;
   $('#foot').textContent = `Showtimes and seat counts come from cineworld.ie for Cineworld Dublin. ${STATIC_MODE ? 'This page is updated by the tracker running on your PC.' : `Checked automatically every ${every(S.pollMinutes)}.`}`;
-  renderLead(); renderRows(); renderSoon(); renderGrid(); renderLog();
+  checkWatch(renderedOnce); renderedOnce = true;
+  renderLead(); renderWatch(); renderRows(); renderSoon(); renderGrid(); renderLog();
 }
 
 document.addEventListener('click', e => {
   if (e.target.closest('[data-hours]')) { e.preventDefault(); openHours(); return; }
+  const un = e.target.closest('[data-unwatch]');
+  if (un) { e.preventDefault(); e.stopPropagation(); WATCH.splice(+un.dataset.unwatch, 1); saveWatch(); renderWatch(); $('#watchInput').focus(); return; }
   const o = e.target.closest('[data-open]');
   if (o) { e.preventDefault(); openFilm(o.dataset.open); return; }
   const f = e.target.closest('[data-filter]');

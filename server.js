@@ -231,24 +231,45 @@ async function doCheck() {
       }
     }
 
+    // Cineworld's own live groupings (New, Premiere, Pre-book, Special Screenings, ...). Recorded on
+    // each film, and any film in a group that has no page yet still counts as coming soon.
+    const catsById = {};
+    try {
+      const cats = await getJson(`${API}/categories`);
+      const groups = [...(cats.circuit || []), ...((cats.theaters || {})[THEATER_ID] || [])];
+      for (const g of groups) for (const id of g.movieIds || []) (catsById[id] ||= new Set()).add(g.label);
+      for (const id of ids) state.movies[id].cats = [...(catsById[id] || [])];
+    } catch (err) { console.error(`[${now}] categories failed:`, err.message || err); }
+
     // Coming soon: films listed on the site that have no showtimes yet.
     let soonCount = null;
     try {
       const nodes = await fetchListedMovies();
       if (nodes) {
         const bookable = new Set(ids);
-        const listed = nodes.filter(n => !n.shouldBeHidden && !bookable.has(n.id));
+        // Films only known from a category get a stub node; they have no film page, so link What's On.
+        const known = new Set(nodes.map(n => n.id));
+        // Categories keep films after their run ends, so skip any we've already seen on sale.
+        const fromCats = Object.keys(catsById).filter(id => !known.has(id) && !state.movies[id])
+          .map(id => ({ id, title: `Film ${id}`, path: '/whats-on/x07a4-cineworld-cinema-dublin', fromCategory: true }));
+        const listed = [...nodes, ...fromCats].filter(n => !n.shouldBeHidden && !bookable.has(n.id));
         const soonIds = new Set(listed.map(n => n.id));
         const firstSoon = !state.soon;
+        const firstCats = !state.catsInit; // first run with categories: their films are a baseline, not news
+        state.catsInit = true;
         state.soon = state.soon || {};
         const need = [...soonIds].filter(id => !state.soon[id] || state.soon[id].dv !== DETAILS_VERSION);
         const sd = need.length ? await fetchMovieDetails(need) : {};
         for (const n of listed) {
           const prev = state.soon[n.id], d = sd[n.id];
-          const base = prev || { id: n.id, title: fixText(n.title), url: `${SITE}${n.path.replace(/\/?$/, '/')}`, announced: now, baseline: firstSoon };
+          const quiet = firstSoon || (n.fromCategory && firstCats);
+          const base = prev || { id: n.id, title: fixText(n.title), url: `${SITE}${n.path.replace(/\/?$/, '/')}`, announced: now, baseline: quiet };
           const s = state.soon[n.id] = { ...base, ...(d || {}), lastSeen: now };
           if (d) s.release = d.apiRelease || null;
-          if (!prev && !firstSoon) ev('announced', s, { release: s.release });
+          // A film with no page on cineworld.ie: keep the What's On link instead of a guessed film URL.
+          if (n.fromCategory) { s.url = base.url; s.noPage = true; } else delete s.noPage;
+          s.cats = [...(catsById[n.id] || [])];
+          if (!prev && !quiet) ev('announced', s, { release: s.release });
         }
         for (const id of Object.keys(state.soon)) {
           if (soonIds.has(id)) continue;

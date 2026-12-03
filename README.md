@@ -22,6 +22,11 @@ The tracker only records drops while it is running. Leave it running, or add a s
 - **Coming soon** lists films that have a page on cineworld.ie but no showtimes yet. The site keeps that list
   in a Gatsby static-query file (`/page-data/sq/d/<hash>.json`, found via the homepage's `staticQueryHashes`).
   New listings are logged as "announced"; when tickets open, the film shows up as a normal new drop.
+  It also reads Cineworld's live `categories` API (New, Premiere, Pre-book, Special Screenings, ...): films in a
+  category with no page and never seen on sale are added too, and each film's categories show in its panel.
+- **Watchlist**: type films you see in the Cineworld app (e.g. Unlimited screenings, which the website doesn't
+  list). It's stored in your browser only; each refresh matches the titles against cineworld.ie and alerts you
+  when one gets a page or tickets.
 - The first run records the films already on sale as a baseline ("tracked since").
 - History is saved to `data/state.json`. Delete it to start over.
 - **Fresh ticket drops** (top of the page) lists new films and new dates. **Likely to sell out** rates films by
