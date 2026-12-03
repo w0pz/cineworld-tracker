@@ -30,7 +30,7 @@
    "release": "1989-02-17",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -64,7 +64,7 @@
       "Showtime.Event.BigScreenClassics",
       "Format.Projection.Digital"
      ],
-     "occ": 31,
+     "occ": 32,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374866/seats"
     },
@@ -75,7 +75,7 @@
       "Showtime.Event.BigScreenClassics",
       "Format.Projection.Digital"
      ],
-     "occ": 29,
+     "occ": 30,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374874/seats"
     },
@@ -86,7 +86,7 @@
       "Showtime.Event.BigScreenClassics",
       "Format.Projection.Digital"
      ],
-     "occ": 30,
+     "occ": 31,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374877/seats"
     },
@@ -133,6 +133,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 31,
      "avg": 30
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 32,
+     "avg": 30
     }
    ]
   },
@@ -166,7 +171,7 @@
    "release": "2018-12-05",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-05",
@@ -185,7 +190,7 @@
       "Showtime.Event.BigScreenClassics",
       "Format.Projection.Laser"
      ],
-     "occ": 5,
+     "occ": 8,
      "screen": "6",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374871/seats"
     },
@@ -221,6 +226,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 8,
      "avg": 7
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 8,
+     "avg": 8
     }
    ]
   },
@@ -253,7 +263,7 @@
    "release": "2022-12-02",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-07"
@@ -271,7 +281,7 @@
       "Showtime.Event.BigScreenClassics",
       "Format.Projection.Laser"
      ],
-     "occ": 7,
+     "occ": 10,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-373899/seats"
     }
@@ -296,6 +306,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 7,
      "avg": 7
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 10,
+     "avg": 10
     }
    ]
   },
@@ -329,7 +344,7 @@
    "release": "2025-11-28",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-09"
@@ -345,7 +360,7 @@
       "Format.Projection.Digital",
       "Showtime.Event.BigScreenClassics"
      ],
-     "occ": 3,
+     "occ": 4,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-373901/seats"
     }
@@ -370,6 +385,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 3,
      "avg": 3
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 4,
+     "avg": 4
     }
    ]
   },
@@ -385,7 +405,7 @@
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
    "lastSeen": "2026-12-02T17:54:39.007Z",
-   "active": true,
+   "active": false,
    "days": [
     "2026-12-02"
    ],
@@ -413,19 +433,7 @@
     "Showtime.Event.BigScreenClassics",
     "Format.Projection.Laser"
    ],
-   "shows": [
-    {
-     "at": "2026-12-02T19:00:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Showtime.Event.BigScreenClassics",
-      "Format.Projection.Laser"
-     ],
-     "occ": 14,
-     "screen": "11",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374510/seats"
-    }
-   ],
+   "shows": [],
    "occHist": [
     {
      "t": "2026-11-25T22:25:41.602Z",
@@ -485,10 +493,9 @@
    "release": "2021-11-26",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
-    "2026-12-02",
     "2026-12-08"
    ],
    "backdrops": [
@@ -517,24 +524,13 @@
    ],
    "shows": [
     {
-     "at": "2026-12-02T20:30:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Showtime.Event.BigScreenClassics",
-      "Format.Projection.Laser"
-     ],
-     "occ": 9,
-     "screen": "10",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374507/seats"
-    },
-    {
      "at": "2026-12-08T19:00:00",
      "tags": [
       "Format.Projection.Digital",
       "Showtime.Event.BigScreenClassics",
       "Format.Projection.Laser"
      ],
-     "occ": 3,
+     "occ": 5,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-373900/seats"
     }
@@ -584,6 +580,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 9,
      "avg": 6
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 5,
+     "avg": 5
     }
    ]
   },
@@ -686,7 +687,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -756,7 +757,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 6,
+     "occ": 7,
      "screen": "13",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374776/seats"
     },
@@ -776,7 +777,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 3,
+     "occ": 4,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374663/seats"
     },
@@ -795,7 +796,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 6,
+     "occ": 11,
      "screen": "13",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374778/seats"
     },
@@ -806,7 +807,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 4,
+     "occ": 6,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374666/seats"
     },
@@ -816,7 +817,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 3,
+     "occ": 4,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374667/seats"
     },
@@ -913,7 +914,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 3,
+     "occ": 4,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374674/seats"
     },
@@ -1035,6 +1036,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 7,
      "avg": 4
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 11,
+     "avg": 5
     }
    ]
   },
@@ -1117,7 +1123,7 @@
    "release": "2026-12-16",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-16",
@@ -1191,7 +1197,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 34,
+     "occ": 36,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370152/seats"
     },
@@ -1202,7 +1208,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 39,
+     "occ": 41,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370153/seats"
     },
@@ -1215,7 +1221,7 @@
       "Format.Projection.Digital",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 99,
+     "occ": 98,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369478/seats"
     },
@@ -1226,7 +1232,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 29,
+     "occ": 31,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369529/seats"
     },
@@ -1237,7 +1243,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 35,
+     "occ": 37,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370151/seats"
     },
@@ -1261,7 +1267,7 @@
       "Format.Projection.Digital",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 98,
+     "occ": 97,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369479/seats"
     },
@@ -1272,7 +1278,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 67,
+     "occ": 70,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369539/seats"
     },
@@ -1284,7 +1290,7 @@
       "Format.Projection.Laser",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 75,
+     "occ": 77,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370150/seats"
     },
@@ -1321,7 +1327,7 @@
       "Format.Projection.Laser",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 82,
+     "occ": 83,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369536/seats"
     },
@@ -1333,7 +1339,7 @@
       "Format.Projection.Laser",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 77,
+     "occ": 78,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370149/seats"
     },
@@ -1344,7 +1350,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 56,
+     "occ": 59,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370156/seats"
     },
@@ -1357,7 +1363,7 @@
       "Format.Projection.Digital",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 97,
+     "occ": 99,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369481/seats"
     },
@@ -1369,7 +1375,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Digital"
      ],
-     "occ": 59,
+     "occ": 62,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369499/seats"
     },
@@ -1380,7 +1386,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 8,
+     "occ": 9,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370158/seats"
     },
@@ -1402,7 +1408,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 13,
+     "occ": 16,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369503/seats"
     },
@@ -1415,7 +1421,7 @@
       "Format.Projection.Digital",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 80,
+     "occ": 81,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369498/seats"
     },
@@ -1426,7 +1432,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 7,
+     "occ": 8,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370157/seats"
     },
@@ -1472,7 +1478,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 23,
+     "occ": 25,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370160/seats"
     },
@@ -1483,7 +1489,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 32,
+     "occ": 33,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369506/seats"
     },
@@ -1507,7 +1513,7 @@
       "Format.Projection.Digital",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 92,
+     "occ": 93,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369496/seats"
     },
@@ -1518,7 +1524,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 41,
+     "occ": 42,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370159/seats"
     },
@@ -1529,7 +1535,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 15,
+     "occ": 18,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369505/seats"
     },
@@ -1540,7 +1546,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 8,
+     "occ": 7,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369500/seats"
     },
@@ -1553,7 +1559,7 @@
       "Format.Projection.Digital",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 81,
+     "occ": 82,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369509/seats"
     },
@@ -1608,9 +1614,10 @@
       "Auditorium.Experience.4dx",
       "Showtime.Accessibility.AudioDescription",
       "Auditorium.Experience.InfinityVision",
-      "Format.Projection.Laser"
+      "Format.Projection.Laser",
+      "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 73,
+     "occ": 77,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369615/seats"
     },
@@ -1643,7 +1650,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 16,
+     "occ": 17,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370215/seats"
     },
@@ -1667,7 +1674,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 18,
+     "occ": 19,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370168/seats"
     },
@@ -1678,7 +1685,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 30,
+     "occ": 32,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370192/seats"
     },
@@ -1689,7 +1696,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 54,
+     "occ": 56,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370216/seats"
     },
@@ -1702,7 +1709,7 @@
       "Format.Projection.Laser",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 98,
+     "occ": 97,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369613/seats"
     },
@@ -1713,7 +1720,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 49,
+     "occ": 54,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370169/seats"
     },
@@ -1724,7 +1731,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 13,
+     "occ": 14,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370193/seats"
     },
@@ -1748,7 +1755,7 @@
       "Format.Projection.Laser",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 90,
+     "occ": 91,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369616/seats"
     },
@@ -1760,7 +1767,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Laser"
      ],
-     "occ": 55,
+     "occ": 61,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369625/seats"
     },
@@ -1817,7 +1824,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 18,
+     "occ": 19,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370171/seats"
     },
@@ -1828,7 +1835,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 23,
+     "occ": 24,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370195/seats"
     },
@@ -1839,7 +1846,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 33,
+     "occ": 37,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370219/seats"
     },
@@ -1863,7 +1870,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 21,
+     "occ": 24,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370172/seats"
     },
@@ -1885,7 +1892,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 36,
+     "occ": 39,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370220/seats"
     },
@@ -1941,9 +1948,10 @@
       "Auditorium.Experience.4dx",
       "Showtime.Accessibility.AudioDescription",
       "Auditorium.Experience.InfinityVision",
-      "Format.Projection.Laser"
+      "Format.Projection.Laser",
+      "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 72,
+     "occ": 76,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369626/seats"
     },
@@ -1955,7 +1963,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Laser"
      ],
-     "occ": 50,
+     "occ": 51,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369630/seats"
     },
@@ -1966,7 +1974,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 4,
+     "occ": 5,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370174/seats"
     },
@@ -2023,7 +2031,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 3,
+     "occ": 4,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370199/seats"
     },
@@ -2080,7 +2088,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 29,
+     "occ": 31,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370224/seats"
     },
@@ -2093,7 +2101,7 @@
       "Format.Projection.Laser",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 84,
+     "occ": 85,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369627/seats"
     },
@@ -2138,7 +2146,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 6,
+     "occ": 7,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370202/seats"
     },
@@ -2161,7 +2169,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Laser"
      ],
-     "occ": 42,
+     "occ": 44,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369604/seats"
     },
@@ -2206,7 +2214,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Laser"
      ],
-     "occ": 60,
+     "occ": 63,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369607/seats"
     },
@@ -2375,7 +2383,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Laser"
      ],
-     "occ": 34,
+     "occ": 35,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369635/seats"
     },
@@ -2420,7 +2428,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Laser"
      ],
-     "occ": 48,
+     "occ": 49,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369638/seats"
     },
@@ -2499,7 +2507,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Laser"
      ],
-     "occ": 38,
+     "occ": 42,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369632/seats"
     },
@@ -2510,7 +2518,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 3,
+     "occ": 4,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370187/seats"
     },
@@ -2544,7 +2552,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Laser"
      ],
-     "occ": 52,
+     "occ": 56,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369631/seats"
     },
@@ -2633,7 +2641,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Laser"
      ],
-     "occ": 29,
+     "occ": 31,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374949/seats"
     },
@@ -2655,7 +2663,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Laser"
      ],
-     "occ": 29,
+     "occ": 31,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374956/seats"
     },
@@ -2667,7 +2675,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Laser"
      ],
-     "occ": 29,
+     "occ": 33,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374957/seats"
     },
@@ -2679,7 +2687,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Laser"
      ],
-     "occ": 29,
+     "occ": 33,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374958/seats"
     }
@@ -2729,6 +2737,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 99,
      "avg": 32
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 99,
+     "avg": 33
     }
    ]
   },
@@ -2830,7 +2843,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -2851,7 +2864,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 45,
+     "occ": 47,
      "screen": "16",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374915/seats"
     },
@@ -2861,7 +2874,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 45,
+     "occ": 46,
      "screen": "16",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374916/seats"
     },
@@ -2881,7 +2894,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 45,
+     "occ": 46,
      "screen": "16",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374936/seats"
     },
@@ -2891,7 +2904,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 45,
+     "occ": 47,
      "screen": "16",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374918/seats"
     },
@@ -2911,7 +2924,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 45,
+     "occ": 46,
      "screen": "16",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374920/seats"
     },
@@ -2921,7 +2934,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 46,
+     "occ": 47,
      "screen": "16",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374937/seats"
     },
@@ -2941,7 +2954,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 45,
+     "occ": 46,
      "screen": "16",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374922/seats"
     },
@@ -2951,7 +2964,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 45,
+     "occ": 46,
      "screen": "16",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374923/seats"
     },
@@ -2961,7 +2974,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 45,
+     "occ": 46,
      "screen": "16",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374927/seats"
     },
@@ -2971,7 +2984,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 46,
+     "occ": 45,
      "screen": "16",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374928/seats"
     },
@@ -2981,7 +2994,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 45,
+     "occ": 46,
      "screen": "16",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374929/seats"
     },
@@ -3031,7 +3044,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 45,
+     "occ": 46,
      "screen": "16",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374934/seats"
     },
@@ -3066,6 +3079,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 46,
      "avg": 45
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 47,
+     "avg": 46
     }
    ]
   },
@@ -3099,7 +3117,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -3121,7 +3139,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 4,
+     "occ": 6,
      "screen": "1",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374591/seats"
     },
@@ -3151,7 +3169,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 4,
+     "occ": 7,
      "screen": "1",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374594/seats"
     },
@@ -3161,7 +3179,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 4,
+     "occ": 5,
      "screen": "1",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374595/seats"
     },
@@ -3181,7 +3199,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 4,
+     "occ": 5,
      "screen": "1",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374597/seats"
     },
@@ -3346,6 +3364,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 8,
      "avg": 4
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 8,
+     "avg": 4
     }
    ]
   },
@@ -3496,7 +3519,7 @@
    "release": "2026-12-18",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-15",
@@ -3627,7 +3650,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 3,
+     "occ": 4,
      "screen": "3",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370736/seats"
     },
@@ -4497,6 +4520,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 58,
      "avg": 7
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 58,
+     "avg": 7
     }
    ]
   },
@@ -4511,10 +4539,9 @@
    "release": "2026-11-11",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
@@ -4550,32 +4577,12 @@
    ],
    "shows": [
     {
-     "at": "2026-12-02T20:30:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 45,
-     "screen": "16",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374464/seats"
-    },
-    {
-     "at": "2026-12-03T17:15:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 45,
-     "screen": "16",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374466/seats"
-    },
-    {
      "at": "2026-12-03T20:30:00",
      "tags": [
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 46,
+     "occ": 50,
      "screen": "16",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374467/seats"
     },
@@ -4603,7 +4610,7 @@
       "Format.Projection.Digital",
       "Showtime.Accessibility.AudioDescription"
      ],
-     "occ": 6,
+     "occ": 8,
      "screen": "14",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374865/seats"
     },
@@ -4788,6 +4795,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 46,
      "avg": 11
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 50,
+     "avg": 8
     }
    ]
   },
@@ -4802,10 +4814,9 @@
    "release": "2026-11-20",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
@@ -4841,109 +4852,12 @@
    ],
    "shows": [
     {
-     "at": "2026-12-02T17:40:00",
-     "tags": [
-      "Format.Projection.Digital"
-     ],
-     "occ": 20,
-     "screen": "13",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374444/seats"
-    },
-    {
-     "at": "2026-12-02T19:00:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 23,
-     "screen": "4",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374307/seats"
-    },
-    {
-     "at": "2026-12-02T20:10:00",
-     "tags": [
-      "Auditorium.Experience.4dx",
-      "Format.Projection.Digital"
-     ],
-     "occ": 36,
-     "screen": "4",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374391/seats"
-    },
-    {
-     "at": "2026-12-03T13:00:00",
-     "tags": [
-      "Auditorium.Experience.4dx",
-      "Format.Projection.Digital"
-     ],
-     "occ": 31,
-     "screen": "4",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374392/seats"
-    },
-    {
-     "at": "2026-12-03T13:30:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 5,
-     "screen": "10",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374413/seats"
-    },
-    {
-     "at": "2026-12-03T14:00:00",
-     "tags": [
-      "Format.Projection.Digital"
-     ],
-     "occ": 6,
-     "screen": "13",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374445/seats"
-    },
-    {
-     "at": "2026-12-03T15:00:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 6,
-     "screen": "4",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374309/seats"
-    },
-    {
-     "at": "2026-12-03T16:30:00",
-     "tags": [
-      "Auditorium.Experience.4dx",
-      "Format.Projection.Digital"
-     ],
-     "occ": 32,
-     "screen": "4",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374393/seats"
-    },
-    {
-     "at": "2026-12-03T17:00:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 3,
-     "screen": "10",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374414/seats"
-    },
-    {
-     "at": "2026-12-03T17:40:00",
-     "tags": [
-      "Format.Projection.Digital"
-     ],
-     "occ": 10,
-     "screen": "13",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374446/seats"
-    },
-    {
      "at": "2026-12-03T19:00:00",
      "tags": [
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 6,
+     "occ": 11,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374310/seats"
     },
@@ -4953,7 +4867,7 @@
       "Auditorium.Experience.4dx",
       "Format.Projection.Digital"
      ],
-     "occ": 32,
+     "occ": 40,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374394/seats"
     },
@@ -4972,7 +4886,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 6,
+     "occ": 8,
      "screen": "14",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374789/seats"
     },
@@ -4982,7 +4896,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 13,
+     "occ": 15,
      "screen": "10",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374864/seats"
     },
@@ -4992,7 +4906,7 @@
       "Auditorium.Experience.4dx",
       "Format.Projection.Digital"
      ],
-     "occ": 31,
+     "occ": 34,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374839/seats"
     },
@@ -5001,7 +4915,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 12,
+     "occ": 14,
      "screen": "15",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374790/seats"
     },
@@ -5049,7 +4963,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 3,
+     "occ": 5,
      "screen": "10",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374751/seats"
     },
@@ -5059,7 +4973,7 @@
       "Auditorium.Experience.4dx",
       "Format.Projection.Digital"
      ],
-     "occ": 31,
+     "occ": 32,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374842/seats"
     },
@@ -5068,7 +4982,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 6,
+     "occ": 7,
      "screen": "14",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374793/seats"
     },
@@ -5078,7 +4992,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 4,
+     "occ": 5,
      "screen": "10",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374752/seats"
     },
@@ -5087,7 +5001,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 9,
+     "occ": 16,
      "screen": "15",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374869/seats"
     },
@@ -5096,7 +5010,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 6,
+     "occ": 7,
      "screen": "14",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374794/seats"
     },
@@ -5116,7 +5030,7 @@
       "Auditorium.Experience.4dx",
       "Format.Projection.Digital"
      ],
-     "occ": 29,
+     "occ": 30,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374843/seats"
     },
@@ -5145,7 +5059,7 @@
       "Auditorium.Experience.4dx",
       "Format.Projection.Digital"
      ],
-     "occ": 33,
+     "occ": 35,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374844/seats"
     },
@@ -5173,7 +5087,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 5,
+     "occ": 16,
      "screen": "15",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374875/seats"
     },
@@ -5192,7 +5106,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 6,
+     "occ": 9,
      "screen": "14",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374799/seats"
     },
@@ -5238,21 +5152,21 @@
     {
      "at": "2026-12-08T16:30:00",
      "tags": [
+      "Format.Projection.Digital"
+     ],
+     "occ": 6,
+     "screen": "14",
+     "link": "https://web.cineworld.ie/order/showtimes/0001-374801/seats"
+    },
+    {
+     "at": "2026-12-08T16:30:00",
+     "tags": [
       "Auditorium.Experience.4dx",
       "Format.Projection.Digital"
      ],
      "occ": 29,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374851/seats"
-    },
-    {
-     "at": "2026-12-08T16:30:00",
-     "tags": [
-      "Format.Projection.Digital"
-     ],
-     "occ": 6,
-     "screen": "14",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374801/seats"
     },
     {
      "at": "2026-12-08T19:00:00",
@@ -5416,6 +5330,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 36,
      "avg": 15
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 40,
+     "avg": 16
     }
    ]
   },
@@ -5570,10 +5489,9 @@
    "release": "2026-11-25",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
@@ -5609,102 +5527,12 @@
    ],
    "shows": [
     {
-     "at": "2026-12-02T18:20:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 9,
-     "screen": "14",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-372677/seats"
-    },
-    {
-     "at": "2026-12-02T19:15:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 12,
-     "screen": "15",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-372676/seats"
-    },
-    {
-     "at": "2026-12-02T20:00:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 8,
-     "screen": "5",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374334/seats"
-    },
-    {
-     "at": "2026-12-03T13:00:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 9,
-     "screen": "15",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-372681/seats"
-    },
-    {
-     "at": "2026-12-03T13:45:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 6,
-     "screen": "14",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-372680/seats"
-    },
-    {
-     "at": "2026-12-03T14:30:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 2,
-     "screen": "5",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374336/seats"
-    },
-    {
-     "at": "2026-12-03T15:40:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 9,
-     "screen": "15",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-372679/seats"
-    },
-    {
-     "at": "2026-12-03T16:30:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 6,
-     "screen": "14",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-372678/seats"
-    },
-    {
-     "at": "2026-12-03T17:15:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 3,
-     "screen": "5",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374337/seats"
-    },
-    {
      "at": "2026-12-03T18:20:00",
      "tags": [
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 7,
+     "occ": 35,
      "screen": "15",
      "link": "https://web.cineworld.ie/order/showtimes/0001-372684/seats"
     },
@@ -5715,7 +5543,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 3,
+     "occ": 5,
      "screen": "5",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374338/seats"
     },
@@ -5725,7 +5553,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 9,
+     "occ": 16,
      "screen": "15",
      "link": "https://web.cineworld.ie/order/showtimes/0001-372682/seats"
     },
@@ -5753,7 +5581,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 2,
+     "occ": 4,
      "screen": "3",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374629/seats"
     },
@@ -5763,7 +5591,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 4,
+     "occ": 5,
      "screen": "5",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374685/seats"
     },
@@ -5772,7 +5600,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 3,
+     "occ": 5,
      "screen": "3",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374630/seats"
     },
@@ -5858,7 +5686,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 2,
+     "occ": 4,
      "screen": "5",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374691/seats"
     },
@@ -5924,7 +5752,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 2,
+     "occ": 3,
      "screen": "3",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374640/seats"
     },
@@ -5953,7 +5781,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 2,
+     "occ": 3,
      "screen": "5",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374696/seats"
     },
@@ -6219,6 +6047,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 12,
      "avg": 3
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 35,
+     "avg": 3
     }
    ]
   },
@@ -6435,10 +6268,9 @@
    "release": "2026-11-25",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
@@ -6471,38 +6303,11 @@
    ],
    "shows": [
     {
-     "at": "2026-12-02T20:00:00",
-     "tags": [
-      "Format.Projection.Imax"
-     ],
-     "occ": 10,
-     "screen": null,
-     "link": "https://web.cineworld.ie/order/showtimes/0001-373896/seats"
-    },
-    {
-     "at": "2026-12-03T13:30:00",
-     "tags": [
-      "Format.Projection.Imax"
-     ],
-     "occ": 4,
-     "screen": null,
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374478/seats"
-    },
-    {
-     "at": "2026-12-03T17:00:00",
-     "tags": [
-      "Format.Projection.Imax"
-     ],
-     "occ": 5,
-     "screen": null,
-     "link": "https://web.cineworld.ie/order/showtimes/0001-373897/seats"
-    },
-    {
      "at": "2026-12-03T20:15:00",
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 5,
+     "occ": 7,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374479/seats"
     },
@@ -6511,7 +6316,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 2,
+     "occ": 3,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374830/seats"
     },
@@ -6520,7 +6325,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 4,
+     "occ": 5,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374831/seats"
     },
@@ -6624,6 +6429,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 10,
      "avg": 4
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 7,
+     "avg": 3
     }
    ]
   },
@@ -6652,7 +6462,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -6674,7 +6484,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 14,
+     "occ": 20,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374768/seats"
     },
@@ -6686,7 +6496,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 10,
+     "occ": 12,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374769/seats"
     },
@@ -6698,7 +6508,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 8,
+     "occ": 9,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374770/seats"
     }
@@ -6723,6 +6533,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 14,
      "avg": 11
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 20,
+     "avg": 14
     }
    ]
   },
@@ -6803,10 +6618,9 @@
    "release": "2026-11-27",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
-    "2026-12-02",
     "2026-12-03"
    ],
    "backdrops": [
@@ -6833,56 +6647,6 @@
     "Format.Projection.Laser"
    ],
    "shows": [
-    {
-     "at": "2026-12-02T18:10:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 34,
-     "screen": "2",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374283/seats"
-    },
-    {
-     "at": "2026-12-02T20:45:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 31,
-     "screen": "2",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374274/seats"
-    },
-    {
-     "at": "2026-12-03T13:00:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 30,
-     "screen": "2",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374500/seats"
-    },
-    {
-     "at": "2026-12-03T15:30:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 31,
-     "screen": "2",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374284/seats"
-    },
-    {
-     "at": "2026-12-03T18:10:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 30,
-     "screen": "2",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374285/seats"
-    },
     {
      "at": "2026-12-03T20:45:00",
      "tags": [
@@ -6939,6 +6703,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 34,
      "avg": 31
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 27,
+     "avg": 27
     }
    ]
   },
@@ -6953,10 +6722,9 @@
    "release": "2026-11-27",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
-    "2026-12-02",
     "2026-12-03"
    ],
    "backdrops": [
@@ -6983,38 +6751,11 @@
    ],
    "shows": [
     {
-     "at": "2026-12-02T20:45:00",
-     "tags": [
-      "Format.Projection.Digital"
-     ],
-     "occ": 8,
-     "screen": "14",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374492/seats"
-    },
-    {
-     "at": "2026-12-03T13:25:00",
-     "tags": [
-      "Format.Projection.Digital"
-     ],
-     "occ": 3,
-     "screen": "3",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374589/seats"
-    },
-    {
-     "at": "2026-12-03T17:20:00",
-     "tags": [
-      "Format.Projection.Digital"
-     ],
-     "occ": 5,
-     "screen": "7",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374889/seats"
-    },
-    {
      "at": "2026-12-03T20:30:00",
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 4,
+     "occ": 7,
      "screen": "10",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374493/seats"
     }
@@ -7064,6 +6805,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 8,
      "avg": 5
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 7,
+     "avg": 7
     }
    ]
   },
@@ -7078,11 +6824,9 @@
    "release": "2026-11-13",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
-    "2026-12-02",
-    "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
@@ -7115,43 +6859,6 @@
     "Format.Projection.Laser"
    ],
    "shows": [
-    {
-     "at": "2026-12-02T20:00:00",
-     "tags": [
-      "Format.Projection.Digital"
-     ],
-     "occ": 5,
-     "screen": "1",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374264/seats"
-    },
-    {
-     "at": "2026-12-03T13:00:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 5,
-     "screen": "6",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374486/seats"
-    },
-    {
-     "at": "2026-12-03T14:00:00",
-     "tags": [
-      "Format.Projection.Digital"
-     ],
-     "occ": 3,
-     "screen": "1",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374266/seats"
-    },
-    {
-     "at": "2026-12-03T17:00:00",
-     "tags": [
-      "Format.Projection.Digital"
-     ],
-     "occ": 7,
-     "screen": "1",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374267/seats"
-    },
     {
      "at": "2026-12-04T13:30:00",
      "tags": [
@@ -7188,7 +6895,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 8,
+     "occ": 9,
      "screen": "7",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374723/seats"
     },
@@ -7198,7 +6905,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 6,
+     "occ": 7,
      "screen": "7",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374724/seats"
     },
@@ -7218,7 +6925,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 5,
+     "occ": 7,
      "screen": "7",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374727/seats"
     },
@@ -7328,7 +7035,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 5,
+     "occ": 6,
      "screen": "7",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374738/seats"
     },
@@ -7398,6 +7105,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 8,
      "avg": 6
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 9,
+     "avg": 6
     }
    ]
   },
@@ -7425,7 +7137,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-03",
@@ -7450,7 +7162,7 @@
       "Showtime.Accessibility.Subtitled",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 92,
+     "occ": 91,
      "screen": "6",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374573/seats"
     },
@@ -7462,9 +7174,9 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 46,
-     "screen": "7",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374883/seats"
+     "occ": 73,
+     "screen": "1",
+     "link": "https://web.cineworld.ie/order/showtimes/0001-374590/seats"
     },
     {
      "at": "2026-12-03T20:00:00",
@@ -7472,11 +7184,12 @@
       "Localization.Language.Telugu",
       "Format.Projection.Digital",
       "Format.Projection.Laser",
-      "Showtime.Accessibility.Subtitled"
+      "Showtime.Accessibility.Subtitled",
+      "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 58,
-     "screen": "1",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374590/seats"
+     "occ": 78,
+     "screen": "7",
+     "link": "https://web.cineworld.ie/order/showtimes/0001-374883/seats"
     },
     {
      "at": "2026-12-04T14:30:00",
@@ -7486,7 +7199,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 3,
+     "occ": 7,
      "screen": "10",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374942/seats"
     },
@@ -7497,7 +7210,7 @@
       "Format.Projection.Digital",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 32,
+     "occ": 44,
      "screen": "13",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374771/seats"
     },
@@ -7508,7 +7221,7 @@
       "Format.Projection.Digital",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 17,
+     "occ": 16,
      "screen": "13",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374772/seats"
     },
@@ -7520,7 +7233,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 7,
+     "occ": 15,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374943/seats"
     }
@@ -7545,6 +7258,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 92,
      "avg": 36
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 91,
+     "avg": 46
     }
    ]
   },
@@ -7573,7 +7291,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -7595,7 +7313,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 31,
+     "occ": 43,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374681/seats"
     },
@@ -7607,7 +7325,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 16,
+     "occ": 19,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374682/seats"
     },
@@ -7619,7 +7337,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 6,
+     "occ": 8,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374683/seats"
     }
@@ -7644,6 +7362,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 31,
      "avg": 18
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 43,
+     "avg": 23
     }
    ]
   },
@@ -7672,7 +7395,7 @@
    "release": "2026-12-24",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-24",
@@ -7766,6 +7489,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 5,
      "avg": 3
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 5,
+     "avg": 3
     }
    ]
   },
@@ -7791,7 +7519,7 @@
    "release": "2026-12-05",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-05",
@@ -7844,6 +7572,11 @@
     },
     {
      "t": "2026-12-02T17:54:39.007Z",
+     "max": 3,
+     "avg": 3
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
      "max": 3,
      "avg": 3
     }
@@ -8058,7 +7791,7 @@
    "release": "2026-12-18",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-15",
@@ -8111,7 +7844,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 78,
+     "occ": 79,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-368093/seats"
     },
@@ -8131,7 +7864,7 @@
       "Format.Projection.Imax",
       "Showtime.Accessibility.AudioDescription"
      ],
-     "occ": 8,
+     "occ": 9,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374527/seats"
     },
@@ -8141,7 +7874,7 @@
       "Format.Projection.Imax",
       "Showtime.Accessibility.AudioDescription"
      ],
-     "occ": 7,
+     "occ": 8,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374528/seats"
     },
@@ -8151,7 +7884,7 @@
       "Format.Projection.Imax",
       "Showtime.Accessibility.AudioDescription"
      ],
-     "occ": 44,
+     "occ": 49,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374529/seats"
     },
@@ -8161,7 +7894,7 @@
       "Format.Projection.Imax",
       "Showtime.Accessibility.AudioDescription"
      ],
-     "occ": 4,
+     "occ": 5,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374534/seats"
     },
@@ -8181,7 +7914,7 @@
       "Format.Projection.Imax",
       "Showtime.Accessibility.AudioDescription"
      ],
-     "occ": 6,
+     "occ": 7,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374531/seats"
     },
@@ -8191,7 +7924,7 @@
       "Format.Projection.Imax",
       "Showtime.Accessibility.AudioDescription"
      ],
-     "occ": 8,
+     "occ": 10,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374532/seats"
     },
@@ -8201,7 +7934,7 @@
       "Format.Projection.Imax",
       "Showtime.Accessibility.AudioDescription"
      ],
-     "occ": 25,
+     "occ": 30,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374533/seats"
     },
@@ -8220,7 +7953,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 13,
+     "occ": 14,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370639/seats"
     },
@@ -8238,7 +7971,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 57,
+     "occ": 58,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370641/seats"
     },
@@ -8248,7 +7981,7 @@
       "Format.Projection.Imax",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 80,
+     "occ": 81,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370642/seats"
     },
@@ -8266,7 +7999,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 20,
+     "occ": 21,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-371470/seats"
     },
@@ -8275,7 +8008,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 56,
+     "occ": 57,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370767/seats"
     },
@@ -8284,7 +8017,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 57,
+     "occ": 58,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370768/seats"
     },
@@ -8293,7 +8026,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 54,
+     "occ": 56,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370769/seats"
     },
@@ -8311,7 +8044,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 9,
+     "occ": 10,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370791/seats"
     },
@@ -8320,7 +8053,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 46,
+     "occ": 47,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370790/seats"
     },
@@ -8329,7 +8062,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 50,
+     "occ": 51,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370789/seats"
     },
@@ -8365,7 +8098,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 25,
+     "occ": 26,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370812/seats"
     },
@@ -8401,7 +8134,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 19,
+     "occ": 21,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370834/seats"
     },
@@ -8428,7 +8161,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 7,
+     "occ": 9,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370858/seats"
     },
@@ -8446,7 +8179,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 21,
+     "occ": 22,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370856/seats"
     },
@@ -8464,7 +8197,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 2,
+     "occ": 3,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374946/seats"
     },
@@ -8473,7 +8206,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 2,
+     "occ": 3,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374947/seats"
     },
@@ -8552,6 +8285,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 98,
      "avg": 24
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 98,
+     "avg": 25
     }
    ]
   },
@@ -8566,10 +8304,9 @@
    "release": "2026-11-20",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
@@ -8605,62 +8342,12 @@
    ],
    "shows": [
     {
-     "at": "2026-12-02T18:30:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 22,
-     "screen": "12",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374430/seats"
-    },
-    {
-     "at": "2026-12-02T19:45:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 19,
-     "screen": "6",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374350/seats"
-    },
-    {
-     "at": "2026-12-03T13:20:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 6,
-     "screen": "7",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374884/seats"
-    },
-    {
-     "at": "2026-12-03T15:45:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 7,
-     "screen": "12",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374431/seats"
-    },
-    {
-     "at": "2026-12-03T15:50:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 4,
-     "screen": "6",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374351/seats"
-    },
-    {
      "at": "2026-12-03T19:45:00",
      "tags": [
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 16,
+     "occ": 22,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374432/seats"
     },
@@ -8670,7 +8357,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 4,
+     "occ": 5,
      "screen": "6",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374707/seats"
     },
@@ -8690,7 +8377,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 35,
+     "occ": 41,
      "screen": "2",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374615/seats"
     },
@@ -8710,7 +8397,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 5,
+     "occ": 6,
      "screen": "6",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374709/seats"
     },
@@ -8820,7 +8507,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 28,
+     "occ": 27,
      "screen": "2",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374622/seats"
     },
@@ -8860,7 +8547,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 27,
+     "occ": 29,
      "screen": "2",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374624/seats"
     },
@@ -8960,6 +8647,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 37,
      "avg": 19
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 41,
+     "avg": 21
     }
    ]
   },
@@ -8974,10 +8666,9 @@
    "release": "2026-11-26",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
-    "2026-12-02",
     "2026-12-03"
    ],
    "backdrops": [],
@@ -9002,30 +8693,6 @@
    ],
    "shows": [
     {
-     "at": "2026-12-02T19:30:00",
-     "tags": [
-      "Localization.Language.Malayalam",
-      "Format.Projection.Digital",
-      "Format.Projection.Laser",
-      "Showtime.Accessibility.Subtitled"
-     ],
-     "occ": 22,
-     "screen": "3",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374582/seats"
-    },
-    {
-     "at": "2026-12-03T16:05:00",
-     "tags": [
-      "Localization.Language.Malayalam",
-      "Format.Projection.Digital",
-      "Format.Projection.Laser",
-      "Showtime.Accessibility.Subtitled"
-     ],
-     "occ": 7,
-     "screen": "3",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374584/seats"
-    },
-    {
      "at": "2026-12-03T19:45:00",
      "tags": [
       "Localization.Language.Malayalam",
@@ -9033,7 +8700,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 16,
+     "occ": 34,
      "screen": "3",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374418/seats"
     }
@@ -9083,6 +8750,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 22,
      "avg": 15
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 34,
+     "avg": 34
     }
    ]
   },
@@ -9111,31 +8783,19 @@
    "release": "2026-12-03",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
-    "2026-12-03",
     "2026-12-05",
     "2026-12-06"
    ],
    "tags": [
     "Localization.Language.Malayalam",
     "Format.Projection.Digital",
-    "Showtime.Accessibility.Subtitled",
-    "Format.Projection.Laser"
+    "Format.Projection.Laser",
+    "Showtime.Accessibility.Subtitled"
    ],
    "shows": [
-    {
-     "at": "2026-12-03T13:45:00",
-     "tags": [
-      "Localization.Language.Malayalam",
-      "Format.Projection.Digital",
-      "Showtime.Accessibility.Subtitled"
-     ],
-     "occ": 48,
-     "screen": "16",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374938/seats"
-    },
     {
      "at": "2026-12-05T15:30:00",
      "tags": [
@@ -9144,7 +8804,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 12,
+     "occ": 52,
      "screen": "13",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374939/seats"
     },
@@ -9156,7 +8816,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 11,
+     "occ": 29,
      "screen": "13",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374940/seats"
     },
@@ -9168,7 +8828,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 7,
+     "occ": 27,
      "screen": "13",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374941/seats"
     }
@@ -9193,6 +8853,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 48,
      "avg": 20
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 52,
+     "avg": 36
     }
    ]
   },
@@ -9207,7 +8872,7 @@
    "release": "2026-11-20",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-10"
@@ -9293,6 +8958,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 8,
      "avg": 8
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 8,
+     "avg": 8
     }
    ]
   },
@@ -9307,7 +8977,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-04"
@@ -9338,7 +9008,7 @@
       "Showtime.Event.BigScreenClassics",
       "Format.Projection.Laser"
      ],
-     "occ": 15,
+     "occ": 18,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-373898/seats"
     }
@@ -9388,6 +9058,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 15,
      "avg": 15
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 18,
+     "avg": 18
     }
    ]
   },
@@ -9416,7 +9091,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -9442,7 +9117,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 7,
+     "occ": 10,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374895/seats"
     },
@@ -9454,7 +9129,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 7,
+     "occ": 11,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374896/seats"
     },
@@ -9490,7 +9165,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 7,
+     "occ": 10,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374901/seats"
     },
@@ -9526,7 +9201,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 7,
+     "occ": 9,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374905/seats"
     },
@@ -9659,6 +9334,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 7,
      "avg": 7
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 11,
+     "avg": 8
     }
    ]
   },
@@ -9687,7 +9367,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -9705,7 +9385,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 71,
+     "occ": 70,
      "screen": "6",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374835/seats"
     },
@@ -9715,7 +9395,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 2,
+     "occ": 19,
      "screen": "5",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374944/seats"
     },
@@ -9725,7 +9405,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 32,
+     "occ": 43,
      "screen": "6",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374836/seats"
     },
@@ -9760,6 +9440,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 71,
      "avg": 32
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 70,
+     "avg": 39
     }
    ]
   },
@@ -9774,7 +9459,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -9805,7 +9490,7 @@
       "Format.Projection.Imax",
       "Showtime.Event.BigScreenClassics"
      ],
-     "occ": 26,
+     "occ": 32,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-372737/seats"
     },
@@ -9815,7 +9500,7 @@
       "Format.Projection.Imax",
       "Showtime.Event.BigScreenClassics"
      ],
-     "occ": 31,
+     "occ": 35,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-372742/seats"
     },
@@ -9825,7 +9510,7 @@
       "Format.Projection.Imax",
       "Showtime.Event.BigScreenClassics"
      ],
-     "occ": 26,
+     "occ": 36,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-372745/seats"
     }
@@ -9875,6 +9560,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 31,
      "avg": 28
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 36,
+     "avg": 34
     }
    ]
   },
@@ -9889,7 +9579,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -9920,7 +9610,7 @@
       "Format.Projection.Imax",
       "Showtime.Event.BigScreenClassics"
      ],
-     "occ": 22,
+     "occ": 29,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-372736/seats"
     },
@@ -9930,7 +9620,7 @@
       "Format.Projection.Imax",
       "Showtime.Event.BigScreenClassics"
      ],
-     "occ": 38,
+     "occ": 43,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-372743/seats"
     },
@@ -9940,7 +9630,7 @@
       "Format.Projection.Imax",
       "Showtime.Event.BigScreenClassics"
      ],
-     "occ": 23,
+     "occ": 29,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-372744/seats"
     }
@@ -9990,6 +9680,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 38,
      "avg": 28
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 43,
+     "avg": 34
     }
    ]
   },
@@ -10005,7 +9700,7 @@
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
    "lastSeen": "2026-12-02T17:54:39.007Z",
-   "active": true,
+   "active": false,
    "days": [
     "2026-12-02"
    ],
@@ -10028,19 +9723,7 @@
     "Format.Projection.Digital",
     "Showtime.Accessibility.Subtitled"
    ],
-   "shows": [
-    {
-     "at": "2026-12-02T19:40:00",
-     "tags": [
-      "Localization.Language.Malayalam",
-      "Format.Projection.Digital",
-      "Showtime.Accessibility.Subtitled"
-     ],
-     "occ": 13,
-     "screen": "7",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374886/seats"
-    }
-   ],
+   "shows": [],
    "occHist": [
     {
      "t": "2026-11-25T22:25:41.602Z",
@@ -10100,7 +9783,7 @@
    "release": "2026-12-03",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-03"
@@ -10129,7 +9812,7 @@
       "Format.Projection.Digital",
       "Showtime.Event.BigScreenClassics"
      ],
-     "occ": 12,
+     "occ": 15,
      "screen": "14",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374543/seats"
     }
@@ -10179,6 +9862,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 12,
      "avg": 12
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 15,
+     "avg": 15
     }
    ]
   },
@@ -10193,7 +9881,7 @@
    "release": "2026-12-07",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-07",
@@ -10226,7 +9914,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 6,
+     "occ": 9,
      "screen": "6",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374540/seats"
     },
@@ -10286,6 +9974,11 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 6,
      "avg": 6
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 9,
+     "avg": 7
     }
    ]
   },
@@ -10319,7 +10012,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -10337,7 +10030,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 19,
+     "occ": 28,
      "screen": "7",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374863/seats"
     },
@@ -10346,7 +10039,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 5,
+     "occ": 6,
      "screen": "3",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374859/seats"
     },
@@ -10356,7 +10049,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 12,
+     "occ": 17,
      "screen": "7",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374860/seats"
     },
@@ -10365,7 +10058,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 3,
+     "occ": 5,
      "screen": "3",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374861/seats"
     },
@@ -10375,7 +10068,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 6,
+     "occ": 11,
      "screen": "7",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374862/seats"
     }
@@ -10400,11 +10093,42 @@
      "t": "2026-12-02T17:54:39.007Z",
      "max": 19,
      "avg": 9
+    },
+    {
+     "t": "2026-12-03T18:34:21.205Z",
+     "max": 28,
+     "avg": 13
     }
    ]
   }
  },
  "events": [
+  {
+   "id": "mx7w93cf-qnrg8",
+   "at": "2026-12-03T18:34:21.205Z",
+   "type": "announced",
+   "movieId": "1000054446",
+   "title": "Hello Kadhal",
+   "detail": {
+    "release": "2026-12-04"
+   }
+  },
+  {
+   "id": "mx7w92zb-jywnq",
+   "at": "2026-12-03T18:34:21.205Z",
+   "type": "gone",
+   "movieId": "1000054746",
+   "title": "Cosmic Samson",
+   "detail": null
+  },
+  {
+   "id": "mx7w92zb-kuq4w",
+   "at": "2026-12-03T18:34:21.205Z",
+   "type": "gone",
+   "movieId": "44445",
+   "title": "Love Actually",
+   "detail": null
+  },
   {
    "id": "mx6exvh5-fecg7",
    "at": "2026-12-02T17:41:57.912Z",
@@ -10863,10 +10587,10 @@
    }
   }
  ],
- "lastCheck": "2026-12-02T17:54:39.007Z",
+ "lastCheck": "2026-12-03T18:34:21.205Z",
  "lastError": null,
- "checks": 12,
- "lastSchedule": "2026-12-02T17:54:39.007Z",
+ "checks": 13,
+ "lastSchedule": "2026-12-03T18:34:21.205Z",
  "lastPublish": {
   "at": "2026-12-02T17:42:02.641Z",
   "ok": true
@@ -10903,7 +10627,7 @@
    ],
    "studio": "United International Pictures",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2018-12-08"
   },
   "276608": {
@@ -10936,7 +10660,7 @@
    ],
    "studio": "Sony Pictures Ireland",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-07-29"
   },
   "295384": {
@@ -10969,7 +10693,7 @@
    ],
    "studio": "Verve Pictures",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-04"
   },
   "324523": {
@@ -10997,7 +10721,7 @@
    ],
    "studio": "Cinedex",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-04"
   },
   "1000019737": {
@@ -11025,7 +10749,7 @@
    ],
    "studio": "MetFilm",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-04"
   },
   "1000021740": {
@@ -11058,7 +10782,7 @@
    ],
    "studio": "Walt Disney",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-04"
   },
   "1000022460": {
@@ -11091,7 +10815,7 @@
    ],
    "studio": "Curzon",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-04"
   },
   "1000022573": {
@@ -11124,7 +10848,7 @@
    ],
    "studio": "Bulldog Film Distribution",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-04"
   },
   "1000027107": {
@@ -11148,7 +10872,7 @@
    ],
    "studio": "Independent",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-11"
   },
   "1000028068": {
@@ -11176,7 +10900,7 @@
    ],
    "studio": "Cinemien Film",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-07"
   },
   "1000032391": {
@@ -11200,7 +10924,7 @@
    ],
    "studio": "Piece of Magic Entertainment",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-07"
   },
   "1000037141": {
@@ -11228,7 +10952,7 @@
    ],
    "studio": "MUBI",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-04"
   },
   "1000043021": {
@@ -11256,7 +10980,7 @@
    ],
    "studio": "Trafalgar Releasing",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-05"
   },
   "1000047975": {
@@ -11284,7 +11008,7 @@
    ],
    "studio": "Bakrania Media",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-04"
   },
   "1000048791": {
@@ -11312,7 +11036,7 @@
    ],
    "studio": "Magnetes Pictures",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-04"
   },
   "1000049599": {
@@ -11345,7 +11069,7 @@
    ],
    "studio": "Trinity Films",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-04"
   },
   "1000052688": {
@@ -11373,7 +11097,7 @@
    ],
    "studio": "Wacky Events UK Limited",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-04"
   },
   "1000053150": {
@@ -11400,7 +11124,7 @@
    ],
    "studio": "Dreamz Entertainment",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-04"
   },
   "1000053637": {
@@ -11425,7 +11149,7 @@
    ],
    "studio": "Independent",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-04"
   },
   "1000054031": {
@@ -11453,7 +11177,7 @@
    ],
    "studio": "Independent",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-04"
   },
   "1000054118": {
@@ -11480,7 +11204,35 @@
    ],
    "studio": "Independent",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
+   "release": "2026-12-04"
+  },
+  "1000054446": {
+   "id": "1000054446",
+   "title": "Hello Kadhal",
+   "url": "https://www.cineworld.ie/movies/1000054446-hello-kadhal/",
+   "announced": "2026-12-03T18:34:21.205Z",
+   "baseline": false,
+   "poster": "https://all.web.img.acsta.net/img/8a/18/8a1850389ea9c32cd7aeed9594e43853.jpg",
+   "backdrops": [],
+   "genres": "Comedy, Romance, Drama",
+   "runtime": null,
+   "certificate": null,
+   "apiRelease": "2026-12-04",
+   "advisory": null,
+   "synopsis": "A young man embarks on a journey filled with unexpected encounters, romance and humour, discovering the joys and challenges of love and relationships along the way.",
+   "cast": [
+    "Nikhila Vimal",
+    "Vaishnavi Chaitanya",
+    "Arya",
+    "Murali Sharma"
+   ],
+   "director": [
+    "Nikhil Muraly"
+   ],
+   "studio": "TGS Cinemas Limited",
+   "dv": 2,
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-04"
   },
   "1000054916": {
@@ -11507,7 +11259,7 @@
    ],
    "studio": "Independent",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-04"
   },
   "1000055088": {
@@ -11532,7 +11284,7 @@
    "director": [],
    "studio": "Independent",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-05"
   },
   "1000055668": {
@@ -11560,7 +11312,7 @@
    ],
    "studio": "Independent",
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-04"
   },
   "1000056005": {
@@ -11581,36 +11333,8 @@
    "director": [],
    "studio": null,
    "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
+   "lastSeen": "2026-12-03T18:34:21.205Z",
    "release": "2026-12-07"
-  },
-  "1000056303": {
-   "id": "1000056303",
-   "title": "Family Boy",
-   "url": "https://www.cineworld.ie/movies/1000056303-family-boy/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": null,
-   "backdrops": [],
-   "genres": "Drama, Thriller",
-   "runtime": 121,
-   "certificate": null,
-   "apiRelease": "2026-12-11",
-   "advisory": null,
-   "synopsis": "",
-   "cast": [
-    "Aruldoss",
-    "Mithun Manickam",
-    "Anugraha S. Nambiar",
-    "Thenappan P.L."
-   ],
-   "director": [
-    "Mithun Manickam"
-   ],
-   "studio": "Lights On Entertainment",
-   "dv": 2,
-   "lastSeen": "2026-12-02T17:54:39.007Z",
-   "release": "2026-12-11"
   }
  }
 }
