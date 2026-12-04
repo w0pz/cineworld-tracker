@@ -118,7 +118,23 @@ h2 { font-size: 38px; line-height: 1; margin: 0 0 6px; }
 .when b { display: block; font-size: 15px; font-weight: 600; }
 
 /* ---------- watchlist ---------- */
-.wform { display: flex; gap: 8px; margin-bottom: 16px; max-width: 520px; }
+/* ---------- film list ---------- */
+.list { list-style: none; margin: 16px 0 0; padding: 0; border-top: 1px solid var(--seat); }
+.fr { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; gap: 4px 20px; align-items: start; padding: 14px 0; border-bottom: 1px solid var(--seat); cursor: pointer; }
+.fr:hover .ft { text-decoration: underline; text-underline-offset: 3px; }
+.fr .th { width: 48px; height: 72px; border-radius: 2px; object-fit: cover; background: var(--aisle); grid-row: span 2; }
+.ft { all: unset; cursor: pointer; font-size: 17px; font-weight: 600; line-height: 1.3; }
+.ft:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.fd { font-size: 13px; color: var(--dim); margin-top: 2px; }
+.fs { font-size: 13px; color: var(--dim); margin: 4px 0 0; max-width: 70ch; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.fw { text-align: right; font-size: 13px; font-stretch: 85%; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fw b { display: block; font-size: 15px; font-weight: 600; }
+.list .empty { padding: 16px 0; }
+.more { margin-top: 14px; }
+
+.wform { display: flex; gap: 8px; margin-top: 16px; max-width: 520px; }
+.sec-top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; }
+.sec-top input { width: 220px; }
 .wform input { flex: 1; font-size: 15px; padding: 8px 10px; }
 .wrow { grid-template-columns: 40px minmax(0, 1fr) auto 32px; cursor: default; }
 .wrow.found { cursor: pointer; }
@@ -212,6 +228,11 @@ dialog::backdrop { background: rgba(10, 5, 7, .72); }
   .grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 24px 14px; }
   .row { grid-template-columns: 40px minmax(0, 1fr); }
   .row .meter, .row .when { grid-column: 2; text-align: left; }
+  .fr { grid-template-columns: 48px minmax(0, 1fr); gap: 4px 14px; }
+  .fr .th { grid-row: span 3; }
+  .fw { text-align: left; white-space: normal; }
+  .fw b { display: inline; margin-right: 6px; }
+  .sec-top input { width: 100%; }
   .wrow { grid-template-columns: 40px minmax(0, 1fr) 32px; }
   .wrow .when { grid-column: 2; grid-row: 2; }
   .wrow .rm { grid-column: 3; grid-row: 1; }
@@ -234,7 +255,6 @@ dialog::backdrop { background: rgba(10, 5, 7, .72); }
       <button class="btn primary" id="checkBtn">Check now</button>
       <button class="btn" id="schedBtn">My hours</button>
       <button class="btn" id="notifyBtn">Alerts off</button>
-      <button class="btn icon" id="themeBtn" aria-label="Switch light or dark">◐</button>
     </div>
   </div>
 </header>
@@ -246,52 +266,33 @@ dialog::backdrop { background: rgba(10, 5, 7, .72); }
     <h1 class="cond" id="headline"> </h1>
     <p id="leadline"></p>
   </div>
-  <div class="rail" id="drops"></div>
-  <p class="also" id="also"></p>
-
-  <section id="watchSec" aria-labelledby="watchH">
-    <h2 class="cond" id="watchH">Watchlist</h2>
-    <p class="sub" id="watchSub">Add films you've seen in the Cineworld app. Each check looks for them on cineworld.ie and tells you when they get a page or tickets.</p>
-    <form class="wform" id="watchForm">
-      <input class="field" id="watchInput" type="text" placeholder="Film name, for example Avatar" aria-label="Film name to watch for" autocomplete="off" maxlength="80">
-      <button class="btn" type="submit">Add to watchlist</button>
-    </form>
-    <ul class="rows" id="watchRows"></ul>
-  </section>
-
-  <section id="soldSec" aria-labelledby="soldH">
-    <h2 class="cond" id="soldH">Selling out</h2>
-    <p class="sub">Each row shows the busiest upcoming screening. Red seats are sold.</p>
-    <ul class="rows" id="rows"></ul>
-  </section>
+  <ul class="list" id="drops"></ul>
 
   <section id="soonSec" aria-labelledby="soonH">
     <h2 class="cond" id="soonH">Coming soon <span class="dim" id="soonCount"></span></h2>
-    <p class="sub">On cineworld.ie but no tickets yet. When tickets go on sale they move to the top of this page.</p>
-    <div class="rail" id="soon"></div>
+    <p class="sub">No tickets yet. They move to the top when tickets go on sale.</p>
+    <ul class="list" id="soon"></ul>
+    <button class="btn more" id="soonMore" hidden></button>
   </section>
 
   <section aria-labelledby="allH">
-    <h2 class="cond" id="allH">Everything on sale <span class="dim" id="allCount"></span></h2>
-    <p class="sub">Green times fit around your work hours.</p>
-    <div class="tools">
-      <div class="filters" id="filters" role="group" aria-label="Filter films"></div>
-      <input class="field" id="search" type="search" placeholder="Search title or cast" aria-label="Search films">
-      <select class="field" id="sort" aria-label="Sort films">
-        <option value="onsale">Newest on sale</option>
-        <option value="best">Soonest you can go</option>
-        <option value="release">Release date</option>
-        <option value="hot">Most likely to sell out</option>
-        <option value="title">A to Z</option>
-      </select>
+    <div class="sec-top">
+      <h2 class="cond" id="allH">On sale <span class="dim" id="allCount"></span></h2>
+      <input class="field" id="search" type="search" placeholder="Search" aria-label="Search films on sale">
     </div>
-    <div class="grid" id="grid"></div>
+    <p class="sub">Sorted by the soonest you can go. Green times fit around your work hours.</p>
+    <ul class="list" id="grid"></ul>
   </section>
 
-  <details class="hist" id="hist">
-    <summary>History <span id="histCount"></span></summary>
-    <ul class="log" id="log"></ul>
-  </details>
+  <section id="watchSec" aria-labelledby="watchH">
+    <h2 class="cond" id="watchH">Watchlist</h2>
+    <p class="sub" id="watchSub">Seen a film in the Cineworld app that isn't here? Add it and you'll see when it shows up on cineworld.ie.</p>
+    <ul class="rows" id="watchRows"></ul>
+    <form class="wform" id="watchForm">
+      <input class="field" id="watchInput" type="text" placeholder="Film name" aria-label="Film name to watch for" autocomplete="off" maxlength="80">
+      <button class="btn" type="submit">Add</button>
+    </form>
+  </section>
 
   <footer id="foot">Showtimes and seat counts come from cineworld.ie for Cineworld Dublin.</footer>
 </main>
@@ -327,19 +328,6 @@ const store = {
 // Published page (GitHub Pages) reads state.json; locally it talks to the tracker server.
 const STATIC_MODE = !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || new URLSearchParams(location.search).has('static');
 if (STATIC_MODE) $('#checkBtn').hidden = true;
-
-// theme
-const savedTheme = store.get('cw-theme');
-if (savedTheme) document.documentElement.dataset.theme = savedTheme;
-$('#themeBtn').onclick = () => {
-  const dark = document.documentElement.dataset.theme
-    ? document.documentElement.dataset.theme === 'dark'
-    : !matchMedia('(prefers-color-scheme: light)').matches;
-  const t = dark ? 'light' : 'dark';
-  document.documentElement.dataset.theme = t; store.set('cw-theme', t);
-};
-$('#sort').value = store.get('cw-sort') || 'onsale';
-if (!$('#sort').value) $('#sort').value = 'onsale';
 
 // ---------- helpers ----------
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -472,13 +460,29 @@ $('#hours').addEventListener('close', () => {
 });
 
 // ---------- pieces ----------
-function filmCard(m) {
-  return `<button class="film" data-open="${esc(m.id)}">
-    <div class="poster">${m.poster ? `<img src="${esc(posterUrl(m))}" alt="" loading="lazy">` : `<div class="no cond">${esc(m.title)}</div>`}</div>
-    <div class="t">${esc(m.title)}</div>
-    <div class="w">${goLine(m)}</div>
-  </button>`;
+// One list row: small thumbnail, title, details, a short synopsis, and a status on the right.
+const details = m => [
+  [m.certificate, m.runtime && `${m.runtime} min`, m.genres].filter(Boolean).join(', '),
+  formats(m).length && `In ${list(formats(m))}`,
+  languages(m).length && list(languages(m)),
+].filter(Boolean).join('. ');
+function filmRow(m, right) {
+  const d = details(m);
+  return `<li class="fr" data-open="${esc(m.id)}">
+    ${m.poster ? `<img class="th" src="${esc(img(m.poster, 'c_120_180'))}" alt="" loading="lazy">` : '<div class="th"></div>'}
+    <div><button class="ft" data-open="${esc(m.id)}">${esc(m.title)}</button>
+      ${d ? `<div class="fd">${esc(d)}</div>` : ''}
+      ${m.synopsis ? `<p class="fs">${esc(m.synopsis)}</p>` : ''}</div>
+    <div class="fw">${right}</div>
+  </li>`;
 }
+const saleStatus = m => {
+  const b = bestShow(m), occ = fullest(m);
+  return (b ? `<span class="go"><b>${fmtShow(b)}</b></span><span class="dim">earliest you can go</span>`
+            : `<span class="dim">${upcoming(m).length ? 'No time fits your hours' : 'No showtimes left'}</span>`)
+    + (occ >= 70 || isHot(m) ? `<div class="sold">${occ}% full</div>` : '');
+};
+const filmCard = m => filmRow(m, saleStatus(m));
 
 // ---------- what went on sale ----------
 function renderLead() {
@@ -487,7 +491,6 @@ function renderLead() {
   const seen = new Set();
   const drops = recent.filter(e => (e.type === 'new' || e.type === 'back') && !seen.has(e.movieId) && seen.add(e.movieId))
     .map(e => S.movies[e.movieId]).sort((a, b) => heat(b) - heat(a) || b.firstSeen.localeCompare(a.firstSeen));
-  const dateFilms = [...new Set(recent.filter(e => e.type === 'dates' && !seen.has(e.movieId)).map(e => e.movieId))].map(id => S.movies[id]);
 
   $('#headline').textContent = drops.length
     ? `${plural(drops.length, 'film')} went on sale this week`
@@ -505,25 +508,6 @@ function renderLead() {
   }
   $('#drops').innerHTML = drops.map(filmCard).join('');
   $('#drops').hidden = !drops.length;
-
-  const names = dateFilms.slice(0, 4).map(m => `<button data-open="${esc(m.id)}">${esc(m.title)}</button>`);
-  if (dateFilms.length > 4) names.push(`${dateFilms.length - 4} more`);
-  $('#also').innerHTML = dateFilms.length ? `New dates were added for ${list(names)}.` : '';
-}
-
-// ---------- selling out ----------
-function renderRows() {
-  const hot = active().filter(m => risk(m).level !== 'low').sort((a, b) => heat(b) - heat(a)).slice(0, 8);
-  $('#soldSec').hidden = !hot.length;
-  $('#rows').innerHTML = hot.map(m => {
-    const r = risk(m), b = bestShow(m), occ = fullest(m);
-    return `<li class="row" data-open="${esc(m.id)}">
-      ${m.poster ? `<img src="${esc(img(m.poster, 'c_120_180'))}" alt="" loading="lazy">` : '<div class="ph"></div>'}
-      <div><button class="rt" data-open="${esc(m.id)}">${esc(m.title)}</button><div class="rw">${esc(cap(r.why.slice(0, 2).join(', ')))}</div></div>
-      <div class="meter">${seats(occ)}<b class="${occ >= 70 ? 'sold' : ''}">${occ}% full</b></div>
-      <div class="when">${b ? `<span class="go"><b>${fmtShow(b)}</b></span><span class="dim">earliest you can go</span>` : '<span class="dim">No time fits your hours</span>'}</div>
-    </li>`;
-  }).join('');
 }
 
 // ---------- watchlist ----------
@@ -593,61 +577,48 @@ $('#watchForm').addEventListener('submit', e => {
 });
 
 // ---------- coming soon ----------
-// Listed on cineworld.ie with no showtimes. Old pages (released over two weeks ago) are left out.
+// Films with a page on cineworld.ie but no showtimes. A page with an old release date is a re-release
+// (e.g. The Odyssey back for IMAX), so it stays. Films known only from a category are dropped once their
+// release is over two weeks old, because categories keep films long after their run.
+const daysAgo = n => new Date(Date.now() - n * 864e5).toLocaleDateString('en-CA', { timeZone: DUB });
 const soonFilms = () => {
-  const cutoff = new Date(Date.now() - 14 * 864e5).toLocaleDateString('en-CA', { timeZone: DUB });
-  return Object.values(S.soon || {}).filter(m => !m.release || m.release >= cutoff)
-    .sort((a, b) => (a.release || '9').localeCompare(b.release || '9') || a.title.localeCompare(b.title));
+  const cutoff = daysAgo(14), t = todayStr();
+  const key = m => !m.release ? 'y' : m.release.slice(0, 10) > t ? m.release : `z${m.release}`; // upcoming first
+  return Object.values(S.soon || {}).filter(m => !m.noPage || !m.release || m.release >= cutoff)
+    .sort((a, b) => key(a).localeCompare(key(b)) || a.title.localeCompare(b.title));
 };
 const outLine = m => {
   if (m.cats?.includes('Special Screenings')) return `<span class="dim">Special screening${m.release ? `, ${fmtDay(m.release)}` : ''}</span>`;
-  if (!m.release) return '<span class="dim">No release date yet</span>';
-  const d = m.release.slice(0, 10), t = todayStr();
-  return `<span class="dim">${d <= t ? `Out now, no tickets here yet` : `Out ${fmtDay(d)}, ${until(d)}`}</span>`;
+  if (!m.release) return '<span class="dim">No date yet</span>';
+  const d = m.release.slice(0, 10);
+  if (d > todayStr()) return `<span class="dim">Out ${fmtDay(d)}, ${until(d)}</span>`;
+  return `<span class="dim">${d >= daysAgo(14) ? 'Out now, no tickets here yet' : 'Coming back, no date yet'}</span>`;
 };
+let soonAll = false;
+const SOON_FIRST = 10;
 function renderSoon() {
   const films = soonFilms();
   $('#soonSec').hidden = !films.length;
   $('#soonCount').textContent = films.length;
-  $('#soon').innerHTML = films.map(m => `<button class="film" data-open="${esc(m.id)}">
-    <div class="poster">${m.poster ? `<img src="${esc(posterUrl(m))}" alt="" loading="lazy">` : `<div class="no cond">${esc(m.title)}</div>`}</div>
-    <div class="t">${esc(m.title)}</div>
-    <div class="w">${outLine(m)}</div>
-  </button>`).join('');
+  $('#soon').innerHTML = films.slice(0, soonAll ? films.length : SOON_FIRST).map(m => filmRow(m, outLine(m))).join('');
+  const more = $('#soonMore');
+  more.hidden = films.length <= SOON_FIRST;
+  more.textContent = soonAll ? 'Show fewer' : `Show all ${films.length}`;
+  more.setAttribute('aria-expanded', soonAll);
 }
+$('#soonMore').onclick = () => { soonAll = !soonAll; renderSoon(); };
 
-// ---------- everything on sale ----------
-const FILTERS = [
-  ['all', 'All', () => true],
-  ['fresh', 'New this week', isFresh],
-  ['soon', 'Not out yet', m => m.release && m.release.slice(0, 10) > todayStr()],
-  ['imax', 'IMAX', m => formats(m).includes('IMAX')],
-  ['4dx', '4DX', m => formats(m).includes('4DX')],
-  ['classic', 'Classics', m => (m.tags || []).includes('Showtime.Event.BigScreenClassics')],
-  ['world', 'World cinema', m => languages(m).length > 0],
-];
+// ---------- on sale ----------
 function renderGrid() {
   const films = active();
   $('#allCount').textContent = films.length;
-  $('#filters').innerHTML = FILTERS.map(([k, l, f]) => {
-    const n = films.filter(f).length;
-    return (n || k === 'all') ? `<button data-filter="${k}" aria-pressed="${k === filter}">${l}<span class="n">${n}</span></button>` : '';
-  }).join('');
   const q = $('#search').value.trim().toLowerCase();
-  const f = (FILTERS.find(c => c[0] === filter) || FILTERS[0])[2];
-  const shown = films.filter(f).filter(m => !q || [m.title, m.genres, ...(m.cast || []), ...(m.director || [])].join(' ').toLowerCase().includes(q));
-  const cmp = {
-    onsale: (a, b) => b.firstSeen.localeCompare(a.firstSeen) || (nextDay(a) || '').localeCompare(nextDay(b) || ''),
-    best: (a, b) => (bestShow(a)?.at || '~').localeCompare(bestShow(b)?.at || '~'),
-    release: (a, b) => (b.release || '').localeCompare(a.release || ''),
-    hot: (a, b) => heat(b) - heat(a),
-    title: (a, b) => a.title.localeCompare(b.title),
-  }[$('#sort').value] || ((a, b) => 0);
-  shown.sort(cmp);
-  $('#grid').innerHTML = shown.length ? shown.map(filmCard).join('') : `<p class="empty">No films match “${esc(q)}”. Clear the search or pick All.</p>`;
+  const shown = films.filter(m => !q || [m.title, m.genres, ...(m.cast || []), ...(m.director || [])].join(' ').toLowerCase().includes(q))
+    .sort((a, b) => (bestShow(a)?.at || '~').localeCompare(bestShow(b)?.at || '~') || a.title.localeCompare(b.title));
+  $('#grid').innerHTML = shown.length ? shown.map(filmCard).join('') : `<p class="empty">No films on sale match “${esc(q)}”.</p>`;
 }
 
-// ---------- history ----------
+// Plain-language event text, used by alerts.
 function eventText(e) {
   const d = e.detail || {};
   if (e.type === 'new') return `went on sale, first showing ${fmtDay(d.firstShow)}`;
@@ -657,14 +628,6 @@ function eventText(e) {
   if (e.type === 'announced') return d.release ? `announced, out ${fmtDay(d.release)}` : 'announced';
   return e.type;
 }
-function renderLog() {
-  const evs = S.events.slice(0, 80);
-  $('#histCount').textContent = `${plural(S.events.length, 'change')} since tracking began`;
-  $('#log').innerHTML = evs.length ? evs.map(e =>
-    `<li><button data-open="${esc(e.movieId)}">${esc(e.title)}</button> ${esc(eventText(e))}<br>${fmtTime(e.at)}</li>`).join('')
-    : '<li>Nothing has changed yet.</li>';
-}
-
 // ---------- film panel ----------
 function openFilm(id) {
   const soon = !S.movies[id] && S.soon?.[id];
@@ -727,7 +690,7 @@ function render() {
   if (S.lastError) eb.textContent = `The check at ${fmtTime(S.lastError.at)} couldn't reach cineworld.ie (${S.lastError.message}). Showing the last good data.`;
   $('#foot').textContent = `Showtimes and seat counts come from cineworld.ie for Cineworld Dublin. ${STATIC_MODE ? 'This page is updated by the tracker running on your PC.' : `Checked automatically every ${every(S.pollMinutes)}.`}`;
   checkWatch(renderedOnce); renderedOnce = true;
-  renderLead(); renderWatch(); renderRows(); renderSoon(); renderGrid(); renderLog();
+  renderLead(); renderSoon(); renderGrid(); renderWatch();
 }
 
 document.addEventListener('click', e => {
@@ -736,11 +699,8 @@ document.addEventListener('click', e => {
   if (un) { e.preventDefault(); e.stopPropagation(); WATCH.splice(+un.dataset.unwatch, 1); saveWatch(); renderWatch(); $('#watchInput').focus(); return; }
   const o = e.target.closest('[data-open]');
   if (o) { e.preventDefault(); openFilm(o.dataset.open); return; }
-  const f = e.target.closest('[data-filter]');
-  if (f) { filter = f.dataset.filter; renderGrid(); $(`[data-filter="${filter}"]`)?.focus(); }
 });
 $('#search').oninput = () => renderGrid();
-$('#sort').onchange = () => { store.set('cw-sort', $('#sort').value); renderGrid(); };
 
 // ---------- alerts ----------
 function notifyNew(prev, next) {
