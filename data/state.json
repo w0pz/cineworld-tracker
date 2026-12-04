@@ -30,10 +30,9 @@
    "release": "1989-02-17",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
-    "2026-12-04",
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
@@ -46,17 +45,6 @@
     "Format.Projection.Digital"
    ],
    "shows": [
-    {
-     "at": "2026-12-04T16:45:00",
-     "tags": [
-      "Auditorium.Experience.4dx",
-      "Showtime.Event.BigScreenClassics",
-      "Format.Projection.Digital"
-     ],
-     "occ": 30,
-     "screen": "4",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374885/seats"
-    },
     {
      "at": "2026-12-05T20:30:00",
      "tags": [
@@ -86,7 +74,7 @@
       "Showtime.Event.BigScreenClassics",
       "Format.Projection.Digital"
      ],
-     "occ": 31,
+     "occ": 32,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374877/seats"
     },
@@ -153,9 +141,16 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 32,
      "avg": 30
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 32,
+     "avg": 30
     }
    ],
-   "cats": []
+   "cats": [
+    "NEW"
+   ]
   },
   "6272": {
    "id": "6272",
@@ -187,7 +182,7 @@
    "release": "2018-12-05",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
     "2026-12-05",
@@ -206,7 +201,7 @@
       "Showtime.Event.BigScreenClassics",
       "Format.Projection.Laser"
      ],
-     "occ": 8,
+     "occ": 9,
      "screen": "6",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374871/seats"
     },
@@ -217,7 +212,7 @@
       "Showtime.Event.BigScreenClassics",
       "Format.Projection.Laser"
      ],
-     "occ": 8,
+     "occ": 10,
      "screen": "6",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374872/seats"
     }
@@ -262,9 +257,15 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 8,
      "avg": 8
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 10,
+     "avg": 10
     }
    ],
    "cats": [
+    "NEW",
     "Family Friendly"
    ]
   },
@@ -297,7 +298,7 @@
    "release": "2022-12-02",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
     "2026-12-07"
@@ -315,7 +316,7 @@
       "Showtime.Event.BigScreenClassics",
       "Format.Projection.Laser"
      ],
-     "occ": 10,
+     "occ": 11,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-373899/seats"
     }
@@ -360,9 +361,16 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 10,
      "avg": 10
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 11,
+     "avg": 11
     }
    ],
-   "cats": []
+   "cats": [
+    "NEW"
+   ]
   },
   "26818": {
    "id": "26818",
@@ -394,7 +402,7 @@
    "release": "2025-11-28",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
     "2026-12-09"
@@ -455,9 +463,16 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 4,
      "avg": 4
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 4,
+     "avg": 4
     }
    ],
-   "cats": []
+   "cats": [
+    "NEW"
+   ]
   },
   "44445": {
    "id": "44445",
@@ -559,7 +574,7 @@
    "release": "2021-11-26",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
     "2026-12-08"
@@ -596,7 +611,7 @@
       "Showtime.Event.BigScreenClassics",
       "Format.Projection.Laser"
      ],
-     "occ": 5,
+     "occ": 6,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-373900/seats"
     }
@@ -666,10 +681,14 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 5,
      "avg": 5
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 6,
+     "avg": 6
     }
    ],
    "cats": [
-    "NEW",
     "Family Friendly"
    ]
   },
@@ -772,10 +791,9 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
-    "2026-12-04",
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
@@ -790,50 +808,12 @@
    ],
    "shows": [
     {
-     "at": "2026-12-04T13:30:00",
-     "tags": [
-      "Format.Projection.Digital"
-     ],
-     "occ": 6,
-     "screen": "13",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374774/seats"
-    },
-    {
-     "at": "2026-12-04T14:00:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 4,
-     "screen": "4",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374658/seats"
-    },
-    {
-     "at": "2026-12-04T16:45:00",
-     "tags": [
-      "Format.Projection.Digital"
-     ],
-     "occ": 6,
-     "screen": "13",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374775/seats"
-    },
-    {
-     "at": "2026-12-04T16:50:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 4,
-     "screen": "4",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374659/seats"
-    },
-    {
      "at": "2026-12-05T11:15:00",
      "tags": [
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 3,
+     "occ": 4,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374661/seats"
     },
@@ -852,7 +832,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 3,
+     "occ": 4,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374662/seats"
     },
@@ -862,7 +842,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 4,
+     "occ": 7,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374663/seats"
     },
@@ -1141,9 +1121,15 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 11,
      "avg": 5
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 11,
+     "avg": 5
     }
    ],
    "cats": [
+    "NEW",
     "Family Friendly"
    ]
   },
@@ -1226,7 +1212,7 @@
    "release": "2026-12-16",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
     "2026-12-16",
@@ -1278,7 +1264,7 @@
       "Format.Projection.Digital",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 94,
+     "occ": 96,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369477/seats"
     },
@@ -1289,7 +1275,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 30,
+     "occ": 32,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369532/seats"
     },
@@ -1300,7 +1286,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 36,
+     "occ": 38,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370152/seats"
     },
@@ -1311,7 +1297,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 41,
+     "occ": 42,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370153/seats"
     },
@@ -1335,7 +1321,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 31,
+     "occ": 33,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369529/seats"
     },
@@ -1346,7 +1332,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 37,
+     "occ": 40,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370151/seats"
     },
@@ -1357,7 +1343,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 47,
+     "occ": 54,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370154/seats"
     },
@@ -1370,7 +1356,7 @@
       "Format.Projection.Digital",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 97,
+     "occ": 98,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369479/seats"
     },
@@ -1381,7 +1367,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 70,
+     "occ": 72,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369539/seats"
     },
@@ -1393,7 +1379,7 @@
       "Format.Projection.Laser",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 77,
+     "occ": 78,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370150/seats"
     },
@@ -1405,7 +1391,7 @@
       "Format.Projection.Laser",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 90,
+     "occ": 89,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370155/seats"
     },
@@ -1442,7 +1428,7 @@
       "Format.Projection.Laser",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 78,
+     "occ": 77,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370149/seats"
     },
@@ -1453,7 +1439,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 59,
+     "occ": 61,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370156/seats"
     },
@@ -1478,7 +1464,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Digital"
      ],
-     "occ": 62,
+     "occ": 65,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369499/seats"
     },
@@ -1546,7 +1532,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 3,
+     "occ": 5,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369507/seats"
     },
@@ -1557,7 +1543,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 15,
+     "occ": 16,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369502/seats"
     },
@@ -1581,7 +1567,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 25,
+     "occ": 26,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370160/seats"
     },
@@ -1592,7 +1578,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 33,
+     "occ": 37,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369506/seats"
     },
@@ -1603,7 +1589,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 58,
+     "occ": 61,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369501/seats"
     },
@@ -1616,7 +1602,7 @@
       "Format.Projection.Digital",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 93,
+     "occ": 95,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369496/seats"
     },
@@ -1627,7 +1613,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 42,
+     "occ": 44,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370159/seats"
     },
@@ -1638,7 +1624,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 18,
+     "occ": 20,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369505/seats"
     },
@@ -1662,7 +1648,7 @@
       "Format.Projection.Digital",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 82,
+     "occ": 83,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369509/seats"
     },
@@ -1674,7 +1660,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Laser"
      ],
-     "occ": 38,
+     "occ": 40,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369614/seats"
     },
@@ -1720,7 +1706,7 @@
       "Format.Projection.Laser",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 77,
+     "occ": 78,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369615/seats"
     },
@@ -1742,7 +1728,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 8,
+     "occ": 9,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370191/seats"
     },
@@ -1777,7 +1763,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 19,
+     "occ": 20,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370168/seats"
     },
@@ -1799,7 +1785,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 56,
+     "occ": 58,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370216/seats"
     },
@@ -1812,7 +1798,7 @@
       "Format.Projection.Laser",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 97,
+     "occ": 98,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369613/seats"
     },
@@ -1823,7 +1809,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 54,
+     "occ": 57,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370169/seats"
     },
@@ -1834,7 +1820,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 14,
+     "occ": 18,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370193/seats"
     },
@@ -1845,7 +1831,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 11,
+     "occ": 13,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370217/seats"
     },
@@ -1870,7 +1856,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Laser"
      ],
-     "occ": 61,
+     "occ": 65,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369625/seats"
     },
@@ -1892,7 +1878,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 10,
+     "occ": 11,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370194/seats"
     },
@@ -1927,7 +1913,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 19,
+     "occ": 20,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370171/seats"
     },
@@ -1938,7 +1924,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 24,
+     "occ": 25,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370195/seats"
     },
@@ -1962,7 +1948,7 @@
       "Format.Projection.Laser",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 86,
+     "occ": 88,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369623/seats"
     },
@@ -1973,7 +1959,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 24,
+     "occ": 25,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370172/seats"
     },
@@ -1984,7 +1970,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 19,
+     "occ": 24,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370196/seats"
     },
@@ -1995,7 +1981,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 39,
+     "occ": 42,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370220/seats"
     },
@@ -2008,7 +1994,7 @@
       "Format.Projection.Laser",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 88,
+     "occ": 86,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369622/seats"
     },
@@ -2019,7 +2005,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 12,
+     "occ": 13,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370173/seats"
     },
@@ -2112,7 +2098,7 @@
       "Format.Projection.Laser",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 82,
+     "occ": 83,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369629/seats"
     },
@@ -2134,7 +2120,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 4,
+     "occ": 5,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370199/seats"
     },
@@ -2145,7 +2131,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 19,
+     "occ": 20,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370223/seats"
     },
@@ -2180,7 +2166,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 7,
+     "occ": 9,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370200/seats"
     },
@@ -2191,7 +2177,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 31,
+     "occ": 32,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370224/seats"
     },
@@ -2272,7 +2258,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Laser"
      ],
-     "occ": 44,
+     "occ": 45,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369604/seats"
     },
@@ -2317,7 +2303,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Laser"
      ],
-     "occ": 63,
+     "occ": 64,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369607/seats"
     },
@@ -2373,7 +2359,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 10,
+     "occ": 11,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370181/seats"
     },
@@ -2396,7 +2382,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Laser"
      ],
-     "occ": 31,
+     "occ": 34,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369637/seats"
     },
@@ -2486,7 +2472,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Laser"
      ],
-     "occ": 35,
+     "occ": 40,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369635/seats"
     },
@@ -2542,7 +2528,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 7,
+     "occ": 8,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370185/seats"
     },
@@ -2598,7 +2584,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 8,
+     "occ": 9,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370234/seats"
     },
@@ -2610,7 +2596,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Laser"
      ],
-     "occ": 42,
+     "occ": 43,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-369632/seats"
     },
@@ -2643,7 +2629,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 8,
+     "occ": 12,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370235/seats"
     },
@@ -2666,7 +2652,7 @@
       "Showtime.Accessibility.AudioDescription",
       "Format.Projection.Laser"
      ],
-     "occ": 4,
+     "occ": 5,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370188/seats"
     },
@@ -2778,7 +2764,7 @@
       "Auditorium.Experience.InfinityVision",
       "Format.Projection.Laser"
      ],
-     "occ": 33,
+     "occ": 34,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374957/seats"
     },
@@ -2860,6 +2846,11 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 99,
      "avg": 33
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 99,
+     "avg": 34
     }
    ],
    "cats": [
@@ -2964,7 +2955,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -2980,32 +2971,12 @@
    ],
    "shows": [
     {
-     "at": "2026-12-04T14:20:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 47,
-     "screen": "16",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374915/seats"
-    },
-    {
-     "at": "2026-12-04T17:30:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 46,
-     "screen": "16",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374916/seats"
-    },
-    {
      "at": "2026-12-04T20:30:00",
      "tags": [
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 45,
+     "occ": 47,
      "screen": "16",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374917/seats"
     },
@@ -3025,19 +2996,9 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 47,
+     "occ": 49,
      "screen": "16",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374918/seats"
-    },
-    {
-     "at": "2026-12-05T17:20:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 45,
-     "screen": "16",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374919/seats"
     },
     {
      "at": "2026-12-05T20:30:00",
@@ -3045,7 +3006,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 46,
+     "occ": 48,
      "screen": "16",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374920/seats"
     },
@@ -3065,7 +3026,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 45,
+     "occ": 46,
      "screen": "16",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374921/seats"
     },
@@ -3105,7 +3066,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 45,
+     "occ": 46,
      "screen": "16",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374928/seats"
     },
@@ -3155,7 +3116,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 45,
+     "occ": 46,
      "screen": "16",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374933/seats"
     },
@@ -3165,7 +3126,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 46,
+     "occ": 48,
      "screen": "16",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374934/seats"
     },
@@ -3220,9 +3181,16 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 47,
      "avg": 46
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 49,
+     "avg": 46
     }
    ],
-   "cats": []
+   "cats": [
+    "NEW"
+   ]
   },
   "312651": {
    "id": "312651",
@@ -3254,7 +3222,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -3271,22 +3239,12 @@
    ],
    "shows": [
     {
-     "at": "2026-12-04T15:15:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 6,
-     "screen": "1",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374591/seats"
-    },
-    {
      "at": "2026-12-04T18:00:00",
      "tags": [
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 4,
+     "occ": 8,
      "screen": "1",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374592/seats"
     },
@@ -3296,7 +3254,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 8,
+     "occ": 11,
      "screen": "1",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374593/seats"
     },
@@ -3306,7 +3264,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 7,
+     "occ": 8,
      "screen": "1",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374594/seats"
     },
@@ -3316,7 +3274,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 5,
+     "occ": 8,
      "screen": "1",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374595/seats"
     },
@@ -3386,7 +3344,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 3,
+     "occ": 4,
      "screen": "1",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374602/seats"
     },
@@ -3396,7 +3354,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 4,
+     "occ": 6,
      "screen": "1",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374603/seats"
     },
@@ -3406,7 +3364,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 3,
+     "occ": 4,
      "screen": "1",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374604/seats"
     },
@@ -3521,9 +3479,16 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 8,
      "avg": 4
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 11,
+     "avg": 5
     }
    ],
-   "cats": []
+   "cats": [
+    "NEW"
+   ]
   },
   "313309": {
    "id": "313309",
@@ -3672,7 +3637,7 @@
    "release": "2026-12-18",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
     "2026-12-15",
@@ -3713,7 +3678,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 58,
+     "occ": 60,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-371354/seats"
     },
@@ -3773,7 +3738,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 8,
+     "occ": 9,
      "screen": "14",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370740/seats"
     },
@@ -3823,7 +3788,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 8,
+     "occ": 9,
      "screen": "5",
      "link": "https://web.cineworld.ie/order/showtimes/0001-371351/seats"
     },
@@ -3853,7 +3818,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 8,
+     "occ": 9,
      "screen": "14",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370738/seats"
     },
@@ -4033,7 +3998,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 7,
+     "occ": 8,
      "screen": "14",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370760/seats"
     },
@@ -4093,7 +4058,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 6,
+     "occ": 7,
      "screen": "14",
      "link": "https://web.cineworld.ie/order/showtimes/0001-370779/seats"
     },
@@ -4693,6 +4658,11 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 58,
      "avg": 7
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 60,
+     "avg": 7
     }
    ],
    "cats": [
@@ -4711,10 +4681,9 @@
    "release": "2026-11-11",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
-    "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
@@ -4744,45 +4713,16 @@
    "dv": 2,
    "tags": [
     "Format.Projection.Digital",
-    "Format.Projection.Laser",
     "Showtime.Accessibility.AudioDescription"
    ],
    "shows": [
-    {
-     "at": "2026-12-03T20:30:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 50,
-     "screen": "16",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374467/seats"
-    },
-    {
-     "at": "2026-12-04T14:00:00",
-     "tags": [
-      "Format.Projection.Digital"
-     ],
-     "occ": 5,
-     "screen": "15",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374809/seats"
-    },
-    {
-     "at": "2026-12-04T17:15:00",
-     "tags": [
-      "Format.Projection.Digital"
-     ],
-     "occ": 9,
-     "screen": "15",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374810/seats"
-    },
     {
      "at": "2026-12-04T20:00:00",
      "tags": [
       "Format.Projection.Digital",
       "Showtime.Accessibility.AudioDescription"
      ],
-     "occ": 8,
+     "occ": 9,
      "screen": "14",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374865/seats"
     },
@@ -4791,7 +4731,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 5,
+     "occ": 7,
      "screen": "15",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374870/seats"
     },
@@ -4845,7 +4785,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 5,
+     "occ": 9,
      "screen": "15",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374819/seats"
     },
@@ -4987,6 +4927,11 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 50,
      "avg": 8
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 9,
+     "avg": 6
     }
    ],
    "cats": []
@@ -5002,10 +4947,9 @@
    "release": "2026-11-20",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
-    "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
@@ -5040,51 +4984,12 @@
    ],
    "shows": [
     {
-     "at": "2026-12-03T19:00:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 11,
-     "screen": "4",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374310/seats"
-    },
-    {
-     "at": "2026-12-03T20:10:00",
-     "tags": [
-      "Auditorium.Experience.4dx",
-      "Format.Projection.Digital"
-     ],
-     "occ": 40,
-     "screen": "4",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374394/seats"
-    },
-    {
-     "at": "2026-12-04T13:00:00",
-     "tags": [
-      "Auditorium.Experience.4dx",
-      "Format.Projection.Digital"
-     ],
-     "occ": 29,
-     "screen": "4",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374838/seats"
-    },
-    {
-     "at": "2026-12-04T16:30:00",
-     "tags": [
-      "Format.Projection.Digital"
-     ],
-     "occ": 8,
-     "screen": "14",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374789/seats"
-    },
-    {
      "at": "2026-12-04T19:00:00",
      "tags": [
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 15,
+     "occ": 32,
      "screen": "10",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374864/seats"
     },
@@ -5094,7 +4999,7 @@
       "Auditorium.Experience.4dx",
       "Format.Projection.Digital"
      ],
-     "occ": 34,
+     "occ": 47,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374839/seats"
     },
@@ -5103,7 +5008,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 14,
+     "occ": 28,
      "screen": "15",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374790/seats"
     },
@@ -5122,7 +5027,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 3,
+     "occ": 5,
      "screen": "10",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374750/seats"
     },
@@ -5132,7 +5037,7 @@
       "Auditorium.Experience.4dx",
       "Format.Projection.Digital"
      ],
-     "occ": 31,
+     "occ": 36,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374840/seats"
     },
@@ -5141,7 +5046,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 9,
+     "occ": 10,
      "screen": "14",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374792/seats"
     },
@@ -5151,7 +5056,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 5,
+     "occ": 7,
      "screen": "10",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374751/seats"
     },
@@ -5161,7 +5066,7 @@
       "Auditorium.Experience.4dx",
       "Format.Projection.Digital"
      ],
-     "occ": 32,
+     "occ": 34,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374842/seats"
     },
@@ -5170,7 +5075,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 7,
+     "occ": 9,
      "screen": "14",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374793/seats"
     },
@@ -5180,7 +5085,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 5,
+     "occ": 7,
      "screen": "10",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374752/seats"
     },
@@ -5189,7 +5094,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 16,
+     "occ": 19,
      "screen": "15",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374869/seats"
     },
@@ -5198,7 +5103,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 7,
+     "occ": 8,
      "screen": "14",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374794/seats"
     },
@@ -5227,7 +5132,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 6,
+     "occ": 7,
      "screen": "14",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374795/seats"
     },
@@ -5237,7 +5142,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 3,
+     "occ": 4,
      "screen": "10",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374754/seats"
     },
@@ -5256,7 +5161,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 7,
+     "occ": 9,
      "screen": "14",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374796/seats"
     },
@@ -5266,7 +5171,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 5,
+     "occ": 8,
      "screen": "10",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374755/seats"
     },
@@ -5304,7 +5209,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 3,
+     "occ": 5,
      "screen": "10",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374758/seats"
     },
@@ -5352,7 +5257,7 @@
       "Auditorium.Experience.4dx",
       "Format.Projection.Digital"
      ],
-     "occ": 29,
+     "occ": 31,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374851/seats"
     },
@@ -5538,6 +5443,11 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 40,
      "avg": 16
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 47,
+     "avg": 17
     }
    ],
    "cats": []
@@ -5693,10 +5603,9 @@
    "release": "2026-11-25",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
-    "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
@@ -5726,75 +5635,15 @@
    "dv": 2,
    "tags": [
     "Format.Projection.Digital",
-    "Format.Projection.Laser",
-    "Showtime.Accessibility.Subtitled"
+    "Format.Projection.Laser"
    ],
    "shows": [
-    {
-     "at": "2026-12-03T20:00:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser",
-      "Showtime.Accessibility.Subtitled"
-     ],
-     "occ": 5,
-     "screen": "5",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374338/seats"
-    },
-    {
-     "at": "2026-12-03T21:00:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 16,
-     "screen": "15",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-372682/seats"
-    },
-    {
-     "at": "2026-12-04T13:00:00",
-     "tags": [
-      "Format.Projection.Digital"
-     ],
-     "occ": 3,
-     "screen": "3",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374628/seats"
-    },
-    {
-     "at": "2026-12-04T14:30:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 2,
-     "screen": "5",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374684/seats"
-    },
-    {
-     "at": "2026-12-04T15:30:00",
-     "tags": [
-      "Format.Projection.Digital"
-     ],
-     "occ": 4,
-     "screen": "3",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374629/seats"
-    },
-    {
-     "at": "2026-12-04T17:15:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 5,
-     "screen": "5",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374685/seats"
-    },
     {
      "at": "2026-12-04T18:10:00",
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 5,
+     "occ": 7,
      "screen": "3",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374630/seats"
     },
@@ -5803,7 +5652,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 2,
+     "occ": 7,
      "screen": "3",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374631/seats"
     },
@@ -5842,7 +5691,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 3,
+     "occ": 4,
      "screen": "5",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374689/seats"
     },
@@ -5854,16 +5703,6 @@
      "occ": 2,
      "screen": "3",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374634/seats"
-    },
-    {
-     "at": "2026-12-05T20:00:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 3,
-     "screen": "5",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374690/seats"
     },
     {
      "at": "2026-12-05T20:30:00",
@@ -5921,16 +5760,6 @@
      "occ": 2,
      "screen": "3",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374638/seats"
-    },
-    {
-     "at": "2026-12-06T20:00:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 2,
-     "screen": "5",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374694/seats"
     },
     {
      "at": "2026-12-06T20:30:00",
@@ -5994,7 +5823,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 2,
+     "occ": 3,
      "screen": "5",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374697/seats"
     },
@@ -6078,7 +5907,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 2,
+     "occ": 3,
      "screen": "3",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374648/seats"
     },
@@ -6260,6 +6089,11 @@
     {
      "t": "2026-12-03T18:42:02.629Z",
      "max": 16,
+     "avg": 3
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 7,
      "avg": 3
     }
    ],
@@ -6478,11 +6312,9 @@
    "release": "2026-11-25",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
-    "2026-12-03",
-    "2026-12-04",
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
@@ -6513,29 +6345,11 @@
    ],
    "shows": [
     {
-     "at": "2026-12-03T20:15:00",
-     "tags": [
-      "Format.Projection.Imax"
-     ],
-     "occ": 7,
-     "screen": null,
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374479/seats"
-    },
-    {
-     "at": "2026-12-04T12:40:00",
-     "tags": [
-      "Format.Projection.Imax"
-     ],
-     "occ": 3,
-     "screen": null,
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374830/seats"
-    },
-    {
      "at": "2026-12-05T12:00:00",
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 5,
+     "occ": 6,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374831/seats"
     },
@@ -6659,6 +6473,11 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 7,
      "avg": 3
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 6,
+     "avg": 3
     }
    ],
    "cats": []
@@ -6688,7 +6507,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -6710,7 +6529,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 20,
+     "occ": 21,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374768/seats"
     },
@@ -6722,7 +6541,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 12,
+     "occ": 14,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374769/seats"
     },
@@ -6779,9 +6598,15 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 20,
      "avg": 14
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 21,
+     "avg": 15
     }
    ],
    "cats": [
+    "NEW",
     "South Asian"
    ]
   },
@@ -6863,7 +6688,7 @@
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
    "lastSeen": "2026-12-03T18:42:02.629Z",
-   "active": true,
+   "active": false,
    "days": [
     "2026-12-03"
    ],
@@ -6890,18 +6715,7 @@
     "Format.Projection.Digital",
     "Format.Projection.Laser"
    ],
-   "shows": [
-    {
-     "at": "2026-12-03T20:45:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 27,
-     "screen": "2",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374275/seats"
-    }
-   ],
+   "shows": [],
    "occHist": [
     {
      "t": "2026-11-25T22:25:41.602Z",
@@ -6985,7 +6799,7 @@
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
    "lastSeen": "2026-12-03T18:42:02.629Z",
-   "active": true,
+   "active": false,
    "days": [
     "2026-12-03"
    ],
@@ -7011,17 +6825,7 @@
    "tags": [
     "Format.Projection.Digital"
    ],
-   "shows": [
-    {
-     "at": "2026-12-03T20:30:00",
-     "tags": [
-      "Format.Projection.Digital"
-     ],
-     "occ": 7,
-     "screen": "10",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374493/seats"
-    }
-   ],
+   "shows": [],
    "occHist": [
     {
      "t": "2026-11-25T22:25:41.602Z",
@@ -7104,10 +6908,9 @@
    "release": "2026-11-13",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
-    "2026-12-04",
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
@@ -7140,32 +6943,12 @@
    ],
    "shows": [
     {
-     "at": "2026-12-04T13:30:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 8,
-     "screen": "7",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374720/seats"
-    },
-    {
-     "at": "2026-12-04T16:30:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 8,
-     "screen": "7",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374721/seats"
-    },
-    {
      "at": "2026-12-05T11:00:00",
      "tags": [
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 5,
+     "occ": 8,
      "screen": "7",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374867/seats"
     },
@@ -7175,7 +6958,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 9,
+     "occ": 10,
      "screen": "7",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374723/seats"
     },
@@ -7185,7 +6968,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 7,
+     "occ": 8,
      "screen": "7",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374724/seats"
     },
@@ -7205,7 +6988,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 7,
+     "occ": 10,
      "screen": "7",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374727/seats"
     },
@@ -7275,7 +7058,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 5,
+     "occ": 6,
      "screen": "7",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374734/seats"
     },
@@ -7405,6 +7188,11 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 9,
      "avg": 6
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 10,
+     "avg": 6
     }
    ],
    "cats": []
@@ -7433,10 +7221,9 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
-    "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06"
@@ -7444,71 +7231,44 @@
    "tags": [
     "Localization.Language.Telugu",
     "Format.Projection.Digital",
-    "Format.Projection.Laser",
     "Showtime.Accessibility.Subtitled",
-    "Internal.Data.AlmostSoldOut"
+    "Internal.Data.AlmostSoldOut",
+    "Format.Projection.Laser"
    ],
    "shows": [
-    {
-     "at": "2026-12-03T19:45:00",
-     "tags": [
-      "Localization.Language.Telugu",
-      "Format.Projection.Digital",
-      "Format.Projection.Laser",
-      "Showtime.Accessibility.Subtitled",
-      "Internal.Data.AlmostSoldOut"
-     ],
-     "occ": 91,
-     "screen": "6",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374573/seats"
-    },
-    {
-     "at": "2026-12-03T20:00:00",
-     "tags": [
-      "Localization.Language.Telugu",
-      "Format.Projection.Digital",
-      "Format.Projection.Laser",
-      "Showtime.Accessibility.Subtitled"
-     ],
-     "occ": 73,
-     "screen": "1",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374590/seats"
-    },
-    {
-     "at": "2026-12-03T20:00:00",
-     "tags": [
-      "Localization.Language.Telugu",
-      "Format.Projection.Digital",
-      "Format.Projection.Laser",
-      "Showtime.Accessibility.Subtitled",
-      "Internal.Data.AlmostSoldOut"
-     ],
-     "occ": 78,
-     "screen": "7",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374883/seats"
-    },
-    {
-     "at": "2026-12-04T14:30:00",
-     "tags": [
-      "Localization.Language.Telugu",
-      "Format.Projection.Digital",
-      "Format.Projection.Laser",
-      "Showtime.Accessibility.Subtitled"
-     ],
-     "occ": 7,
-     "screen": "10",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374942/seats"
-    },
     {
      "at": "2026-12-04T19:45:00",
      "tags": [
       "Localization.Language.Telugu",
       "Format.Projection.Digital",
-      "Showtime.Accessibility.Subtitled"
+      "Showtime.Accessibility.Subtitled",
+      "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 44,
+     "occ": 76,
      "screen": "13",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374771/seats"
+    },
+    {
+     "at": "2026-12-05T11:20:00",
+     "tags": [
+      "Localization.Language.Telugu",
+      "Format.Projection.Digital",
+      "Showtime.Accessibility.Subtitled"
+     ],
+     "occ": 7,
+     "screen": "12",
+     "link": "https://web.cineworld.ie/order/showtimes/0001-374966/seats"
+    },
+    {
+     "at": "2026-12-05T15:30:00",
+     "tags": [
+      "Localization.Language.Telugu",
+      "Format.Projection.Digital",
+      "Showtime.Accessibility.Subtitled"
+     ],
+     "occ": 7,
+     "screen": "12",
+     "link": "https://web.cineworld.ie/order/showtimes/0001-374965/seats"
     },
     {
      "at": "2026-12-05T19:45:00",
@@ -7517,7 +7277,7 @@
       "Format.Projection.Digital",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 16,
+     "occ": 35,
      "screen": "13",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374772/seats"
     },
@@ -7529,7 +7289,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 15,
+     "occ": 24,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374943/seats"
     }
@@ -7574,11 +7334,15 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 91,
      "avg": 46
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 76,
+     "avg": 30
     }
    ],
    "cats": [
     "NEW",
-    "PREMIERE",
     "South Asian"
    ]
   },
@@ -7607,7 +7371,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -7629,7 +7393,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 43,
+     "occ": 57,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374681/seats"
     },
@@ -7641,7 +7405,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 19,
+     "occ": 29,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374682/seats"
     },
@@ -7698,9 +7462,15 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 43,
      "avg": 23
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 57,
+     "avg": 31
     }
    ],
    "cats": [
+    "NEW",
     "South Asian"
    ]
   },
@@ -7729,7 +7499,7 @@
    "release": "2026-12-24",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
     "2026-12-24",
@@ -7750,7 +7520,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 4,
+     "occ": 5,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374952/seats"
     },
@@ -7762,7 +7532,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 3,
+     "occ": 4,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374951/seats"
     },
@@ -7774,7 +7544,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 3,
+     "occ": 4,
      "screen": "4",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374953/seats"
     },
@@ -7798,7 +7568,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 2,
+     "occ": 3,
      "screen": "5",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374955/seats"
     }
@@ -7843,6 +7613,11 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 5,
      "avg": 3
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 5,
+     "avg": 4
     }
    ],
    "cats": []
@@ -7869,7 +7644,7 @@
    "release": "2026-12-05",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
     "2026-12-05",
@@ -7944,9 +7719,16 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 3,
      "avg": 3
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 3,
+     "avg": 3
     }
    ],
-   "cats": []
+   "cats": [
+    "NEW"
+   ]
   },
   "1000044518": {
    "id": "1000044518",
@@ -8157,7 +7939,7 @@
    "release": "2026-12-18",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
     "2026-12-15",
@@ -8220,7 +8002,7 @@
       "Format.Projection.Imax",
       "Showtime.Accessibility.AudioDescription"
      ],
-     "occ": 2,
+     "occ": 3,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374526/seats"
     },
@@ -8240,7 +8022,7 @@
       "Format.Projection.Imax",
       "Showtime.Accessibility.AudioDescription"
      ],
-     "occ": 8,
+     "occ": 10,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374528/seats"
     },
@@ -8250,7 +8032,7 @@
       "Format.Projection.Imax",
       "Showtime.Accessibility.AudioDescription"
      ],
-     "occ": 49,
+     "occ": 57,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374529/seats"
     },
@@ -8280,7 +8062,7 @@
       "Format.Projection.Imax",
       "Showtime.Accessibility.AudioDescription"
      ],
-     "occ": 7,
+     "occ": 8,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374531/seats"
     },
@@ -8290,7 +8072,7 @@
       "Format.Projection.Imax",
       "Showtime.Accessibility.AudioDescription"
      ],
-     "occ": 10,
+     "occ": 11,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374532/seats"
     },
@@ -8300,7 +8082,7 @@
       "Format.Projection.Imax",
       "Showtime.Accessibility.AudioDescription"
      ],
-     "occ": 30,
+     "occ": 34,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374533/seats"
     },
@@ -8328,7 +8110,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 46,
+     "occ": 47,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370640/seats"
     },
@@ -8337,7 +8119,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 58,
+     "occ": 61,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370641/seats"
     },
@@ -8347,7 +8129,7 @@
       "Format.Projection.Imax",
       "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 81,
+     "occ": 83,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370642/seats"
     },
@@ -8365,7 +8147,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 21,
+     "occ": 23,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-371470/seats"
     },
@@ -8383,7 +8165,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 58,
+     "occ": 60,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370768/seats"
     },
@@ -8392,7 +8174,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 56,
+     "occ": 58,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370769/seats"
     },
@@ -8401,7 +8183,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 11,
+     "occ": 12,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370770/seats"
     },
@@ -8419,7 +8201,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 47,
+     "occ": 48,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370790/seats"
     },
@@ -8428,7 +8210,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 51,
+     "occ": 54,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370789/seats"
     },
@@ -8437,7 +8219,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 50,
+     "occ": 54,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370788/seats"
     },
@@ -8455,7 +8237,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 18,
+     "occ": 19,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370813/seats"
     },
@@ -8464,7 +8246,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 26,
+     "occ": 27,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370812/seats"
     },
@@ -8527,7 +8309,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 9,
+     "occ": 10,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370858/seats"
     },
@@ -8536,7 +8318,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 11,
+     "occ": 12,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370857/seats"
     },
@@ -8545,7 +8327,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 22,
+     "occ": 25,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-370856/seats"
     },
@@ -8563,7 +8345,7 @@
      "tags": [
       "Format.Projection.Imax"
      ],
-     "occ": 3,
+     "occ": 4,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374946/seats"
     },
@@ -8591,7 +8373,7 @@
       "Format.Projection.Imax",
       "Showtime.Accessibility.AudioDescription"
      ],
-     "occ": 2,
+     "occ": 3,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374960/seats"
     },
@@ -8601,7 +8383,7 @@
       "Format.Projection.Imax",
       "Showtime.Accessibility.AudioDescription"
      ],
-     "occ": 2,
+     "occ": 3,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-374961/seats"
     }
@@ -8671,6 +8453,11 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 98,
      "avg": 25
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 98,
+     "avg": 26
     }
    ],
    "cats": [
@@ -8689,10 +8476,9 @@
    "release": "2026-11-20",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
-    "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
@@ -8727,42 +8513,12 @@
    ],
    "shows": [
     {
-     "at": "2026-12-03T19:45:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 22,
-     "screen": "12",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374432/seats"
-    },
-    {
-     "at": "2026-12-04T15:00:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 5,
-     "screen": "6",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374707/seats"
-    },
-    {
-     "at": "2026-12-04T15:30:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Format.Projection.Laser"
-     ],
-     "occ": 27,
-     "screen": "2",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374614/seats"
-    },
-    {
      "at": "2026-12-04T19:45:00",
      "tags": [
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 41,
+     "occ": 44,
      "screen": "2",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374615/seats"
     },
@@ -8772,7 +8528,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 35,
+     "occ": 41,
      "screen": "2",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374656/seats"
     },
@@ -8782,7 +8538,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 6,
+     "occ": 8,
      "screen": "6",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374709/seats"
     },
@@ -8792,7 +8548,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 27,
+     "occ": 33,
      "screen": "2",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374616/seats"
     },
@@ -8812,7 +8568,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 27,
+     "occ": 31,
      "screen": "2",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374657/seats"
     },
@@ -8832,7 +8588,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 32,
+     "occ": 34,
      "screen": "2",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374618/seats"
     },
@@ -8882,7 +8638,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 4,
+     "occ": 5,
      "screen": "6",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374714/seats"
     },
@@ -8932,7 +8688,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 29,
+     "occ": 30,
      "screen": "2",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374624/seats"
     },
@@ -8982,7 +8738,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 27,
+     "occ": 28,
      "screen": "2",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374627/seats"
     }
@@ -9052,6 +8808,11 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 41,
      "avg": 21
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 44,
+     "avg": 22
     }
    ],
    "cats": []
@@ -9068,7 +8829,7 @@
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
    "lastSeen": "2026-12-03T18:42:02.629Z",
-   "active": true,
+   "active": false,
    "days": [
     "2026-12-03"
    ],
@@ -9092,20 +8853,7 @@
     "Format.Projection.Laser",
     "Showtime.Accessibility.Subtitled"
    ],
-   "shows": [
-    {
-     "at": "2026-12-03T19:45:00",
-     "tags": [
-      "Localization.Language.Malayalam",
-      "Format.Projection.Digital",
-      "Format.Projection.Laser",
-      "Showtime.Accessibility.Subtitled"
-     ],
-     "occ": 34,
-     "screen": "3",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374418/seats"
-    }
-   ],
+   "shows": [],
    "occHist": [
     {
      "t": "2026-11-25T22:25:41.602Z",
@@ -9203,7 +8951,7 @@
    "release": "2026-12-03",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
     "2026-12-05",
@@ -9213,7 +8961,8 @@
     "Localization.Language.Malayalam",
     "Format.Projection.Digital",
     "Format.Projection.Laser",
-    "Showtime.Accessibility.Subtitled"
+    "Showtime.Accessibility.Subtitled",
+    "Internal.Data.AlmostSoldOut"
    ],
    "shows": [
     {
@@ -9222,11 +8971,36 @@
       "Localization.Language.Malayalam",
       "Format.Projection.Digital",
       "Format.Projection.Laser",
-      "Showtime.Accessibility.Subtitled"
+      "Showtime.Accessibility.Subtitled",
+      "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 52,
+     "occ": 78,
      "screen": "13",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374939/seats"
+    },
+    {
+     "at": "2026-12-05T17:00:00",
+     "tags": [
+      "Localization.Language.Malayalam",
+      "Format.Projection.Digital",
+      "Format.Projection.Laser",
+      "Showtime.Accessibility.Subtitled"
+     ],
+     "occ": 46,
+     "screen": "16",
+     "link": "https://web.cineworld.ie/order/showtimes/0001-374963/seats"
+    },
+    {
+     "at": "2026-12-05T20:00:00",
+     "tags": [
+      "Localization.Language.Malayalam",
+      "Format.Projection.Digital",
+      "Format.Projection.Laser",
+      "Showtime.Accessibility.Subtitled"
+     ],
+     "occ": 4,
+     "screen": "5",
+     "link": "https://web.cineworld.ie/order/showtimes/0001-374964/seats"
     },
     {
      "at": "2026-12-06T15:15:00",
@@ -9236,7 +9010,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 29,
+     "occ": 41,
      "screen": "13",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374940/seats"
     },
@@ -9248,7 +9022,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 27,
+     "occ": 45,
      "screen": "13",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374941/seats"
     }
@@ -9293,10 +9067,14 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 52,
      "avg": 36
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 78,
+     "avg": 43
     }
    ],
    "cats": [
-    "NEW",
     "South Asian"
    ]
   },
@@ -9311,7 +9089,7 @@
    "release": "2026-11-20",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
     "2026-12-10"
@@ -9417,9 +9195,15 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 8,
      "avg": 8
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 8,
+     "avg": 8
     }
    ],
    "cats": [
+    "NEW",
     "Family Friendly"
    ]
   },
@@ -9434,7 +9218,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
     "2026-12-04"
@@ -9465,7 +9249,7 @@
       "Showtime.Event.BigScreenClassics",
       "Format.Projection.Laser"
      ],
-     "occ": 18,
+     "occ": 22,
      "screen": "11",
      "link": "https://web.cineworld.ie/order/showtimes/0001-373898/seats"
     }
@@ -9535,9 +9319,16 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 18,
      "avg": 18
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 22,
+     "avg": 22
     }
    ],
-   "cats": []
+   "cats": [
+    "NEW"
+   ]
   },
   "1000054083": {
    "id": "1000054083",
@@ -9564,11 +9355,9 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
-    "2026-12-04",
-    "2026-12-05",
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
@@ -9583,54 +9372,6 @@
    ],
    "shows": [
     {
-     "at": "2026-12-04T13:00:00",
-     "tags": [
-      "Localization.Language.Malayalam",
-      "Format.Projection.Digital",
-      "Format.Projection.Laser",
-      "Showtime.Accessibility.Subtitled"
-     ],
-     "occ": 10,
-     "screen": "12",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374895/seats"
-    },
-    {
-     "at": "2026-12-04T16:30:00",
-     "tags": [
-      "Localization.Language.Malayalam",
-      "Format.Projection.Digital",
-      "Format.Projection.Laser",
-      "Showtime.Accessibility.Subtitled"
-     ],
-     "occ": 11,
-     "screen": "12",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374896/seats"
-    },
-    {
-     "at": "2026-12-05T12:00:00",
-     "tags": [
-      "Localization.Language.Malayalam",
-      "Format.Projection.Digital",
-      "Format.Projection.Laser",
-      "Showtime.Accessibility.Subtitled"
-     ],
-     "occ": 7,
-     "screen": "12",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374897/seats"
-    },
-    {
-     "at": "2026-12-05T15:45:00",
-     "tags": [
-      "Localization.Language.Malayalam",
-      "Format.Projection.Digital",
-      "Format.Projection.Laser",
-      "Showtime.Accessibility.Subtitled"
-     ],
-     "occ": 7,
-     "screen": "12",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374898/seats"
-    },
-    {
      "at": "2026-12-06T15:45:00",
      "tags": [
       "Localization.Language.Malayalam",
@@ -9638,7 +9379,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 10,
+     "occ": 11,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374901/seats"
     },
@@ -9650,7 +9391,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 7,
+     "occ": 8,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374903/seats"
     },
@@ -9674,7 +9415,7 @@
       "Format.Projection.Laser",
       "Showtime.Accessibility.Subtitled"
      ],
-     "occ": 9,
+     "occ": 10,
      "screen": "12",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374905/seats"
     },
@@ -9827,9 +9568,15 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 11,
      "avg": 8
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 11,
+     "avg": 8
     }
    ],
    "cats": [
+    "NEW",
     "South Asian"
    ]
   },
@@ -9858,7 +9605,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -9866,27 +9613,32 @@
     "2026-12-06"
    ],
    "tags": [
+    "Localization.Language.Telugu",
     "Format.Projection.Digital",
-    "Format.Projection.Laser"
+    "Format.Projection.Laser",
+    "Internal.Data.AlmostSoldOut"
    ],
    "shows": [
     {
      "at": "2026-12-04T19:00:00",
      "tags": [
+      "Localization.Language.Telugu",
       "Format.Projection.Digital",
-      "Format.Projection.Laser"
+      "Format.Projection.Laser",
+      "Internal.Data.AlmostSoldOut"
      ],
-     "occ": 70,
+     "occ": 77,
      "screen": "6",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374835/seats"
     },
     {
      "at": "2026-12-04T20:00:00",
      "tags": [
+      "Localization.Language.Telugu",
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 19,
+     "occ": 47,
      "screen": "5",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374944/seats"
     },
@@ -9896,7 +9648,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 43,
+     "occ": 47,
      "screen": "6",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374836/seats"
     },
@@ -9906,7 +9658,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 22,
+     "occ": 19,
      "screen": "6",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374837/seats"
     }
@@ -9951,9 +9703,15 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 70,
      "avg": 39
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 77,
+     "avg": 48
     }
    ],
    "cats": [
+    "NEW",
     "South Asian"
    ]
   },
@@ -9968,7 +9726,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -9999,7 +9757,7 @@
       "Format.Projection.Imax",
       "Showtime.Event.BigScreenClassics"
      ],
-     "occ": 32,
+     "occ": 35,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-372737/seats"
     },
@@ -10009,7 +9767,7 @@
       "Format.Projection.Imax",
       "Showtime.Event.BigScreenClassics"
      ],
-     "occ": 35,
+     "occ": 40,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-372742/seats"
     },
@@ -10019,7 +9777,7 @@
       "Format.Projection.Imax",
       "Showtime.Event.BigScreenClassics"
      ],
-     "occ": 36,
+     "occ": 45,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-372745/seats"
     }
@@ -10089,9 +9847,16 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 36,
      "avg": 34
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 45,
+     "avg": 40
     }
    ],
-   "cats": []
+   "cats": [
+    "NEW"
+   ]
   },
   "1000054674": {
    "id": "1000054674",
@@ -10104,10 +9869,9 @@
    "release": "2026-12-04",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
-    "2026-12-04",
     "2026-12-05",
     "2026-12-06"
    ],
@@ -10130,22 +9894,12 @@
    ],
    "shows": [
     {
-     "at": "2026-12-04T15:45:00",
-     "tags": [
-      "Format.Projection.Imax",
-      "Showtime.Event.BigScreenClassics"
-     ],
-     "occ": 29,
-     "screen": null,
-     "link": "https://web.cineworld.ie/order/showtimes/0001-372736/seats"
-    },
-    {
      "at": "2026-12-05T15:45:00",
      "tags": [
       "Format.Projection.Imax",
       "Showtime.Event.BigScreenClassics"
      ],
-     "occ": 43,
+     "occ": 49,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-372743/seats"
     },
@@ -10155,7 +9909,7 @@
       "Format.Projection.Imax",
       "Showtime.Event.BigScreenClassics"
      ],
-     "occ": 29,
+     "occ": 34,
      "screen": null,
      "link": "https://web.cineworld.ie/order/showtimes/0001-372744/seats"
     }
@@ -10225,9 +9979,16 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 43,
      "avg": 34
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 49,
+     "avg": 42
     }
    ],
-   "cats": []
+   "cats": [
+    "NEW"
+   ]
   },
   "1000054746": {
    "id": "1000054746",
@@ -10325,7 +10086,7 @@
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
    "lastSeen": "2026-12-03T18:42:02.629Z",
-   "active": true,
+   "active": false,
    "days": [
     "2026-12-03"
    ],
@@ -10346,18 +10107,7 @@
     "Format.Projection.Digital",
     "Showtime.Event.BigScreenClassics"
    ],
-   "shows": [
-    {
-     "at": "2026-12-03T19:15:00",
-     "tags": [
-      "Format.Projection.Digital",
-      "Showtime.Event.BigScreenClassics"
-     ],
-     "occ": 15,
-     "screen": "14",
-     "link": "https://web.cineworld.ie/order/showtimes/0001-374543/seats"
-    }
-   ],
+   "shows": [],
    "occHist": [
     {
      "t": "2026-11-25T22:25:41.602Z",
@@ -10440,7 +10190,7 @@
    "release": "2026-12-07",
    "firstSeen": "2026-11-25T22:09:54.257Z",
    "baseline": true,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
     "2026-12-07",
@@ -10553,9 +10303,16 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 9,
      "avg": 7
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 9,
+     "avg": 7
     }
    ],
-   "cats": []
+   "cats": [
+    "NEW"
+   ]
   },
   "1000055612": {
    "id": "1000055612",
@@ -10587,7 +10344,7 @@
    "release": "2026-12-04",
    "firstSeen": "2026-12-02T17:41:57.912Z",
    "baseline": false,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "active": true,
    "days": [
     "2026-12-04",
@@ -10605,7 +10362,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 28,
+     "occ": 47,
      "screen": "7",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374863/seats"
     },
@@ -10614,7 +10371,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 6,
+     "occ": 7,
      "screen": "3",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374859/seats"
     },
@@ -10624,7 +10381,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 17,
+     "occ": 19,
      "screen": "7",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374860/seats"
     },
@@ -10633,7 +10390,7 @@
      "tags": [
       "Format.Projection.Digital"
      ],
-     "occ": 5,
+     "occ": 7,
      "screen": "3",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374861/seats"
     },
@@ -10643,7 +10400,7 @@
       "Format.Projection.Digital",
       "Format.Projection.Laser"
      ],
-     "occ": 11,
+     "occ": 12,
      "screen": "7",
      "link": "https://web.cineworld.ie/order/showtimes/0001-374862/seats"
     }
@@ -10688,12 +10445,381 @@
      "t": "2026-12-03T18:42:02.629Z",
      "max": 28,
      "avg": 13
+    },
+    {
+     "t": "2026-12-04T17:57:20.651Z",
+     "max": 47,
+     "avg": 18
     }
    ],
-   "cats": []
+   "cats": [
+    "NEW"
+   ]
   }
  },
  "events": [
+  {
+   "id": "mx9adg5n-3k562",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000052329",
+   "title": "Whalefall - Sensory Friendly Screening",
+   "detail": {
+    "release": "2026-12-16"
+   }
+  },
+  {
+   "id": "mx9adg5n-8523g",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000038775",
+   "title": "Tutu",
+   "detail": {
+    "release": "2026-12-11"
+   }
+  },
+  {
+   "id": "mx9adg5n-xvc5i",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000055102",
+   "title": "Timmy Time: Timmy’s Seaside Rescue/Shaun The Sheep: The Farmer’s Llamas",
+   "detail": {
+    "release": "2026-12-25"
+   }
+  },
+  {
+   "id": "mx9adg5n-nxn11",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000055101",
+   "title": "Timmy Time: Timmy’s Christmas Surprise/Shaun The Sheep: The Flight Before Christmas",
+   "detail": {
+    "release": "2026-12-18"
+   }
+  },
+  {
+   "id": "mx9adg5n-j1f24",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000051824",
+   "title": "The Siege of Paradise",
+   "detail": {
+    "release": "2026-12-11"
+   }
+  },
+  {
+   "id": "mx9adg5n-xic9w",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000051629",
+   "title": "The Secret Lives Of Baba Segi's Wives",
+   "detail": {
+    "release": "2026-12-11"
+   }
+  },
+  {
+   "id": "mx9adg5n-awikl",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000046469",
+   "title": "The Odyssey: The IMAX Experience",
+   "detail": {
+    "release": "2026-07-17"
+   }
+  },
+  {
+   "id": "mx9adg5n-edzw9",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000013045",
+   "title": "The Odyssey",
+   "detail": {
+    "release": "2026-07-17"
+   }
+  },
+  {
+   "id": "mx9adg5n-2v233",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000004507",
+   "title": "The Angry Birds Movie 3",
+   "detail": {
+    "release": "2026-12-21"
+   }
+  },
+  {
+   "id": "mx9adg5m-1qn10",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000054604",
+   "title": "Thagappan",
+   "detail": {
+    "release": "2026-12-24"
+   }
+  },
+  {
+   "id": "mx9adg5m-d3j57",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000055514",
+   "title": "THIS SYMPHONY MAY CONTAIN HOPE.",
+   "detail": {
+    "release": "2026-12-13"
+   }
+  },
+  {
+   "id": "mx9adg5m-f9hpa",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000056112",
+   "title": "Sindure Jatra",
+   "detail": {
+    "release": "2026-12-11"
+   }
+  },
+  {
+   "id": "mx9adg5m-js20l",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000016304",
+   "title": "Santiago: The Camino Therapy",
+   "detail": {
+    "release": "2026-12-11"
+   }
+  },
+  {
+   "id": "mx9adg5m-k7ocl",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000016657",
+   "title": "Sankarabharanam",
+   "detail": {
+    "release": "2026-12-11"
+   }
+  },
+  {
+   "id": "mx9adg5m-rw8vm",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000055242",
+   "title": "Reality",
+   "detail": {
+    "release": "2026-12-25"
+   }
+  },
+  {
+   "id": "mx9adg5m-zim7r",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "282076",
+   "title": "Project Hail Mary",
+   "detail": {
+    "release": "2026-03-20"
+   }
+  },
+  {
+   "id": "mx9adg5m-q2ghz",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "4397",
+   "title": "Persona",
+   "detail": {
+    "release": "2026-12-11"
+   }
+  },
+  {
+   "id": "mx9adg5m-lmdrs",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000002534",
+   "title": "Onslaught",
+   "detail": {
+    "release": "2026-12-11"
+   }
+  },
+  {
+   "id": "mx9adg5m-4vbpb",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000012645",
+   "title": "Mārama",
+   "detail": {
+    "release": "2026-12-11"
+   }
+  },
+  {
+   "id": "mx9adg5m-9oe41",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000050084",
+   "title": "Mr. Bharath",
+   "detail": {
+    "release": "2026-12-11"
+   }
+  },
+  {
+   "id": "mx9adg5m-boyq7",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000055368",
+   "title": "Love Bite",
+   "detail": {
+    "release": "2026-12-18"
+   }
+  },
+  {
+   "id": "mx9adg5m-xvn2m",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000054377",
+   "title": "Kazim: Yarim Kalan",
+   "detail": {
+    "release": "2027-01-01"
+   }
+  },
+  {
+   "id": "mx9adg5m-xvyw9",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "274111",
+   "title": "Jumanji: Open World",
+   "detail": {
+    "release": "2026-12-25"
+   }
+  },
+  {
+   "id": "mx9adg5m-55921",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000044441",
+   "title": "Jean-Michel Basquiat",
+   "detail": {
+    "release": "2026-12-11"
+   }
+  },
+  {
+   "id": "mx9adg5m-uchlj",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000039082",
+   "title": "It's a Wonderful Life 80th Anniversary",
+   "detail": {
+    "release": "2026-12-11"
+   }
+  },
+  {
+   "id": "mx9adg5m-p5irc",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "54790",
+   "title": "High and Low",
+   "detail": {
+    "release": "2027-01-01"
+   }
+  },
+  {
+   "id": "mx9adg5m-arq5l",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000055100",
+   "title": "Gursheed Mohamad Singh",
+   "detail": {
+    "release": "2026-12-11"
+   }
+  },
+  {
+   "id": "mx9adg5m-g17b2",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000056303",
+   "title": "Family Boy",
+   "detail": {
+    "release": "2026-12-11"
+   }
+  },
+  {
+   "id": "mx9adg5m-0yxgt",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000052921",
+   "title": "Dada",
+   "detail": {
+    "release": "2026-12-24"
+   }
+  },
+  {
+   "id": "mx9adg5m-svoos",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000017168",
+   "title": "Coward",
+   "detail": {
+    "release": "2026-12-26"
+   }
+  },
+  {
+   "id": "mx9adg5m-13bli",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000050488",
+   "title": "Baa: Ek Yoddha",
+   "detail": {
+    "release": "2026-12-17"
+   }
+  },
+  {
+   "id": "mx9adg5m-jwa19",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000054151",
+   "title": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
+   "detail": {
+    "release": "2026-12-29"
+   }
+  },
+  {
+   "id": "mx9adg5m-pqq0b",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "announced",
+   "movieId": "1000054547",
+   "title": "Athi Manoharam",
+   "detail": {
+    "release": "2026-12-24"
+   }
+  },
+  {
+   "id": "mx9addcn-hfabu",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "gone",
+   "movieId": "1000055125",
+   "title": "Jingle All The Way (30th Anniversary)",
+   "detail": null
+  },
+  {
+   "id": "mx9addcn-d3xhx",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "gone",
+   "movieId": "1000053389",
+   "title": "Hail Mary",
+   "detail": null
+  },
+  {
+   "id": "mx9addcn-l6my3",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "gone",
+   "movieId": "1000033278",
+   "title": "Ghost Soldier",
+   "detail": null
+  },
+  {
+   "id": "mx9addcn-917wv",
+   "at": "2026-12-04T17:57:20.651Z",
+   "type": "gone",
+   "movieId": "1000027939",
+   "title": "Buddy",
+   "detail": null
+  },
   {
    "id": "mx7w93cf-qnrg8",
    "at": "2026-12-03T18:34:21.205Z",
@@ -11178,16 +11304,49 @@
    }
   }
  ],
- "lastCheck": "2026-12-03T18:42:02.629Z",
+ "lastCheck": "2026-12-04T17:57:20.651Z",
  "lastError": null,
- "checks": 16,
- "lastSchedule": "2026-12-03T18:42:02.629Z",
+ "checks": 17,
+ "lastSchedule": "2026-12-04T17:57:20.651Z",
  "lastPublish": {
   "at": "2026-12-02T17:42:02.641Z",
   "ok": true
  },
  "allMovieHash": "3836549025",
  "soon": {
+  "4397": {
+   "id": "4397",
+   "title": "Persona",
+   "url": "https://www.cineworld.ie/movies/4397-persona/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/f6/e4/f6e4c2502933da747458306663237d80.jpg",
+   "backdrops": [
+    "https://all.web.img.acsta.net/pictures/15/02/03/11/57/260041.jpg",
+    "https://all.web.img.acsta.net/medias/nmedia/18/87/18/47/19897892.jpg",
+    "https://all.web.img.acsta.net/medias/nmedia/18/87/18/47/19897891.jpg",
+    "https://all.web.img.acsta.net/medias/nmedia/18/87/18/47/19897890.jpg"
+   ],
+   "genres": "Drama, Thriller",
+   "runtime": 83,
+   "certificate": null,
+   "apiRelease": "2026-12-11",
+   "advisory": null,
+   "synopsis": "A nurse is put in charge of a mute actress and finds that their personae are melding together.",
+   "cast": [
+    "Bibi Andersson",
+    "Liv Ullmann",
+    "Margaretha Krook",
+    "Gunnar Björnstrand"
+   ],
+   "director": [
+    "Ingmar Bergman"
+   ],
+   "studio": "BFI",
+   "dv": 2,
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-11",
+   "cats": []
+  },
   "29144": {
    "id": "29144",
    "title": "The Polar Express",
@@ -11218,45 +11377,44 @@
    ],
    "studio": "Warner Bros",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "release": "2004-10-12",
    "noPage": true,
    "cats": [
     "Family Friendly"
    ]
   },
-  "60426": {
-   "id": "60426",
-   "title": "The Holiday",
-   "url": "https://www.cineworld.ie/movies/60426-the-holiday/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": "https://all.web.img.acsta.net/img/6e/e1/6ee144d9615c390dc9c95805f3f8b5c7.jpg",
+  "54790": {
+   "id": "54790",
+   "title": "High and Low",
+   "url": "https://www.cineworld.ie/movies/54790-high-and-low/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/medias/nmedia/18/35/31/27/19642358.jpg",
    "backdrops": [
-    "https://all.web.img.acsta.net/pictures/14/04/29/10/57/237770.jpg",
-    "https://all.web.img.acsta.net/medias/nmedia/18/86/98/19/19879767.jpg",
-    "https://all.web.img.acsta.net/medias/nmedia/18/86/98/19/19879766.jpg",
-    "https://all.web.img.acsta.net/medias/nmedia/18/86/98/19/19879765.jpg"
+    "https://all.web.img.acsta.net/medias/nmedia/18/35/31/27/19642371.jpg",
+    "https://all.web.img.acsta.net/medias/nmedia/18/35/31/27/19642370.jpg",
+    "https://all.web.img.acsta.net/medias/nmedia/18/35/31/27/19642369.jpg",
+    "https://all.web.img.acsta.net/medias/nmedia/18/35/31/27/19642368.jpg"
    ],
-   "genres": "Comedy, Romance",
-   "runtime": 131,
-   "certificate": "15A",
-   "apiRelease": "2018-12-08",
+   "genres": "Drama, Thriller",
+   "runtime": 143,
+   "certificate": null,
+   "apiRelease": "2027-01-01",
    "advisory": null,
-   "synopsis": "Iris is in love with a man who is about to marry another woman. Across the globe, Amanda realizes the man she lives with has been unfaithful. Two women who have never met and live 6000 miles apart, find themselves in the exact same place. They meet online at a home exchange website and impulsively switch homes for the holiday. Iris moves into Amanda's L.A. house in sunny California as Amanda arrives in the snow covered English countryside. Shortly after arriving at their destinations, both women find the last thing either wants or expects: a new romance. Amanda is charmed by Iris' handsome brother Graham and Iris, with inspiration provided by legendary screenwriter Arthur, mends her heart when she meets film composer Miles.",
+   "synopsis": "Wealthy industrialist Kingo Gondo (Mifune) faces an agonising choice when a ruthless kidnapper, aiming to snatch his young son, takes the chauffeur’s boy by mistake but still demands the ransom, leaving Gondo facing ruin if he pays up.",
    "cast": [
-    "Cameron Diaz",
-    "Kate Winslet",
-    "Jude Law",
-    "Jack Black"
+    "Toshirô Mifune",
+    "Tatsuya Nakadai",
+    "Kyôko Kagawa",
+    "Tatsuya Mihashi"
    ],
    "director": [
-    "Nancy Meyers"
+    "Akira Kurosawa"
    ],
-   "studio": "United International Pictures",
+   "studio": "BFI",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2018-12-08",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2027-01-01",
    "cats": []
   },
   "218476": {
@@ -11290,79 +11448,78 @@
    ],
    "studio": "Universal Pictures Ireland",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "release": "2021-11-26",
    "noPage": true,
    "cats": [
     "Family Friendly"
    ]
   },
-  "276608": {
-   "id": "276608",
-   "title": "Spider-Man: Brand New Day",
-   "url": "https://www.cineworld.ie/movies/276608-spider-man-brand-new-day/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": "https://all.web.img.acsta.net/img/7c/02/7c023a47a68cb4d75e48dcb245601cca.jpeg",
+  "274111": {
+   "id": "274111",
+   "title": "Jumanji: Open World",
+   "url": "https://www.cineworld.ie/movies/274111-jumanji-open-world/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/f5/08/f508491e7f24ff4e643f3c4d939fc578.png",
    "backdrops": [
-    "https://all.web.img.acsta.net/img/d1/a5/d1a5b42cbd13d3423a97003cf5454564.jpg",
-    "https://all.web.img.acsta.net/img/c6/4f/c64fed0aa63d9d22b15b7468c452442d.jpg",
-    "https://all.web.img.acsta.net/img/08/b8/08b809df33bab0a397aaab2306f7c974.jpg",
-    "https://all.web.img.acsta.net/img/f7/f4/f7f48be830a2c31f9748e5c3189e5196.jpg"
+    "https://all.web.img.acsta.net/img/94/f8/94f8b7c475f506b56a610083883cea16.jpg",
+    "https://all.web.img.acsta.net/img/89/29/8929fa808d5fe1793eaf615c952fd0dc.jpg",
+    "https://all.web.img.acsta.net/img/6d/f5/6df571063699844af88786d57043f765.jpg",
+    "https://all.web.img.acsta.net/img/92/eb/92eb50afc46854a75887479361b33145.jpg"
    ],
-   "genres": "Action, Adventure, Fantasy, Science fiction",
-   "runtime": 145,
-   "certificate": "12A",
-   "apiRelease": "2026-07-29",
-   "advisory": "Moderate action violence, threat and injury detail. Some moderate language",
-   "synopsis": "After the record-breaking global success of Spider-Man: No Way Home, Spider-Man: Brand New Day marks an entirely new chapter for Peter Parker and Spider-Man. Four years have passed since the events of No Way Home, and Peter is now an adult living entirely alone, having voluntarily erased himself from the lives and memories of those he loves. Crime-fighting in a New York that no longer knows his name, he's devoted himself entirely to protecting his city - a full-time Spider-Man - but as the demands on him intensify, the pressure sparks a surprising physical evolution that threatens his existence, even as a strange new pattern of crimes gives rise to one of the most powerful threats he has ever faced.",
+   "genres": "Adventure, Comedy, Action",
+   "runtime": null,
+   "certificate": null,
+   "apiRelease": "2026-12-25",
+   "advisory": null,
+   "synopsis": "Jumanji: Open World is the hilarious final instalment of the globally beloved action-adventure trilogy. Our heroes have escaped the perilous jungles of Jumanji before, but this time Jumanji breaks free of its console, unleashing its chaos into our world.",
    "cast": [
-    "Tom Holland",
-    "Zendaya",
-    "Sadie Sink",
-    "Jacob Batalon"
+    "Dwayne Johnson",
+    "Jack Black",
+    "Karen Gillan",
+    "Madison Iseman"
    ],
    "director": [
-    "Destin Daniel Cretton"
+    "Jake Kasdan"
    ],
    "studio": "Sony Pictures Ireland",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-07-29",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-25",
    "cats": []
   },
-  "295384": {
-   "id": "295384",
-   "title": "Gondola",
-   "url": "https://www.cineworld.ie/movies/295384-gondola/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": "https://all.web.img.acsta.net/img/87/4d/874daed1ea813a53950939e860812332.png",
+  "282076": {
+   "id": "282076",
+   "title": "Project Hail Mary",
+   "url": "https://www.cineworld.ie/movies/282076-project-hail-mary/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/33/d1/33d10cb64f8669fd4e3d4f059a368783.jpeg",
    "backdrops": [
-    "https://all.web.img.acsta.net/pictures/24/01/05/21/00/0599672.jpg",
-    "https://all.web.img.acsta.net/pictures/24/01/05/21/00/0623072.jpg",
-    "https://all.web.img.acsta.net/pictures/24/01/05/21/00/0652713.jpg",
-    "https://all.web.img.acsta.net/pictures/24/01/05/21/00/0688593.jpg"
+    "https://all.web.img.acsta.net/img/09/4f/094f64bdf0fbdb5a045d4568102b3b57.jpg",
+    "https://all.web.img.acsta.net/img/c8/ab/c8ab26297efb8695e9d48da099b527b7.jpg",
+    "https://all.web.img.acsta.net/img/fb/71/fb71305a608b41fededbd4248842f1be.jpg",
+    "https://all.web.img.acsta.net/img/5d/e4/5de4d74be56f38fa65237260489b3901.jpg"
    ],
-   "genres": "Romance",
-   "runtime": 82,
-   "certificate": null,
-   "apiRelease": "2026-12-04",
+   "genres": "Science fiction, Action, Adventure",
+   "runtime": 157,
+   "certificate": "12A",
+   "apiRelease": "2026-03-20",
    "advisory": null,
-   "synopsis": "An old cable car connects a village in the mountains of Georgia with a small town in the valley. When the old conductor dies, his daughter Iva (Mathilde Irrmann) returns to take over from him. She meets Nino (Nino Soselia), who has been working there for some time and teaches her the tricks of the trade.Day in, day out, when Iva's gondola goes up, Nino's gondola goes down and then vice versa.The two meet halfway every half hour. Collegial greetings gradually turn into teasing. And teasing turns into flirting. Iva and Nino turn their gondolas into crazy flying objects to impress each other. To the annoyance of their bitter and jealous boss. On the night that Iva and Nino have a romantic date in the gondola, he wants to he wants to put an end to their activities at any cost. But he has reckoned without the the two lovers - and everything turns out differently than expected.",
+   "synopsis": "Based on Andy Weir's (The Martian) novel of the same name, Project Hail Mary is an exhilarating space adventure set in the near future. Ryland Grace (Ryan Gosling), a school-teacher-turned-astronaut, wakes up from a coma, alone, on a space station with no memory of who he is or his mission. His memory returns in bursts and he pieces together that he was sent to the Tau Ceti solar system, 12 light-years from Earth, to reverse the impact of a space event that had already hurled our planet into the early stages of an Ice Age. As details of the mission unravel, Grace must call on all of his scientific training and sheer ingenuity, but he might not have to do it alone.",
    "cast": [
-    "Mathilde Irrmann",
-    "Nino Soselia",
-    "Niara Chichinadze",
-    "Zviad Papuashvili"
+    "Ryan Gosling",
+    "Sandra Hüller",
+    "Milana Vayntrub",
+    "Lionel Boyce"
    ],
    "director": [
-    "Veit Helmer"
+    "Phil Lord",
+    "Christopher Miller"
    ],
-   "studio": "Verve Pictures",
+   "studio": "Sony Pictures Ireland",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-04",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-03-20",
    "cats": []
   },
   "312529": {
@@ -11396,171 +11553,232 @@
    ],
    "studio": "Walt Disney",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "release": "2026-11-27",
    "noPage": true,
    "cats": [
     "Family Friendly"
    ]
   },
-  "324523": {
-   "id": "324523",
-   "title": "2 Aile Arasinda",
-   "url": "https://www.cineworld.ie/movies/324523-2-aile-arasinda/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": "https://all.web.img.acsta.net/img/97/d7/97d79a50d1efd61ba27d54399d960a60.jpg",
-   "backdrops": [],
-   "genres": "Comedy, Family",
-   "runtime": 143,
-   "certificate": null,
-   "apiRelease": "2026-12-04",
-   "advisory": null,
-   "synopsis": "Fikret (Fiko) and Solmaz have become a real family after the events of the first film. However, years later, the Kurt family from Adana reappears, bringing old issues, resentments, and new secrets to the surface. When misunderstandings between the two families combine with Fikret’s panicked reactions, everything once again turns into a hilarious chaos.",
+  "1000002534": {
+   "id": "1000002534",
+   "title": "Onslaught",
+   "url": "https://www.cineworld.ie/movies/1000002534-onslaught/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/ca/af/caafd64245bb10f956f878749f33efc3.jpg",
+   "backdrops": [
+    "https://all.web.img.acsta.net/img/f9/f5/f9f5c0da33db53e3ca1a19d13ed307a8.jpg",
+    "https://all.web.img.acsta.net/img/f1/d1/f1d1e6dfbdc4039e81e1761a85a99ba5.jpg",
+    "https://all.web.img.acsta.net/img/75/86/7586e44ec2599948a343ea271c860061.jpg",
+    "https://all.web.img.acsta.net/img/b5/02/b502aa7fdf6b421d55b34e38d64ac071.jpg"
+   ],
+   "genres": "Thriller, Action, Horror, Science fiction",
+   "runtime": 92,
+   "certificate": "16",
+   "apiRelease": "2026-12-11",
+   "advisory": "Strong bloody violence and gory injury throughout. Strong sexualised images",
+   "synopsis": "A group of genetically altered soldiers escape a military facility and wreak havoc on the local population in this sci-fi action thriller.",
    "cast": [
-    "Engin Günaydın",
-    "Demet Evgar",
-    "Erdal Özyağcılar",
-    "Devrim Yakut"
+    "Adria Arjona",
+    "Alex Pereira",
+    "Dan Stevens",
+    "Eric Wareheim"
    ],
    "director": [
-    "Ozan Açıktan"
+    "Adam Wingard"
    ],
-   "studio": "Cinedex",
+   "studio": "Universal Pictures Ireland",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-04",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-11",
    "cats": []
   },
-  "1000019737": {
-   "id": "1000019737",
-   "title": "Maverick: The Epic Adventures of David Lean",
-   "url": "https://www.cineworld.ie/movies/1000019737-maverick-the-epic-adventures-of-david-lean/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": "https://all.web.img.acsta.net/img/aa/61/aa61bb4c65ced8822d8002d87ecca1d1.jpg",
+  "1000004507": {
+   "id": "1000004507",
+   "title": "The Angry Birds Movie 3",
+   "url": "https://www.cineworld.ie/movies/1000004507-the-angry-birds-movie-3/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/5f/97/5f974613d65c344e520878df1d83538f.jpg",
    "backdrops": [
-    "https://all.web.img.acsta.net/img/53/98/539846fb809a8f415a45dd4d25246304.jpg",
-    "https://all.web.img.acsta.net/img/1d/19/1d19cf79f5559728d07a9468e81ac67b.jpg",
-    "https://all.web.img.acsta.net/img/0b/32/0b3276c30145d15f3f2bc83ee44df3c8.jpg",
-    "https://all.web.img.acsta.net/img/cf/cb/cfcbbd8895fd183387882ed6c1448efd.jpg"
+    "https://all.web.img.acsta.net/img/04/3e/043e7500fe9ef50f06c26264bf6be435.jpg",
+    "https://all.web.img.acsta.net/img/67/7c/677ca9fe1510e3bca7de30811eda4bce.jpg",
+    "https://all.web.img.acsta.net/img/5e/e9/5ee9ce4eee67f58dab40d72724e3004e.jpg",
+    "https://all.web.img.acsta.net/img/52/1c/521c6742ced769053845cfe584f41e57.jpg"
    ],
-   "genres": "Documentary",
-   "runtime": 111,
+   "genres": "Animation, Family, Comedy, Adventure",
+   "runtime": 98,
+   "certificate": "G",
+   "apiRelease": "2026-12-21",
+   "advisory": "Mild animated violence and threat. Rude humour",
+   "synopsis": "This holiday season, one angry bird will face his greatest challenge yet, surviving fatherhood… while saving the world!",
+   "cast": [
+    "Jason Sudeikis",
+    "Josh Gad",
+    "Rachel Bloom",
+    "Danny McBride"
+   ],
+   "director": [
+    "John Rice"
+   ],
+   "studio": "Paramount Ireland",
+   "dv": 2,
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-21",
+   "cats": []
+  },
+  "1000012645": {
+   "id": "1000012645",
+   "title": "Mārama",
+   "url": "https://www.cineworld.ie/movies/1000012645-marama/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/bf/4b/bf4bf3a7505fccebd74306fc649353a6.jpg",
+   "backdrops": [
+    "https://all.web.img.acsta.net/img/98/61/9861af22690316a04c61e6ba4a2da199.jpg",
+    "https://all.web.img.acsta.net/img/74/d4/74d4e0f773689d9f6fbd3a3704c91a73.jpg",
+    "https://all.web.img.acsta.net/img/d8/0f/d80fdab10ce6c578c1dac8bb5a413842.jpg",
+    "https://all.web.img.acsta.net/img/60/c7/60c7a53fc364e964d5f65a173098dc2f.jpg"
+   ],
+   "genres": "Horror, Historical",
+   "runtime": 89,
+   "certificate": "16",
+   "apiRelease": "2026-12-11",
+   "advisory": "Strong violence, horror and gory injury. Sexual violence, abuse and other distressing scenes",
+   "synopsis": "1859. When a young Māori woman is summoned from New Zealand to North Yorkshire, she uncovers her horrific colonial heritage and is compelled to confront and destroy the titled Englishman who devastated her family.",
+   "cast": [
+    "Ariāna Osborne",
+    "Toby Stephens",
+    "Umi Myers",
+    "Evelyn Towersey"
+   ],
+   "director": [
+    "Taratoa Stappard"
+   ],
+   "studio": "Vertigo Films",
+   "dv": 2,
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-11",
+   "cats": []
+  },
+  "1000013045": {
+   "id": "1000013045",
+   "title": "The Odyssey",
+   "url": "https://www.cineworld.ie/movies/1000013045-the-odyssey/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/ca/75/ca756ec55daf7047c3fcc91946d5c5da.jpg",
+   "backdrops": [
+    "https://all.web.img.acsta.net/img/65/11/6511bca384db17562fd5b5c4ba428ced.jpg",
+    "https://all.web.img.acsta.net/img/22/c9/22c9aecb6ea843b4aed5861d0b54420e.jpg",
+    "https://all.web.img.acsta.net/img/e9/9a/e99a634cb596955382caeb0ecf67795a.jpg",
+    "https://all.web.img.acsta.net/img/ce/1a/ce1a5d3faf4a7ccd34a96b0874eabeb4.jpg"
+   ],
+   "genres": "Action, Fantasy",
+   "runtime": 172,
+   "certificate": "15A",
+   "apiRelease": "2026-07-17",
+   "advisory": "Strong violence, injury and intense supernatural threat. Some strong language",
+   "synopsis": "Christopher Nolan’s next film, The Odyssey, is a mythic action epic shot across the world using brand new IMAX® film technology. The film brings Homer’s foundational saga to IMAX® film screens for the first time and opens in cinemas everywhere on July 17, 2026.",
+   "cast": [
+    "Matt Damon",
+    "Tom Holland",
+    "Anne Hathaway",
+    "Robert Pattinson"
+   ],
+   "director": [
+    "Christopher Nolan"
+   ],
+   "studio": "Universal Pictures Ireland",
+   "dv": 2,
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-07-17",
+   "cats": []
+  },
+  "1000016304": {
+   "id": "1000016304",
+   "title": "Santiago: The Camino Therapy",
+   "url": "https://www.cineworld.ie/movies/1000016304-santiago-the-camino-therapy/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/7e/fb/7efb300837d49d4bb2fdebda7040a7b2.jpg",
+   "backdrops": [
+    "https://all.web.img.acsta.net/img/07/82/078212755464a75e921485e9c8695a93.jpg",
+    "https://all.web.img.acsta.net/img/78/56/7856825e67a3e4dfc07c22f59d2e3c70.jpg",
+    "https://all.web.img.acsta.net/img/9c/3a/9c3aa35acc72518a452d25cd2b134db9.jpg",
+    "https://all.web.img.acsta.net/img/e9/5b/e95bf72e305050ee4e281d5de483afd0.jpg"
+   ],
+   "genres": "Comedy, Drama",
+   "runtime": 113,
+   "certificate": "15A",
+   "apiRelease": "2026-12-11",
+   "advisory": "Strong language throughout. References to drug use and moderate violent scenes",
+   "synopsis": "A woman carrying a past she is trying to come to terms with and a rebellious teenager struggling to contain his anger, set out on a pilgrimage to Santiago de Compostela. The trail becomes a space for both confrontation and healing.",
+   "cast": [
+    "Alexandra Lamy",
+    "Julien Le Berre",
+    "Mélanie Doutey",
+    "Eric Métayer"
+   ],
+   "director": [
+    "Yann Samuell"
+   ],
+   "studio": "Munro Film Services",
+   "dv": 2,
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-11",
+   "cats": []
+  },
+  "1000016657": {
+   "id": "1000016657",
+   "title": "Sankarabharanam",
+   "url": "https://www.cineworld.ie/movies/1000016657-sankarabharanam/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": null,
+   "backdrops": [],
+   "genres": "Drama, Music, Romance",
+   "runtime": null,
    "certificate": null,
-   "apiRelease": "2026-12-04",
+   "apiRelease": "2026-12-11",
    "advisory": null,
-   "synopsis": "This documentary reflects on the life and career of editor and filmmaker, David Lean.",
+   "synopsis": "",
    "cast": [],
    "director": [
-    "Barnaby Thompson"
+    "K. Viswanath"
    ],
-   "studio": "MetFilm",
+   "studio": "2G Entertainment",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-04",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-11",
    "cats": []
   },
-  "1000021740": {
-   "id": "1000021740",
-   "title": "Behemoth!",
-   "url": "https://www.cineworld.ie/movies/1000021740-behemoth/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": "https://all.web.img.acsta.net/img/68/b3/68b312dfdbffcc0f6eb4ff106db60618.jpg",
+  "1000017168": {
+   "id": "1000017168",
+   "title": "Coward",
+   "url": "https://www.cineworld.ie/movies/1000017168-coward/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/cd/ae/cdaea0e8721e84572705966a7d0cde64.jpg",
    "backdrops": [
-    "https://all.web.img.acsta.net/img/37/12/37128faecc4c8e1299daed441d402381.jpg",
-    "https://all.web.img.acsta.net/img/cc/d3/ccd3c643010dc7a1d5b258a60e544d6c.jpg",
-    "https://all.web.img.acsta.net/img/35/d1/35d1bf7e6290b33461ed07769de24300.jpg",
-    "https://all.web.img.acsta.net/img/83/60/8360bd8143f404526d0de546475f5e9a.jpg"
+    "https://all.web.img.acsta.net/img/6c/5c/6c5c2b83d294f486bbdc036430c3fda3.jpg",
+    "https://all.web.img.acsta.net/img/9a/31/9a31bd773cf17f03c87148d80d8632e0.jpg",
+    "https://all.web.img.acsta.net/img/bf/4b/bf4bcd416d67044afd071bec2aba2dd8.jpg",
+    "https://all.web.img.acsta.net/img/9f/bc/9fbc0254e70b7e651cfbe183eb1d97b0.jpg"
    ],
-   "genres": "Drama",
+   "genres": "Drama, Historical, Romance",
    "runtime": 127,
    "certificate": "15A",
-   "apiRelease": "2026-12-04",
-   "advisory": "Strong language and sex references",
-   "synopsis": "A gifted cellist, Alex Serian (Pedro Pascal), returns home to Los Angeles after 20 years on the road.  Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+   "apiRelease": "2026-12-26",
+   "advisory": "Strong violence and gory injury in a wartime context. One strong sex scene. Suicide, self-harm and other distressing scenes",
+   "synopsis": "Surrounded by brutality but bound by tenderness, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches. COWARD asks a profound question for a generation sent to war: when the world demands violence, is walking away the truest act of bravery?",
    "cast": [
-    "Pedro Pascal",
-    "Will Arnett",
-    "Eva Victor",
-    "Olivia Wilde"
+    "Emmanuel Macchia",
+    "Valentin Campagne",
+    "Jonas Wertz",
+    "Jef Jacobs"
    ],
    "director": [
-    "Tony Gilroy"
+    "Lukas Dhont"
    ],
-   "studio": "Walt Disney",
+   "studio": "MUBI",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-04",
-   "cats": []
-  },
-  "1000022460": {
-   "id": "1000022460",
-   "title": "I See Buildings Fall Like Lightning",
-   "url": "https://www.cineworld.ie/movies/1000022460-i-see-buildings-fall-like-lightning/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": "https://all.web.img.acsta.net/img/2d/c2/2dc26e5f05062fa50d125f15df19faf0.jpg",
-   "backdrops": [
-    "https://all.web.img.acsta.net/img/18/bc/18bcc9f8ef53d550089d8de0b1cf2917.jpg",
-    "https://all.web.img.acsta.net/img/b4/bc/b4bc9bcb579382445598e8f3b68726dd.jpg",
-    "https://all.web.img.acsta.net/img/db/c5/dbc582eb31db458734164775c337b063.jpg",
-    "https://all.web.img.acsta.net/img/da/3a/da3a0a2057cda931ac0dd534e1cdde4d.jpg"
-   ],
-   "genres": "Comedy drama",
-   "runtime": 109,
-   "certificate": "15A",
-   "apiRelease": "2026-12-04",
-   "advisory": "Mature themes including addiction, family breakdown and self-harm. Strong language and drug use throughout",
-   "synopsis": "Told through the alternating perspectives of five childhood friends from the same housing estate in Birmingham, it is a story about friendship, place, loss, addiction and the ways in which lives, minds, and bodies can be limited by material conditions; it also speaks powerfully to the ways in which humor, loyalty, and family can bestow meaning and life even in the toughest circumstances.",
-   "cast": [
-    "Anthony Boyle",
-    "Joe Cole",
-    "Jay Lycurgo",
-    "Daryl McCormack"
-   ],
-   "director": [
-    "Clio Barnard"
-   ],
-   "studio": "Curzon",
-   "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-04",
-   "cats": []
-  },
-  "1000022573": {
-   "id": "1000022573",
-   "title": "Magellan",
-   "url": "https://www.cineworld.ie/movies/1000022573-magellan/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": "https://all.web.img.acsta.net/img/5b/f7/5bf7a2b90476c612d79f5e6a146d11de.jpg",
-   "backdrops": [
-    "https://all.web.img.acsta.net/img/5b/32/5b32e2a8350bf0b26183c92cabf8e1fe.jpg",
-    "https://all.web.img.acsta.net/img/d5/87/d5875920c33dde783fe2a03306cc2f63.jpg",
-    "https://all.web.img.acsta.net/img/4a/fb/4afb57728d24927bd57e1ee7c72e334b.jpg",
-    "https://all.web.img.acsta.net/img/37/2c/372ca888bed81aa9658b3788b035e47b.jpg"
-   ],
-   "genres": "Biopic, Drama, Romance",
-   "runtime": 163,
-   "certificate": null,
-   "apiRelease": "2026-12-04",
-   "advisory": null,
-   "synopsis": "16th century. Magellan, a young and ambitious Portuguese navigator, rebels against the power of the King, who doesn’t support his dream of discovering the world. He persuades the Spanish Crown to fund his bold expedition to the fabled lands of the East. The voyage is exhausting beyond expectations, with hunger and mutiny pushing the crew to their limits. Upon reaching the islands of the Malayan Archipelago, Magellan’s mind changes. He becomes obsessed with conquest and conversion, which sparks violent uprisings beyond his control. This is not the myth of Magellan, but the truth of his journey.",
-   "cast": [
-    "Gael García Bernal",
-    "Roger Alan Koza",
-    "Dario Yazbek Bernal",
-    "Ângela Azevedo Ramos"
-   ],
-   "director": [
-    "Lav Diaz"
-   ],
-   "studio": "Bulldog Film Distribution",
-   "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-04",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-26",
    "cats": []
   },
   "1000026918": {
@@ -11593,7 +11811,7 @@
    ],
    "studio": "Sony Pictures Ireland",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "release": "2026-11-05",
    "noPage": true,
    "cats": [
@@ -11621,91 +11839,35 @@
    ],
    "studio": "Independent",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "release": "2026-12-11",
    "cats": []
   },
-  "1000028068": {
-   "id": "1000028068",
-   "title": "We Will Find Happiness",
-   "url": "https://www.cineworld.ie/movies/1000028068-we-will-find-happiness/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
+  "1000038775": {
+   "id": "1000038775",
+   "title": "Tutu",
+   "url": "https://www.cineworld.ie/movies/1000038775-tutu/",
+   "announced": "2026-12-04T17:57:20.651Z",
    "poster": null,
-   "backdrops": [],
-   "genres": "Drama",
+   "backdrops": [
+    "https://all.web.img.acsta.net/img/ca/79/ca79a3bb8495f450f68a2c98b519bd41.jpg"
+   ],
+   "genres": "Documentary",
    "runtime": 101,
    "certificate": null,
-   "apiRelease": "2026-12-07",
+   "apiRelease": "2026-12-11",
    "advisory": null,
-   "synopsis": "",
+   "synopsis": "Desmond Tutu was more than an Archbishop, he was a moral compass, a fearless champion of justice and a global beacon of hope. TUTU is a powerful feature documentary that reveals the man behind the iconic voice, through never-before-seen archival footage and first-hand accounts from those who walked beside him. The film traces Tutu’s rise as the unwavering voice of the oppressed. In the face of brutality, he stood resolute, guided by faith, fueled by hope and driven by an unshakable belief in the humanity of all people. At its heart, this is a story of the transformative power of forgiveness, a message from which Tutu never wavered.",
    "cast": [
-    "Mehdi Meskar",
-    "Aron Archer",
-    "Alexandre Landry",
-    "Céline Bonnier"
+    "Desmond Tutu"
    ],
    "director": [
-    "Léa Pool"
+    "Samuel D. Pollard"
    ],
-   "studio": "Cinemien Film",
+   "studio": "Dogwoof Pictures",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-07",
-   "cats": []
-  },
-  "1000032391": {
-   "id": "1000032391",
-   "title": "Cantona: Flower of Evil",
-   "url": "https://www.cineworld.ie/movies/1000032391-cantona-flower-of-evil/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": "https://all.web.img.acsta.net/img/04/60/0460889d0d61f284c0cf834ab7cd79b1.jpg",
-   "backdrops": [],
-   "genres": "Documentary",
-   "runtime": 115,
-   "certificate": "12A",
-   "apiRelease": "2026-12-07",
-   "advisory": "Infrequent strong language and violent scenes",
-   "synopsis": "Follows footballer Eric Cantona, branded unmanageable and retired in disgrace at 25, who finds redemption at Manchester United under manager Alex Ferguson who channels his brilliance.",
-   "cast": [],
-   "director": [
-    "David Tryhorn",
-    "Ben Nicholas"
-   ],
-   "studio": "Piece of Magic Entertainment",
-   "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-07",
-   "cats": []
-  },
-  "1000037141": {
-   "id": "1000037141",
-   "title": "Nuisance Bear",
-   "url": "https://www.cineworld.ie/movies/1000037141-nuisance-bear/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": "https://all.web.img.acsta.net/img/6e/ef/6eef00f3aeda37b027372bbe1cc459c3.jpg",
-   "backdrops": [
-    "https://all.web.img.acsta.net/img/df/a1/dfa1903f1df162740524fc24463409e5.jpg"
-   ],
-   "genres": "Documentary",
-   "runtime": 90,
-   "certificate": "PG",
-   "apiRelease": "2026-12-04",
-   "advisory": "Mild threat with scenes that younger viewers might find upsetting. References to historic discrimination, loss and grief",
-   "synopsis": "A polar bear is forced to navigate a human world of tourists, wildlife officers, and hunters as its ancient migration collides with modern life. When a sacred predator is branded a nuisance, it becomes unclear who truly belongs in this shared landscape.",
-   "cast": [
-    "Mike Tunalaaq Gibbons"
-   ],
-   "director": [
-    "Gabriela Osio Vanden",
-    "Jack Weisman"
-   ],
-   "studio": "MUBI",
-   "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-04",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-11",
    "cats": []
   },
   "1000038797": {
@@ -11733,40 +11895,99 @@
    ],
    "studio": "Magic Rays Entertainments",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "release": "2026-11-20",
    "noPage": true,
    "cats": [
     "South Asian"
    ]
   },
-  "1000043021": {
-   "id": "1000043021",
-   "title": "Met Opera 2026-27: Samson et Dalila",
-   "url": "https://www.cineworld.ie/movies/1000043021-met-opera-2026-27-samson-et-dalila/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": "https://all.web.img.acsta.net/img/fd/2b/fd2b3af79196cc65a574a81876065fb3.jpg",
-   "backdrops": [],
-   "genres": "Opera",
-   "runtime": 234,
+  "1000039082": {
+   "id": "1000039082",
+   "title": "It's a Wonderful Life 80th Anniversary",
+   "url": "https://www.cineworld.ie/movies/1000039082-it-s-a-wonderful-life-80th-anniversary/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/9f/97/9f97489e0077fc37f7d25ffefb8d1038.jpeg",
+   "backdrops": [
+    "https://all.web.img.acsta.net/img/b2/9f/b29f8852265a3642a05ee8a177220e46.jpg",
+    "https://all.web.img.acsta.net/img/fd/c9/fdc95224b8493eaf1ca3062164631c27.jpg",
+    "https://all.web.img.acsta.net/img/b4/83/b483e9e0d37031d31500b61234a2880f.jpg",
+    "https://all.web.img.acsta.net/img/dc/a9/dca968cb646bc5344b4e6451e6a172c6.jpg"
+   ],
+   "genres": "Drama",
+   "runtime": 135,
    "certificate": null,
-   "apiRelease": "2026-12-05",
+   "apiRelease": "2026-12-11",
    "advisory": null,
-   "synopsis": "Saint-Saëns's spectacular take on the biblical hero of legendary strength and the seductive Philistine whose beauty overpowers him returns in the Met's larger-than-life production. Featuring a massive orchestra and chorus and some of opera's most spellbinding tunes, this masterpiece is a feast for the eyes and ears. Giacomo Sagripanti conducts an electrifying cast led by the formidable star pairing of mezzo- soprano Aigul Akhmetshina and tenor Clay Hilley, transmitted live to cinemas worldwide.",
+   "synopsis": "Embraced as a cherished holiday tradition by families around the world, Frank Capra’s heart-warming masterpiece now celebrates 80 years with this big-screen event. George Bailey (James Stewart) sets aside his dreams of world travel to run his father’s small community bank, and protect the people of Bedford Falls from greedy businessman Mr. Potter (Lionel Barrymore). When a costly mistake pushes George to the brink of despair, a visit from a kindly angel (Henry Travers) will show George how the life of one good man can change the world forever.\n \nThis special 80th anniversary release includes exclusive insight from Leonard Maltin.",
    "cast": [
-    "Aigul Akhmetshina",
-    "Clay Hilley",
-    "Quinn Kelsey",
-    "Alfred Walker"
+    "James Stewart",
+    "Donna Reed",
+    "Lionel Barrymore"
    ],
    "director": [
-    "Darko Tresnjak"
+    "Frank Capra"
    ],
-   "studio": "Trafalgar Releasing",
+   "studio": "Paramount Ireland",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-05",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-11",
+   "cats": []
+  },
+  "1000044441": {
+   "id": "1000044441",
+   "title": "Jean-Michel Basquiat",
+   "url": "https://www.cineworld.ie/movies/1000044441-jean-michel-basquiat/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": null,
+   "backdrops": [],
+   "genres": "Documentary",
+   "runtime": 95,
+   "certificate": null,
+   "apiRelease": "2026-12-11",
+   "advisory": null,
+   "synopsis": "This documentary details the life of the famous New York artist from the perspective of his friends and family members.",
+   "cast": [
+    "Jean-Michel Basquiat",
+    "Lisane Basquiat",
+    "Jeanine Heriveaux"
+   ],
+   "director": [
+    "Viridiana Lieberman",
+    "Quinn Whitney Wilson"
+   ],
+   "studio": "Netflix",
+   "dv": 2,
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-11",
+   "cats": []
+  },
+  "1000046469": {
+   "id": "1000046469",
+   "title": "The Odyssey: The IMAX Experience",
+   "url": "https://www.cineworld.ie/movies/1000046469-the-odyssey-the-imax-experience/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/20/e8/20e816cac0820f1cfdebb5177159a33e.webp",
+   "backdrops": [],
+   "genres": "Fantasy, Action",
+   "runtime": 172,
+   "certificate": "15A",
+   "apiRelease": "2026-07-17",
+   "advisory": "Strong violence, injury and intense supernatural threat. Some strong language",
+   "synopsis": "Christopher Nolan’s next film, The Odyssey, is a mythic action epic shot across the world using brand new IMAX® film technology. The film brings Homer’s foundational saga to IMAX® film screens for the first time and opens in cinemas everywhere on July 17, 2026.",
+   "cast": [
+    "Matt Damon",
+    "Tom Holland",
+    "Charlize Theron",
+    "Anne Hathaway"
+   ],
+   "director": [
+    "Christopher Nolan"
+   ],
+   "studio": "Universal Pictures Ireland",
+   "dv": 2,
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-07-17",
    "cats": []
   },
   "1000047975": {
@@ -11794,73 +12015,117 @@
    ],
    "studio": "Bakrania Media",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "release": "2026-12-04",
    "cats": [
     "South Asian"
-   ]
+   ],
+   "noPage": true
   },
-  "1000048791": {
-   "id": "1000048791",
-   "title": "Przepis Na Swieta (The Perfect Holiday Recipe)",
-   "url": "https://www.cineworld.ie/movies/1000048791-przepis-na-swieta-the-perfect-holiday-recipe/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": "https://all.web.img.acsta.net/img/65/0c/650c7f1c2c4d954a8192764747147905.jpg",
+  "1000050084": {
+   "id": "1000050084",
+   "title": "Mr. Bharath",
+   "url": "https://www.cineworld.ie/movies/1000050084-mr-bharath/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/df/41/df41d9a57566ebda4f37e9558423f352.jpg",
    "backdrops": [],
-   "genres": "Family, Comedy, Romance",
-   "runtime": 110,
-   "certificate": "PG",
-   "apiRelease": "2026-12-04",
-   "advisory": "Mild violence and harm",
-   "synopsis": "Christmas is approaching, and with it comes cakes, cookies, brownies, and other delicacies, which are Ida's great passion. The young woman loves baking and dreams of her own bakery. When she meets Piotr, a handsome director, at the bank, she doesn't yet know that this conversation will change her life. He is fascinated by her sense of humor and uncompromising nature. Ida isn't the only new acquaintance in Piotr's life – the other is his 10-year-old son, Nikodem, whose existence he's only just learning about. The arrival of a child poses a major challenge for the career-focused Piotr and his moody partner, Klara. They definitely need support with household chores. As luck would have it, Ida answers the ad. In this challenging puzzle, amidst the aroma of holiday baking, feelings will emerge, and true love will prove to be the greatest gift.",
+   "genres": "Comedy, Romance",
+   "runtime": 133,
+   "certificate": null,
+   "apiRelease": "2026-12-11",
+   "advisory": null,
+   "synopsis": "An innocent young man with a childlike outlook on life unknowingly complicates his elder brother's plans to fulfill an old family belief before getting married. As an unexpected romance blossoms, his honesty and pure heart gradually help others see the world through a different lens, leading to a heartwarming journey of love, acceptance, and family bonds.",
    "cast": [
-    "Zofia Jastrzębska",
-    "Piotr Stramowski",
-    "Sonia Mietielica",
-    "Danuta Stenka"
+    "Bhaarath Balraj",
+    "Samyuktha Viswanathan",
+    "Bala Saravanan",
+    "Nidhi Pradeep"
    ],
    "director": [
-    "Magdalena Niec"
+    "Niranjan"
    ],
-   "studio": "Magnetes Pictures",
+   "studio": "TGS Cinemas Limited",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-04",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-11",
    "cats": []
   },
-  "1000049599": {
-   "id": "1000049599",
-   "title": "We Are Born Good",
-   "url": "https://www.cineworld.ie/movies/1000049599-we-are-born-good/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": "https://all.web.img.acsta.net/img/2e/41/2e4153d7d6b95b31dbda247f2cf3138d.jpg",
-   "backdrops": [
-    "https://all.web.img.acsta.net/img/1e/d6/1ed636679605a868956529c889dba00c.jpg",
-    "https://all.web.img.acsta.net/img/3c/d3/3cd35385ac619d1ed4b45e06be02b901.jpg",
-    "https://all.web.img.acsta.net/img/d5/86/d5867fc424f1aaa8882e174d2104b7d2.jpg",
-    "https://all.web.img.acsta.net/img/55/16/5516f64bbea6bb592eb17ec92affe5db.jpg"
-   ],
+  "1000050488": {
+   "id": "1000050488",
+   "title": "Baa: Ek Yoddha",
+   "url": "https://www.cineworld.ie/movies/1000050488-baa-ek-yoddha/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": null,
+   "backdrops": [],
    "genres": "Drama",
-   "runtime": 96,
+   "runtime": 120,
    "certificate": null,
-   "apiRelease": "2026-12-04",
+   "apiRelease": "2026-12-17",
    "advisory": null,
-   "synopsis": "We are born good. But then we had a bad day... and just one step away from the breaking point. \n\nUp-and-coming actress Zoey is weighed down by debt. When a restaurant gets her order wrong and refuses to prepare a replacement after closing time, she decides to take revenge. Wing-kat, the restaurant owner who has recently been released from prison, is also under pressure. A minor argument escalates into a full-blown feud as their troubled lives collide.",
+   "synopsis": "The film portrays a father's silent struggles, sacrifices, and unconditional love.",
    "cast": [
-    "Suet-Ying Chung",
-    "Wai-lun Yeung",
-    "Kearen Pang",
-    "Lo Chun Yip"
+    "Jharana Thapa",
+    "Suhana Thapa",
+    "Divya Dev Pant",
+    "Sagar Khanal"
    ],
    "director": [
-    "Yeung Leung Chuen"
+    "Hari Lamsal"
    ],
-   "studio": "Trinity Films",
+   "studio": "2G Entertainment",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-04",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-17",
+   "cats": []
+  },
+  "1000051629": {
+   "id": "1000051629",
+   "title": "The Secret Lives Of Baba Segi's Wives",
+   "url": "https://www.cineworld.ie/movies/1000051629-the-secret-lives-of-baba-segi-s-wives/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/8c/4b/8c4bdcf7cc3d97b7ebbfd38296cae94f.jpg",
+   "backdrops": [],
+   "genres": "Comedy, Drama",
+   "runtime": 127,
+   "certificate": "16",
+   "apiRelease": "2026-12-11",
+   "advisory": "Strong sexual content including sexual violence. Mature themes",
+   "synopsis": "A rich patriarch's delicate family falls apart when his youngest of four wives cannot have a child.",
+   "cast": [
+    "Omowunmi Dada",
+    "Iyabo Ojo",
+    "Mercy Aigbe"
+   ],
+   "director": [
+    "Daniel Oriahi"
+   ],
+   "studio": "IFEC",
+   "dv": 2,
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-11",
+   "cats": []
+  },
+  "1000051824": {
+   "id": "1000051824",
+   "title": "The Siege of Paradise",
+   "url": "https://www.cineworld.ie/movies/1000051824-the-siege-of-paradise/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/84/c1/84c1155e0e5347048b65aa2482edd0f5.png",
+   "backdrops": [],
+   "genres": "Documentary",
+   "runtime": 85,
+   "certificate": "PG",
+   "apiRelease": "2026-12-11",
+   "advisory": "Very infrequent strong language",
+   "synopsis": "With its turquoise seas, pastel-coloured cliffside houses and picture-perfect vibes, Italy’s Cinque Terre is paradise on earth. Or it seems to be, for the four million tourists who descend on the area each summer.\n\nFilmmaker Gar O’Rourke joins the throngs across one chaotic season, capturing beleaguered locals, philosophical business owners, harried visitors and expectant influencers.\n\nWith an affectionate gaze and a sharp eye for detail, O’Rourke (Sanatorium) reveals a very comical and surprisingly tender story of paradise under pressure, in the age of social-media driven tourism.",
+   "cast": [],
+   "director": [
+    "Gar O’Rourke"
+   ],
+   "studio": "MetFilm",
+   "dv": 2,
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-11",
    "cats": []
   },
   "1000051859": {
@@ -11889,12 +12154,39 @@
    ],
    "studio": "Trafalgar Releasing",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "release": "2026-11-14",
    "noPage": true,
    "cats": [
     "Family Friendly"
    ]
+  },
+  "1000052329": {
+   "id": "1000052329",
+   "title": "Whalefall - Sensory Friendly Screening",
+   "url": "https://www.cineworld.ie/movies/1000052329-whalefall-sensory-friendly-screening/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/8d/ab/8dababc030bafbbc0e3fe40f51dc3bbc.jpg",
+   "backdrops": [],
+   "genres": "Thriller",
+   "runtime": null,
+   "certificate": null,
+   "apiRelease": "2026-12-16",
+   "advisory": null,
+   "synopsis": "Following the death of his father (Josh Brolin), Jay Gardiner (Austin Abrams) goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+   "cast": [
+    "Austin Abrams",
+    "Josh Brolin",
+    "Elisabeth Shue"
+   ],
+   "director": [
+    "Brian Duffield"
+   ],
+   "studio": "Walt Disney",
+   "dv": 2,
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-16",
+   "cats": []
   },
   "1000052493": {
    "id": "1000052493",
@@ -11914,180 +12206,99 @@
    "director": [],
    "studio": "Vue Entertainment",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "release": "2026-11-20",
    "noPage": true,
    "cats": [
     "Family Friendly"
    ]
   },
-  "1000052688": {
-   "id": "1000052688",
-   "title": "Kaledu Nelaukiant",
-   "url": "https://www.cineworld.ie/movies/1000052688-kaledu-nelaukiant/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": "https://all.web.img.acsta.net/img/9e/0c/9e0c52958a54278861a17bcc810fa796.jpg",
+  "1000052921": {
+   "id": "1000052921",
+   "title": "Dada",
+   "url": "https://www.cineworld.ie/movies/1000052921-dada/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/36/46/364662b5836e7760e40d8b9532cbdc23.jpg",
    "backdrops": [],
-   "genres": "Comedy",
-   "runtime": 81,
-   "certificate": null,
-   "apiRelease": "2026-12-04",
-   "advisory": null,
-   "synopsis": "A radio host's holiday plans fall apart after his estranged parents surprise him with news of their Christmas return in this comedy drama.",
-   "cast": [
-    "Markas Butkus",
-    "Kristupas Čipkus",
-    "Ieva Delininkaityte",
-    "Kirilas Glusajevas"
-   ],
-   "director": [
-    "Tadas Vidmantas"
-   ],
-   "studio": "Wacky Events UK Limited",
-   "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-04",
-   "cats": []
-  },
-  "1000053150": {
-   "id": "1000053150",
-   "title": "Impure",
-   "url": "https://www.cineworld.ie/movies/1000053150-impure/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": "https://all.web.img.acsta.net/img/66/7e/667e7eff04baa15fed20580ebbe390ca.jpg",
-   "backdrops": [],
-   "genres": "Comedy, Drama",
-   "runtime": 102,
-   "certificate": null,
-   "apiRelease": "2026-12-04",
-   "advisory": null,
-   "synopsis": "Impure, a funny and socially engaging dramedy, tells the gripping tale of Sandhya, whose life is shattered when her ex-boyfriend exposes her non-virgin status at her Sangeet. Sandhya, along with her cousin and neighbor, embarks on a tumultuous journey where their secrets are revealed. Instead of succumbing to shame, they find strength in each other.",
-   "cast": [
-    "Varahi Mallipamula",
-    "Yashna Muthuluri",
-    "Sai Krishna"
-   ],
-   "director": [
-    "Nishanti Evani"
-   ],
-   "studio": "Dreamz Entertainment",
-   "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-04",
-   "cats": []
-  },
-  "1000053637": {
-   "id": "1000053637",
-   "title": "Slava: Shooting with Music",
-   "url": "https://www.cineworld.ie/movies/1000053637-slava-shooting-with-music/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": "https://all.web.img.acsta.net/img/54/41/54414fcb4a10620dced64c998c76f152.jpg",
-   "backdrops": [],
-   "genres": "Documentary",
-   "runtime": 105,
-   "certificate": "12A",
-   "apiRelease": "2026-12-04",
-   "advisory": "Infrequent moderate violence and injury detail, including actual war footage.",
-   "synopsis": "After completing more than 200 concerts for the troops, Slava Vakarchuk - frontman of Ukraine’s most successful rock band, Okean Elzy - was encouraged to take his band on a worldwide tour to bolster the morale of Ukrainian refugees living abroad, and to leave a lasting legacy of Ukrainian culture on the rest of the world. An international coalition of artists, including Coldplay, stepped up to support them.",
-   "cast": [
-    "Svyatoslav Vakarchuk"
-   ],
-   "director": [
-    "Jacqui Morris"
-   ],
-   "studio": "Independent",
-   "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-04",
-   "cats": []
-  },
-  "1000054031": {
-   "id": "1000054031",
-   "title": "The Four",
-   "url": "https://www.cineworld.ie/movies/1000054031-the-four/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": "https://all.web.img.acsta.net/img/c4/05/c405d233c3a04d1cfdb85bc90df80580.webp",
-   "backdrops": [],
-   "genres": "Drama",
-   "runtime": 135,
-   "certificate": "12A",
-   "apiRelease": "2026-12-04",
-   "advisory": "Moderate violence with some bloody injury. Discriminatory language and scenes of domestic abuse",
-   "synopsis": "Four women bound by an unbreakable friendship face their greatest test when the son of one of them is wrongfully imprisoned, forcing them to confront a powerful and corrupt system in a daring fight to prove his innocence.",
-   "cast": [
-    "Funke Akindele",
-    "Bisola Aiyeola",
-    "Waje",
-    "Chioma Chukwuka Akpotha"
-   ],
-   "director": [
-    "Funke Akindele"
-   ],
-   "studio": "Independent",
-   "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-04",
-   "cats": []
-  },
-  "1000054118": {
-   "id": "1000054118",
-   "title": "Walking Holiday",
-   "url": "https://www.cineworld.ie/movies/1000054118-walking-holiday/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": "https://all.web.img.acsta.net/img/af/32/af323f32689364729672eeb301f36086.webp",
-   "backdrops": [],
-   "genres": "Drama",
-   "runtime": 70,
-   "certificate": "12A",
-   "apiRelease": "2026-12-04",
-   "advisory": "Some mature themes including addiction and loss",
-   "synopsis": "Seán quits his office job to walk the Camino de Santiago in memory of his mother, but takes a detour when he meets Ana, a Galician grandmother walking for her own journey of grief. Although they don't speak the same language, they share their lives and grief with each other, discovering the simple pleasure of finding a new friend, despite your differences.",
-   "cast": [
-    "Amhlaoibh Mac Suibhne",
-    "Elena Seijo"
-   ],
-   "director": [
-    "Cian Desmond",
-    "Jack Desmond"
-   ],
-   "studio": "Independent",
-   "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-04",
-   "cats": []
-  },
-  "1000054446": {
-   "id": "1000054446",
-   "title": "Hello Kadhal",
-   "url": "https://www.cineworld.ie/movies/1000054446-hello-kadhal/",
-   "announced": "2026-12-03T18:34:21.205Z",
-   "baseline": false,
-   "poster": "https://all.web.img.acsta.net/img/8a/18/8a1850389ea9c32cd7aeed9594e43853.jpg",
-   "backdrops": [],
-   "genres": "Comedy, Romance, Drama",
+   "genres": "Action",
    "runtime": null,
    "certificate": null,
-   "apiRelease": "2026-12-04",
+   "apiRelease": "2026-12-24",
    "advisory": null,
-   "synopsis": "A young man embarks on a journey filled with unexpected encounters, romance and humour, discovering the joys and challenges of love and relationships along the way.",
+   "synopsis": "A stylish and uncompromising underworld don aggressively conquers the lawless Mumbai streets, weaponizing his fierce trademark justice to systematically dismantle a lethal corporate criminal syndicate.",
    "cast": [
-    "Nikhila Vimal",
-    "Vaishnavi Chaitanya",
-    "Arya",
-    "Murali Sharma"
+    "NBK",
+    "Manchu Manoj",
+    "Kajal Aggarwal"
    ],
    "director": [
-    "Nikhil Muraly"
+    "Gopichand Malineni"
    ],
-   "studio": "TGS Cinemas Limited",
+   "studio": "Prathyangira Cinemas",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-04",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-24",
+   "cats": []
+  },
+  "1000054151": {
+   "id": "1000054151",
+   "title": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
+   "url": "https://www.cineworld.ie/movies/1000054151-bts-world-tour-arirang-in-jakarta-live-viewing/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/c3/3e/c33eb275c0924e898cc16e51a36a0b7c.jpg",
+   "backdrops": [
+    "https://all.web.img.acsta.net/img/12/c9/12c99a05103ae8cd8314a73014db12be.jpg",
+    "https://all.web.img.acsta.net/img/dd/e6/dde63355d6dd46376d89643ec06504a2.jpg",
+    "https://all.web.img.acsta.net/img/ec/a3/eca3eb9e849fda1c581f299330698150.jpg",
+    "https://all.web.img.acsta.net/img/52/98/52986721d6bfd62504839e85cf5113be.jpg"
+   ],
+   "genres": "Concert",
+   "runtime": 195,
+   "certificate": null,
+   "apiRelease": "2026-12-29",
+   "advisory": null,
+   "synopsis": "End the year with a spectacular finale: BTS LIVE in cinemas.\n\nThe record-breaking journey continues as BTS’s history-making tour across Asia makes its way to the big\nscreen.\n\nJoin BTS for the grand year-end finale in Jakarta in December and experience the breathtaking\nperformances and electrifying energy of BTS’s stadium tour.\n\nDon't miss your chance to witness BTS WORLD TOUR 'ARIRANG' in all its glory in cinemas worldwide",
+   "cast": [
+    "BTS",
+    "RM",
+    "Jin",
+    "Suga"
+   ],
+   "director": [
+    "Jungjae Ha"
+   ],
+   "studio": "Trafalgar Releasing",
+   "dv": 2,
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-29",
+   "cats": []
+  },
+  "1000054377": {
+   "id": "1000054377",
+   "title": "Kazim: Yarim Kalan",
+   "url": "https://www.cineworld.ie/movies/1000054377-kazim-yarim-kalan/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/01/91/0191b6243792838a413feb29e86aa0b8.jpg",
+   "backdrops": [],
+   "genres": "Biopic, Drama",
+   "runtime": null,
+   "certificate": null,
+   "apiRelease": "2027-01-01",
+   "advisory": null,
+   "synopsis": "",
+   "cast": [
+    "Cem Yiğit Üzümoglu",
+    "Fikret Kuşkan",
+    "Ayça Bingöl",
+    "Şifanur Gül"
+   ],
+   "director": [
+    "Özcan Alper"
+   ],
+   "studio": "Cinedex",
+   "dv": 2,
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2027-01-01",
    "cats": []
   },
   "1000054459": {
@@ -12115,65 +12326,231 @@
    ],
    "studio": "Seven Colors Entertainment",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "release": "2026-11-27",
    "noPage": true,
    "cats": [
     "South Asian"
    ]
   },
-  "1000054916": {
-   "id": "1000054916",
-   "title": "Baby Shark Christmas Special: The Santa Contest",
-   "url": "https://www.cineworld.ie/movies/1000054916-baby-shark-christmas-special-the-santa-contest/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": "https://all.web.img.acsta.net/img/2b/d5/2bd55d0ab8f045aa15054b6bd27b1016.jpg",
+  "1000054547": {
+   "id": "1000054547",
+   "title": "Athi Manoharam",
+   "url": "https://www.cineworld.ie/movies/1000054547-athi-manoharam/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/39/7b/397b2cce105f97ed5f68ed6b9db46870.jpg",
    "backdrops": [],
-   "genres": "Animation, Musical",
-   "runtime": 50,
-   "certificate": "G",
-   "apiRelease": "2026-12-04",
-   "advisory": "Suitable for all ages",
-   "synopsis": "The day every child loves most—Christmas! But suddenly, Santa announces his retirement.\nWith only three days left until Christmas, what should everyone do? Well, there’s only one solution—choose the next Santa!\nAnd so, the Santa Selection Competition begins. Who will become the next Santa?\"",
+   "genres": "Drama, Detective",
+   "runtime": 150,
+   "certificate": null,
+   "apiRelease": "2026-12-24",
+   "advisory": null,
+   "synopsis": "A police Sub-Inspector faces mounting pressures at work while struggling with personal difficulties, forcing him to balance the demands of his duty with challenges in his private life.",
    "cast": [
-    "Eun-ae Kang",
-    "Jae-heon Jeong",
-    "Jeon Tae-Yeol"
+    "Mohanlal",
+    "Meera Jasmine",
+    "Binu Pappu",
+    "Manoj K. Jayan"
    ],
    "director": [
-    "Byeon Hee-sun"
+    "Tharun Moorthy"
    ],
-   "studio": "Independent",
+   "studio": "TGS Cinemas Limited",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-04",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-24",
    "cats": []
   },
-  "1000055088": {
-   "id": "1000055088",
-   "title": "Jet Lag: The Game — Hide + Seek Italy",
-   "url": "https://www.cineworld.ie/movies/1000055088-jet-lag-the-game-hide-seek-italy/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": "https://all.web.img.acsta.net/img/78/46/7846d1c7dd4c640f5c801380052b26b0.jpg",
+  "1000054604": {
+   "id": "1000054604",
+   "title": "Thagappan",
+   "url": "https://www.cineworld.ie/movies/1000054604-thagappan/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/bb/45/bb4591311af22e79d1085559fe849176.png",
    "backdrops": [],
-   "genres": "Drama, Adventure",
-   "runtime": 90,
+   "genres": "Drama, Family, Action",
+   "runtime": null,
    "certificate": null,
-   "apiRelease": "2026-12-05",
+   "apiRelease": "2026-12-24",
    "advisory": null,
-   "synopsis": "The boys face off in a 6-day game of Hide and Seek across Italy, exploring its scenic seaside towns, medieval mountain villages, and rolling Roman hills. But this season is no vacation — the classic Hide + Seek format has been elevated to \"Expert Mode,\" removing the game's most powerful questions and introducing new mechanics to punish the seekers for making mistakes. In the season premiere, Ben and Adam grapple with new Expert Mode questions as Sam relaxes on the beach. There will also be an optional 15 minutes of pre-show trivia!",
+   "synopsis": "",
    "cast": [
-    "Sam Denby",
-    "Ben Doyle",
-    "Adam Chase"
+    "Jiiva",
+    "Rajisha Vijayan",
+    "Lakshmi Ramakrishnan",
+    "Nimisha Sajayan"
    ],
-   "director": [],
+   "director": [
+    "Ra. Venkat"
+   ],
+   "studio": "Big Films Limited",
+   "dv": 2,
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-24",
+   "cats": []
+  },
+  "1000055100": {
+   "id": "1000055100",
+   "title": "Gursheed Mohamad Singh",
+   "url": "https://www.cineworld.ie/movies/1000055100-gursheed-mohamad-singh/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/21/23/21238b8878ec7601b5e77331ceaa4522.jpg",
+   "backdrops": [],
+   "genres": "Drama, Thriller",
+   "runtime": 135,
+   "certificate": null,
+   "apiRelease": "2026-12-11",
+   "advisory": null,
+   "synopsis": "",
+   "cast": [
+    "Ram Aujla",
+    "Parveen Baani",
+    "Sukhdev Barnala",
+    "Gurbaaj Singh Bhalla"
+   ],
+   "director": [
+    "Jasbir Gill"
+   ],
+   "studio": "Shree Entertainment",
+   "dv": 2,
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-11",
+   "cats": []
+  },
+  "1000055101": {
+   "id": "1000055101",
+   "title": "Timmy Time: Timmy’s Christmas Surprise/Shaun The Sheep: The Flight Before Christmas",
+   "url": "https://www.cineworld.ie/movies/1000055101-timmy-time-timmy-s-christmas-surprise-shaun-the-sheep-the-flight-before-christmas/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": null,
+   "backdrops": [],
+   "genres": "Animation",
+   "runtime": null,
+   "certificate": null,
+   "apiRelease": "2026-12-18",
+   "advisory": null,
+   "synopsis": "",
+   "cast": [
+    "Ben Whitehead",
+    "John Sparkes",
+    "Justin Fletcher"
+   ],
+   "director": [
+    "David Scanlon",
+    "Steve Cox"
+   ],
+   "studio": "Park Circus",
+   "dv": 2,
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-18",
+   "cats": []
+  },
+  "1000055102": {
+   "id": "1000055102",
+   "title": "Timmy Time: Timmy’s Seaside Rescue/Shaun The Sheep: The Farmer’s Llamas",
+   "url": "https://www.cineworld.ie/movies/1000055102-timmy-time-timmy-s-seaside-rescue-shaun-the-sheep-the-farmer-s-llamas/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": null,
+   "backdrops": [],
+   "genres": "Animation",
+   "runtime": null,
+   "certificate": null,
+   "apiRelease": "2026-12-25",
+   "advisory": null,
+   "synopsis": "",
+   "cast": [
+    "Ben Whitehead",
+    "John Sparkes",
+    "Justin Fletcher"
+   ],
+   "director": [
+    "Jackie Cockle",
+    "Jay Grace"
+   ],
+   "studio": "Park Circus",
+   "dv": 2,
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-25",
+   "cats": []
+  },
+  "1000055242": {
+   "id": "1000055242",
+   "title": "Reality",
+   "url": "https://www.cineworld.ie/movies/1000055242-reality/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/61/71/617177224333902c6bdfd228728c6b0d.jpg",
+   "backdrops": [],
+   "genres": "Drama, Family",
+   "runtime": null,
+   "certificate": null,
+   "apiRelease": "2026-12-25",
+   "advisory": null,
+   "synopsis": "",
+   "cast": [
+    "Kiran Abbavaram",
+    "Devika Bhat",
+    "Sai Kumar"
+   ],
+   "director": [
+    "Kiran Abbavaram"
+   ],
    "studio": "Independent",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-05",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-25",
+   "cats": []
+  },
+  "1000055368": {
+   "id": "1000055368",
+   "title": "Love Bite",
+   "url": "https://www.cineworld.ie/movies/1000055368-love-bite/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/0c/1d/0c1d3beb839749b5c076fdfed6e0c5a5.jpg",
+   "backdrops": [],
+   "genres": "Comedy, Horror",
+   "runtime": null,
+   "certificate": null,
+   "apiRelease": "2026-12-18",
+   "advisory": null,
+   "synopsis": "",
+   "cast": [
+    "Bjorn Surrao",
+    "Santhanam",
+    "Vettai Muthukumar",
+    "Aparna Das"
+   ],
+   "director": [
+    "Selvin Raj Xavier"
+   ],
+   "studio": "TGS Cinemas Limited",
+   "dv": 2,
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-18",
+   "cats": []
+  },
+  "1000055514": {
+   "id": "1000055514",
+   "title": "THIS SYMPHONY MAY CONTAIN HOPE.",
+   "url": "https://www.cineworld.ie/movies/1000055514-this-symphony-may-contain-hope/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": "https://all.web.img.acsta.net/img/be/04/be0417bddbfca0338ebd48a0f6161de9.jpg",
+   "backdrops": [],
+   "genres": "Concert",
+   "runtime": 135,
+   "certificate": "PG",
+   "apiRelease": "2026-12-13",
+   "advisory": "Mild language, drug and suicide references.",
+   "synopsis": "RAYE is a songwriter, storyteller and occasional over-thinker. She writes about love, loss, faith, joy and the strange theatre of being human – often all at once. One of the world's most celebrated artists, the South London-born singer-songwriter made history in 2024 when she won six BRIT Awards in a single night, the most by any artist ever. Her Mercury Prize-winning sophomore album, THIS MUSIC MAY CONTAIN HOPE. showcases her evolution as an independent artist, songwriter, composer, producer, and arranger. Now, leading with 11 nominations at the 2027 GRAMMY® Awards – matching the record for the most nominations received by a female artist in a single year – RAYE has reached another extraordinary milestone.  THIS SYMPHONY MAY CONTAIN HOPE. comes to theatres as a four-act musical odyssey through the seasons of life. Going far beyond the conventional concert film, RAYE draws you into a world of breathtaking intensity, where every lyric carries weight, every crescendo hits deeper and every feeling sits impossibly close. Exhilarating, heartbreaking, joyful and profoundly moving, it’s a cinematic experience that holds you on every word.  Joined on stage by 117 musicians, RAYE performs THIS MUSIC MAY CONTAIN HOPE. in its entirety, reimagined through extraordinary orchestral arrangements. Filmed at London's iconic Royal Albert Hall in October 2026, the film captures a night that Rolling Stone UK described as “a spectacular symphony of salvation,” in a five-star review. Yet beneath the grandeur lies something deeply personal: a tangible connection between RAYE, the musicians and the audience, shared through moments of joy, heartbreak, hope and release. It’s a family affair too, with RAYE joined on stage by her Grandad Michael, her sisters Amma, Absolutely and Katelyn, and her Grandma Agatha.",
+   "cast": [
+    "RAYE"
+   ],
+   "director": [
+    "Rohan Blair-Mangat"
+   ],
+   "studio": "Trafalgar Releasing",
+   "dv": 2,
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-13",
    "cats": []
   },
   "1000055559": {
@@ -12201,62 +12578,66 @@
    ],
    "studio": "Prathyangira Cinemas",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
    "release": "2026-12-11",
-   "noPage": true,
    "cats": [
     "South Asian"
    ]
   },
-  "1000055668": {
-   "id": "1000055668",
-   "title": "Power & Glory",
-   "url": "https://www.cineworld.ie/movies/1000055668-power-glory/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
-   "poster": "https://all.web.img.acsta.net/img/f0/fb/f0fb35d51c4b4ac00d306bc4a63e2c52.jpg",
-   "backdrops": [],
-   "genres": "Drama",
-   "runtime": null,
-   "certificate": null,
-   "apiRelease": "2026-12-04",
-   "advisory": null,
-   "synopsis": "Born into poverty and given little formal schooling, Michael Faraday finds a world of possibility in the books he encounters as a young bookbinder’s apprentice. His curiosity leads him to the lectures of Sir Humphry Davy — and to an opportunity that will change his life.\n\nAs Faraday grows from assistant to pioneering scientist, his relationship with his mentor becomes increasingly complex. At the heart of the story are two couples: Michael and Sarah Faraday, and Sir Humphry and Lady Jane Davy.\n\nBlending scientific discovery, faith, and human determination, Power & Glory explores the relationships behind an extraordinary life and the breakthroughs that helped shape the modern world.",
-   "cast": [
-    "Conor Sánchez",
-    "Andrew Harrison",
-    "Rebecca Calder",
-    "Maximillian Cherry"
-   ],
-   "director": [
-    "Norman Stone"
-   ],
-   "studio": "Independent",
-   "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-04",
-   "cats": []
-  },
-  "1000056005": {
-   "id": "1000056005",
-   "title": "Classic Secret Screening - 7th December",
-   "url": "https://www.cineworld.ie/movies/1000056005-classic-secret-screening-7th-december/",
-   "announced": "2026-12-02T17:54:03.199Z",
-   "baseline": true,
+  "1000056112": {
+   "id": "1000056112",
+   "title": "Sindure Jatra",
+   "url": "https://www.cineworld.ie/movies/1000056112-sindure-jatra/",
+   "announced": "2026-12-04T17:57:20.651Z",
    "poster": null,
    "backdrops": [],
-   "genres": "Other",
-   "runtime": null,
+   "genres": "Drama",
+   "runtime": 140,
    "certificate": null,
-   "apiRelease": "2026-12-07",
+   "apiRelease": "2026-12-11",
+   "advisory": null,
+   "synopsis": "In a rural village, a celebrated gambler falls in love with the village chief’s daughter and marries her. But gambling addiction and pride lead him to stake his wife, triggering betrayal, heartbreak and a fight for redemption.",
+   "cast": [
+    "Bijay Baral",
+    "Anjana Baraili",
+    "Binod Neupane",
+    "Usha Khadgi"
+   ],
+   "director": [
+    "Saroj Poudel"
+   ],
+   "studio": "House of Advertising",
+   "dv": 2,
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-11",
+   "cats": []
+  },
+  "1000056303": {
+   "id": "1000056303",
+   "title": "Family Boy",
+   "url": "https://www.cineworld.ie/movies/1000056303-family-boy/",
+   "announced": "2026-12-04T17:57:20.651Z",
+   "poster": null,
+   "backdrops": [],
+   "genres": "Drama, Thriller",
+   "runtime": 121,
+   "certificate": null,
+   "apiRelease": "2026-12-11",
    "advisory": null,
    "synopsis": "",
-   "cast": [],
-   "director": [],
-   "studio": null,
+   "cast": [
+    "Aruldoss",
+    "Mithun Manickam",
+    "Anugraha S. Nambiar",
+    "Thenappan P.L."
+   ],
+   "director": [
+    "Mithun Manickam"
+   ],
+   "studio": "Lights On Entertainment",
    "dv": 2,
-   "lastSeen": "2026-12-03T18:42:02.629Z",
-   "release": "2026-12-07",
+   "lastSeen": "2026-12-04T17:57:20.651Z",
+   "release": "2026-12-11",
    "cats": []
   }
  },
